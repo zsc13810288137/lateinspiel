@@ -81,7 +81,7 @@ function karte() {
 
 const SPIELE = ["g1", "g2", "g3", "g4"];
 // von sanft (erste Bosse) bis wild (letzte Bosse)
-const BOSSFARBE = [["#6f9fb8", "#8fb8a0"], ["#6a9a86", "#9a8cc0"], ["#4f72a8", "#8a72b8"], ["#2a6f78", "#3f5aa0"], ["#5a3a8e", "#a03a72"], ["#b0482a", "#e08a2a"], ["#8a1f2a", "#d0502a"], ["#140c24", "#8a0a2a"]];
+const BOSSFARBE = [["#6f9fb8", "#8fb8a0"], ["#6a9a86", "#9a8cc0"], ["#4f72a8", "#8a72b8"], ["#2a6f78", "#3f5aa0"], ["#5a3a8e", "#a03a72"], ["#b0482a", "#e08a2a"], ["#8a1f2a", "#d0502a"], ["#140c24", "#8a0a2a"], ["#3a2a6a", "#7a3aa0"], ["#1a3a12", "#6a8a12"], ["#06203a", "#0a6a8a"], ["#000000", "#c0100a"]];
 function bossStop(nr) {
   const B = (KURS.bosse || []).find(b => b.bis === nr); if (!B) return "";
   const offen = !!lek(B.bis), besiegt = (S.bosse || {})[B.nr];

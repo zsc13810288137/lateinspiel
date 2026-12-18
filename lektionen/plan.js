@@ -27,7 +27,11 @@ window.KURS = {
     { nr: 5, von: 16, bis: 19, de: "Kerberos", en: "Cerberus", farbe: "#3d3a44", koepfe: 3, ohren: 1, augen: 2 },
     { nr: 6, von: 20, bis: 23, de: "Chimära", en: "Chimera", farbe: "#d98b3a", maehne: 1, hoerner: 1, augen: 2 },
     { nr: 7, von: 24, bis: 27, de: "Sphinx", en: "Sphinx", farbe: "#d9b26a", nemes: 1, augen: 2 },
-    { nr: 8, von: 28, bis: 30, de: "Skylla", en: "Scylla", farbe: "#8e5ab0", tentakel: 1, augen: 2 }
+    { nr: 8, von: 28, bis: 30, de: "Skylla", en: "Scylla", farbe: "#8e5ab0", tentakel: 1, augen: 2 },
+    { nr: 9, von: 31, bis: 34, de: "Harpyie", en: "Harpy", farbe: "#7a6a9e", ohren: 1, augen: 2 },
+    { nr: 10, von: 35, bis: 38, de: "Python", en: "Python", farbe: "#4a7a2a", schlangen: 1, augen: 2 },
+    { nr: 11, von: 39, bis: 42, de: "Charybdis", en: "Charybdis", farbe: "#1f5f8a", tentakel: 1, augen: 1 },
+    { nr: 12, von: 43, bis: 45, de: "Typhon", en: "Typhon", farbe: "#5a1a1a", koepfe: 3, hoerner: 1, maehne: 1, augen: 2 }
   ],
   // Wörter, die in allen Geschichten nachschlagbar sein sollen (Namen, häufige Formen)
   glossar: {
@@ -94,7 +98,22 @@ window.KURS = {
     { nr: 27, jahr: 7, de: "Penelope vermisst Odysseus", en: "Penelope misses Odysseus", szene: "meer", himmel: "abend", datei: true },
     { nr: 28, jahr: 7, de: "Was steckt hinter den Naturgewalten?", en: "What lies behind the forces of nature?", szene: "tempel", himmel: "nacht", datei: true },
     { nr: 29, jahr: 7, de: "Gespräch über Epikur", en: "A talk about Epicurus", szene: "stadt", himmel: "tag", datei: true },
-    { nr: 30, jahr: 7, de: "Die Tragödie der Antigone", en: "The tragedy of Antigone", szene: "stadt", himmel: "abend", datei: true }
+    { nr: 30, jahr: 7, de: "Die Tragödie der Antigone", en: "The tragedy of Antigone", szene: "stadt", himmel: "abend", datei: true },
+    { nr: 31, jahr: 8, de: "Phädra zwischen Vernunft und Wahnsinn", en: "Phaedra between reason and madness", szene: "haus", himmel: "nacht", datei: true },
+    { nr: 32, jahr: 8, de: "Äneas verliert seine Frau", en: "Aeneas loses his wife", szene: "stadt", himmel: "nacht", datei: true },
+    { nr: 33, jahr: 8, de: "Kaufleute feilschen in Ephesos", en: "Merchants haggle in Ephesus", szene: "meer", himmel: "tag", datei: true },
+    { nr: 34, jahr: 8, de: "Leben wie Lukull", en: "Living like Lucullus", szene: "haus", himmel: "abend", datei: true },
+    { nr: 35, jahr: 8, de: "Groß ist die Artemis von Ephesos!", en: "Great is Artemis of Ephesus!", szene: "tempel", himmel: "tag", datei: true },
+    { nr: 36, jahr: 8, de: "Luxus an der Mosel", en: "Luxury on the Moselle", szene: "thermen", himmel: "tag" },
+    { nr: 37, jahr: 8, de: "Bevor Cäsar kam", en: "Before Caesar came", szene: "held", himmel: "morgen" },
+    { nr: 38, jahr: 8, de: "Teile und herrsche!", en: "Divide and rule!", szene: "pferd", himmel: "abend" },
+    { nr: 39, jahr: 8, de: "Welch ein großartiger Kaiser", en: "What a magnificent emperor", szene: "forum", himmel: "tag" },
+    { nr: 40, jahr: 8, de: "500 Jahre hinterlassen Spuren", en: "500 years leave traces", szene: "stadt", himmel: "morgen" },
+    { nr: 41, jahr: 8, de: "Wer will schon nach Germanien?", en: "Who wants to go to Germania?", szene: "held", himmel: "abend" },
+    { nr: 42, jahr: 8, de: "Die Seherin Veleda", en: "Veleda the seer", szene: "orakel", himmel: "nacht" },
+    { nr: 43, jahr: 8, de: "Endstation Limes", en: "Last stop: the Limes", szene: "pferd", himmel: "morgen" },
+    { nr: 44, jahr: 8, de: "Es geht nicht ohne Latein", en: "You can't do without Latin", szene: "haus", himmel: "tag" },
+    { nr: 45, jahr: 8, de: "Typisch germanisch?", en: "Typically Germanic?", szene: "held", himmel: "tag" }
   ]
 };
 
