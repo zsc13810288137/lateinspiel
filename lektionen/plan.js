@@ -109,11 +109,11 @@ window.KURS = {
     { nr: 38, jahr: 8, de: "Teile und herrsche!", en: "Divide and rule!", szene: "pferd", himmel: "abend", datei: true },
     { nr: 39, jahr: 8, de: "Welch ein großartiger Kaiser", en: "What a magnificent emperor", szene: "forum", himmel: "tag", datei: true },
     { nr: 40, jahr: 8, de: "500 Jahre hinterlassen Spuren", en: "500 years leave traces", szene: "stadt", himmel: "morgen", datei: true },
-    { nr: 41, jahr: 8, de: "Wer will schon nach Germanien?", en: "Who wants to go to Germania?", szene: "held", himmel: "abend" },
-    { nr: 42, jahr: 8, de: "Die Seherin Veleda", en: "Veleda the seer", szene: "orakel", himmel: "nacht" },
-    { nr: 43, jahr: 8, de: "Endstation Limes", en: "Last stop: the Limes", szene: "pferd", himmel: "morgen" },
-    { nr: 44, jahr: 8, de: "Es geht nicht ohne Latein", en: "You can't do without Latin", szene: "haus", himmel: "tag" },
-    { nr: 45, jahr: 8, de: "Typisch germanisch?", en: "Typically Germanic?", szene: "held", himmel: "tag" }
+    { nr: 41, jahr: 8, de: "Wer will schon nach Germanien?", en: "Who wants to go to Germania?", szene: "held", himmel: "abend", datei: true },
+    { nr: 42, jahr: 8, de: "Die Seherin Veleda", en: "Veleda the seer", szene: "orakel", himmel: "nacht", datei: true },
+    { nr: 43, jahr: 8, de: "Endstation Limes", en: "Last stop: the Limes", szene: "pferd", himmel: "morgen", datei: true },
+    { nr: 44, jahr: 8, de: "Es geht nicht ohne Latein", en: "You can't do without Latin", szene: "haus", himmel: "tag", datei: true },
+    { nr: 45, jahr: 8, de: "Typisch germanisch?", en: "Typically Germanic?", szene: "held", himmel: "tag", datei: true }
   ]
 };
 
