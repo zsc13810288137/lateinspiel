@@ -1,6 +1,6 @@
 {
 const T = {
-  de: { karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
+  de: { k_kleid:"Kleider", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleider aus Rom, Griechenland und Ägypten. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
     g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen",
@@ -11,7 +11,7 @@ const T = {
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
     gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
     karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Freie Musik (CC0) von OpenGameArt.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
-  en: { karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
+  en: { k_kleid:"Dresses", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
     g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences",
@@ -50,7 +50,7 @@ const medaille = n => `<svg viewBox="0 0 200 150" aria-hidden="true"><circle cx=
 
 function hud() {
   $("#mus").classList.toggle("an", !!S.musik);
-  $("#xp").textContent = S.xp;
+  $("#xp").textContent = muenzen();
   $("#ncards").textContent = S.karten.length;
   $("#lang").textContent = S.lang === "de" ? "EN" : "DE";
   document.documentElement.lang = S.lang;
@@ -61,18 +61,25 @@ function karte() {
   const done = nr => S.karten.includes(nr);
   bg(0);
   let jahr = 0;
-  app.innerHTML = `<section class="scene">${szene("tempel", "tag", t("reise"))}<div class="cap"><h1>${t("reise")}</h1><p>${t("intro")}</p></div></section>
+  app.innerHTML = `<section class="scene">${szene("tempel", "tag", t("reise"))}<div class="cap"><h1>${t("reise")}</h1><p>${t("intro")}</p></div><button class="meinav" id="meinav" aria-label="${t("shop")}">${avatarSvg(av(), 1)}</button></section>
   ${STAT.map(({ nr, de, en, jahr: j }) => {
     const offen = !!lek(nr), kopf = j !== jahr ? `${jahr ? "</div>" : ""}<h3 class="jahr">${esc(KURS.jahre[j]?.[S.lang] || j)}</h3><div class="path">` : "";
     jahr = j;
     return kopf + `<button class="stop ${offen ? "" : "locked"} ${done(nr) ? "done" : ""}" ${offen ? `data-l="${nr}"` : "disabled"}>
-      <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>`;
+      <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>` + bossStop(nr);
   }).join("")}</div>`;
   app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => geh("lektion-" + b.dataset.l));
+  app.querySelectorAll("[data-boss]").forEach(b => b.onclick = () => geh("boss-" + b.dataset.boss));
+  $("#meinav").onclick = () => geh("laden");
   hud(); scrollTo(0, 0);
 }
 
 const SPIELE = ["g1", "g2", "g3", "g4"];
+function bossStop(nr) {
+  const B = (KURS.bosse || []).find(b => b.bis === nr); if (!B) return "";
+  const offen = !!lek(B.bis), besiegt = (S.bosse || {})[B.nr];
+  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>`;
+}
 function lektion(nr) {
   const L = lek(nr); if (!L) return karte();
   bg(nr);
@@ -225,9 +232,170 @@ function geschichte(nr) {
   hud(); scrollTo(0, 0);
 }
 
+// ===== Münzen, Avatar & Laden =====
+const muenzen = () => S.xp - (S.ausgegeben || 0);
+const HAUT = ["#f6d7bf", "#e8b98f", "#c68c5f", "#8d5a3b"], HAAR = ["#3b2416", "#7a4a26", "#d9a441", "#1d1d1d", "#a33b22"];
+const LADEN = {
+  kleid: [
+    { id: "tunica", de: "Einfache Tunika", en: "Simple tunic", p: 0, f: "#e8dcc4" },
+    { id: "stolarosa", de: "Rosa Stola", en: "Pink stola", p: 200, f: "#e7a1b0", rand: "#e9b949" },
+    { id: "stolablau", de: "Blaue Stola", en: "Blue stola", p: 300, f: "#6f9fd8", rand: "#fff" },
+    { id: "chiton", de: "Griechischer Chiton", en: "Greek chiton", p: 400, f: "#f4f1ea", rand: "#2f5f9e", maeander: 1 },
+    { id: "peplos", de: "Safran-Peplos", en: "Saffron peplos", p: 500, f: "#e9a83a", rand: "#b8332a" },
+    { id: "kalasiris", de: "Ägyptisches Leinenkleid", en: "Egyptian linen dress", p: 600, f: "#fbf7ec", falten: 1, rand: "#3aa3a0" },
+    { id: "toga", de: "Toga praetexta", en: "Toga praetexta", p: 800, f: "#f7f5ef", toga: 1 },
+    { id: "purpur", de: "Kaiserliches Purpurkleid", en: "Imperial purple gown", p: 1500, f: "#6b2d6b", rand: "#e9b949" }
+  ],
+  umhang: [
+    { id: "", de: "Kein Umhang", en: "No cloak", p: 0 },
+    { id: "pallagruen", de: "Grüne Palla", en: "Green palla", p: 250, f: "#5c9e7a" },
+    { id: "himation", de: "Blaues Himation", en: "Blue himation", p: 350, f: "#3c6fb0" },
+    { id: "pallapurpur", de: "Purpur-Palla", en: "Purple palla", p: 700, f: "#8e3b8e" }
+  ],
+  kopf: [
+    { id: "", de: "Nichts", en: "Nothing", p: 0 },
+    { id: "blumen", de: "Blumenkranz", en: "Flower wreath", p: 150 },
+    { id: "lorbeer", de: "Lorbeerkranz", en: "Laurel wreath", p: 300 },
+    { id: "uraeus", de: "Ägyptisches Stirnband", en: "Egyptian headband", p: 500 },
+    { id: "diadem", de: "Goldenes Diadem", en: "Golden diadem", p: 900 },
+    { id: "helm", de: "Helm der Minerva", en: "Minerva's helmet", p: 1200 }
+  ],
+  schmuck: [
+    { id: "", de: "Kein Schmuck", en: "No jewellery", p: 0 },
+    { id: "perlen", de: "Perlenkette", en: "Pearl necklace", p: 200 },
+    { id: "reifen", de: "Goldene Armreifen", en: "Golden bangles", p: 300 },
+    { id: "usekh", de: "Ägyptischer Halskragen", en: "Egyptian collar", p: 700 }
+  ]
+};
+const AV0 = { haut: 0, haar: 0, frisur: "dutt", kleid: "tunica", umhang: "", kopf: "", schmuck: "" };
+const av = () => Object.assign({}, AV0, S.avatar);
+const hat = id => !id || id === "tunica" || (S.besitz || []).includes(id);
+const ding = (k, id) => LADEN[k].find(x => x.id === id) || LADEN[k][0];
+function avatarSvg(a = av(), klein) {
+  const haut = HAUT[a.haut] || HAUT[0], haar = HAAR[a.haar] || HAAR[0], K = ding("kleid", a.kleid), U = ding("umhang", a.umhang);
+  const kleid = "M72 118 Q100 110 128 118 L150 272 Q100 280 50 272 Z";
+  let s = `<svg viewBox="0 0 200 285" class="avatar${klein ? " klein" : ""}" aria-hidden="true">`;
+  if (a.frisur === "lang") s += `<path d="M62 70 Q60 30 100 28 Q140 30 138 70 L144 150 Q100 160 56 150 Z" fill="${haar}"/>`;
+  s += `<ellipse cx="62" cy="185" rx="11" ry="52" fill="${haut}" transform="rotate(8 62 185)"/><ellipse cx="138" cy="185" rx="11" ry="52" fill="${haut}" transform="rotate(-8 138 185)"/>`;
+  if (a.schmuck === "reifen") s += `<g fill="none" stroke="#e9b949" stroke-width="5"><path d="M50 205 q12 5 22 0"/><path d="M128 205 q12 5 22 0"/></g>`;
+  s += `<rect x="90" y="96" width="20" height="24" fill="${haut}"/><path d="${kleid}" fill="${K.f}"/>`;
+  s += `<path d="M72 118 L56 165 L74 168 L80 128 Z M128 118 L144 165 L126 168 L120 128 Z" fill="${K.f}"/>`;
+  if (K.falten) s += `<g stroke="#d8cfb8" stroke-width="2">${[70, 85, 100, 115, 130].map(x => `<line x1="${100 + (x - 100) * .4}" y1="125" x2="${x}" y2="270"/>`).join("")}</g>`;
+  if (K.rand) s += `<path d="M53 255 Q100 263 147 255 L149 268 Q100 276 51 268 Z" fill="${K.rand}"/><path d="M84 116 Q100 130 116 116" fill="none" stroke="${K.rand}" stroke-width="5"/>`;
+  if (K.maeander) s += `<path d="M55 261 ${Array.from({ length: 9 }, (_, i) => `h5 v-5 h5 v5`).join(" ")}" fill="none" stroke="#fff" stroke-width="2"/>`;
+  if (K.toga) s += `<path d="M76 118 L92 118 L150 250 L138 262 Z" fill="#7b2d7b"/><path d="M50 268 Q100 278 150 268" stroke="#7b2d7b" stroke-width="6" fill="none"/>`;
+  if (U.f) s += `<path d="M70 118 Q100 104 132 118 L150 230 Q138 236 128 226 L118 140 Q100 150 82 140 L64 200 Q58 204 52 198 Z" fill="${U.f}" opacity=".95"/>`;
+  if (a.schmuck === "perlen") s += `<g fill="#fffdf6" stroke="#cfc6b0">${[86, 92, 100, 108, 114].map((x, i) => `<circle cx="${x}" cy="${123 + (i === 2 ? 6 : i % 4 === 0 ? 0 : 4)}" r="3.5"/>`).join("")}</g>`;
+  if (a.schmuck === "usekh") s += `<path d="M76 116 Q100 112 124 116 Q122 146 100 148 Q78 146 76 116 Z" fill="#e9b949"/><path d="M82 120 Q100 138 118 120" fill="none" stroke="#2f5f9e" stroke-width="4"/><path d="M80 126 Q100 148 120 126" fill="none" stroke="#3aa3a0" stroke-width="4"/>`;
+  s += `<circle cx="100" cy="66" r="34" fill="${haut}"/>`;
+  s += `<path d="M66 64 Q66 30 100 30 Q134 30 134 64 Q124 44 100 44 Q76 44 66 64 Z" fill="${haar}"/>`;
+  if (a.frisur === "dutt") s += `<circle cx="100" cy="26" r="15" fill="${haar}"/>`;
+  s += `<circle cx="88" cy="68" r="4" fill="#2b2b2b"/><circle cx="112" cy="68" r="4" fill="#2b2b2b"/><circle cx="89.5" cy="66.5" r="1.3" fill="#fff"/><circle cx="113.5" cy="66.5" r="1.3" fill="#fff"/>
+  <circle cx="81" cy="80" r="5" fill="#f2a0a0" opacity=".55"/><circle cx="119" cy="80" r="5" fill="#f2a0a0" opacity=".55"/><path d="M91 83 Q100 91 109 83" fill="none" stroke="#9a4a3a" stroke-width="2.5" stroke-linecap="round"/>`;
+  if (a.kopf === "lorbeer" || a.kopf === "blumen") {
+    const blatt = (x, y, r) => `<ellipse cx="${x}" cy="${y}" rx="7" ry="3.5" transform="rotate(${r} ${x} ${y})" fill="#4f8a3c"/>`;
+    s += [[68, 52, -60], [74, 42, -40], [83, 35, -20], [117, 35, 20], [126, 42, 40], [132, 52, 60]].map(p => blatt(...p)).join("");
+    if (a.kopf === "blumen") s += [[72, 46, "#f28db2"], [86, 36, "#fff"], [114, 36, "#f6d55c"], [128, 46, "#f28db2"]].map(([x, y, c]) => `<circle cx="${x}" cy="${y}" r="5" fill="${c}"/><circle cx="${x}" cy="${y}" r="2" fill="#e9a83a"/>`).join("");
+  }
+  if (a.kopf === "diadem") s += `<path d="M72 48 Q100 30 128 48 L124 40 L114 42 L108 30 L100 38 L92 30 L86 42 L76 40 Z" fill="#e9b949" stroke="#b8862a"/><circle cx="100" cy="36" r="3.5" fill="#d64545"/>`;
+  if (a.kopf === "uraeus") s += `<path d="M66 54 Q100 40 134 54" fill="none" stroke="#e9b949" stroke-width="6"/><path d="M100 46 q-6 -10 0 -16 q6 6 0 16" fill="#3aa3a0" stroke="#e9b949" stroke-width="2"/>`;
+  if (a.kopf === "helm") s += `<path d="M64 60 Q64 22 100 22 Q136 22 136 60 L128 60 Q126 40 100 40 Q74 40 72 60 Z" fill="#c9cdd2" stroke="#8a9096"/><path d="M84 22 Q100 -6 116 22 Z" fill="#d64545"/>`;
+  return s + "</svg>";
+}
+function laden() {
+  bg(0); const a = av(), lg = S.lang;
+  const reihe = (k) => `<h3 class="regal">${t("k_" + k)}</h3><div class="shop">${LADEN[k].map(x => {
+    const besitzt = hat(x.id), an = a[k] === x.id, kann = muenzen() >= x.p;
+    const probe = Object.assign({}, a, { [k]: x.id });
+    return `<button class="ware ${an ? "on" : ""} ${!besitzt && !kann ? "zuteuer" : ""}" data-k="${k}" data-id="${x.id}">${avatarSvg(probe, 1)}<b>${esc(x[lg])}</b><small>${an ? t("traegt") : besitzt ? t("anziehen") : "🪙 " + x.p}</small></button>`;
+  }).join("")}</div>`;
+  app.innerHTML = `<div class="lesson-head"><h2>${t("shop")}</h2><p>${t("ladend")}</p></div>
+  <div class="ankleide"><div class="spiegel">${avatarSvg(a)}</div><div class="wahl">
+  <p><b>${t("haut")}</b> ${HAUT.map((c, i) => `<button class="farbe ${a.haut === i ? "on" : ""}" style="background:${c}" data-haut="${i}" aria-label="${i}"></button>`).join("")}</p>
+  <p><b>${t("haar")}</b> ${HAAR.map((c, i) => `<button class="farbe ${a.haar === i ? "on" : ""}" style="background:${c}" data-haar="${i}" aria-label="${i}"></button>`).join("")}</p>
+  <p><b>${t("frisur")}</b> <button class="next ghost klein ${a.frisur === "dutt" ? "on" : ""}" data-frisur="dutt">${t("dutt")}</button> <button class="next ghost klein ${a.frisur === "lang" ? "on" : ""}" data-frisur="lang">${t("lang")}</button></p>
+  <p class="geld">🪙 ${muenzen()} ${t("muenzen")}</p></div></div>
+  ${["kleid", "umhang", "kopf", "schmuck"].map(reihe).join("")}<div class="row"><button class="next" id="tomap">${t("karte")}</button></div>`;
+  const setz = o => { S.avatar = Object.assign(av(), o); save(); laden(); };
+  app.querySelectorAll("[data-haut]").forEach(b => b.onclick = () => setz({ haut: +b.dataset.haut }));
+  app.querySelectorAll("[data-haar]").forEach(b => b.onclick = () => setz({ haar: +b.dataset.haar }));
+  app.querySelectorAll("[data-frisur]").forEach(b => b.onclick = () => setz({ frisur: b.dataset.frisur }));
+  app.querySelectorAll(".ware").forEach(b => b.onclick = () => {
+    const k = b.dataset.k, id = b.dataset.id, x = ding(k, id);
+    if (!hat(id)) { if (muenzen() < x.p) { b.classList.add("wackeln"); setTimeout(() => b.classList.remove("wackeln"), 500); return; }
+      S.ausgegeben = (S.ausgegeben || 0) + x.p; S.besitz = [...(S.besitz || []), id]; if (S.toene !== false) Musik.effekt(true); }
+    setz({ [k]: id });
+  });
+  $("#tomap").onclick = () => geh(""); hud(); scrollTo(0, 0);
+}
+
+// ===== Bosskämpfe (Wiederholung nach je 4 Lektionen) =====
+function monsterSvg(m) {
+  const c = m.farbe, n = m.koepfe || 1, xs = n === 1 ? [100] : [62, 100, 138], r = n === 1 ? 46 : 28, y = n === 1 ? 78 : 70;
+  let s = `<svg viewBox="0 -20 200 240" class="monster" aria-hidden="true">`;
+  if (m.tentakel) s += `<g stroke="${c}" stroke-width="12" fill="none" stroke-linecap="round">${[40, 75, 125, 160].map(x => `<path d="M${x} 170 q${x < 100 ? -20 : 20} 20 ${x < 100 ? -10 : 10} 44"/>`).join("")}</g>`;
+  s += `<ellipse cx="100" cy="160" rx="70" ry="52" fill="${c}"/><ellipse cx="100" cy="172" rx="42" ry="30" fill="#fff" opacity=".18"/>`;
+  xs.forEach((x, k) => {
+    const hy = n === 1 ? y : y + (k === 1 ? -14 : 6);
+    if (m.maehne) s += `<circle cx="${x}" cy="${hy}" r="${r + 16}" fill="#b8572a"/>`;
+    if (m.schlangen) s += `<g stroke="#4f8a3c" stroke-width="7" fill="none" stroke-linecap="round">${[-50, -25, 0, 25, 50].map(d => `<path d="M${x + d * .7} ${hy - r + 6} q${d / 3} -18 ${d / 2} -30 q${d / 4} -6 ${d / 2.2} -2"/>`).join("")}</g>`;
+    if (m.ohren) s += `<path d="M${x - r * .8} ${hy - r * .4} l-6 -${r} l${r * .7} ${r * .5} Z M${x + r * .8} ${hy - r * .4} l6 -${r} l-${r * .7} ${r * .5} Z" fill="${c}"/>`;
+    if (m.hoerner) s += `<path d="M${x - r * .7} ${hy - r * .6} q-${r * .8} -${r * .2} -${r * .6} -${r * .9} q${r * .3} ${r * .5} ${r * .9} ${r * .5} Z M${x + r * .7} ${hy - r * .6} q${r * .8} -${r * .2} ${r * .6} -${r * .9} q-${r * .3} ${r * .5} -${r * .9} ${r * .5} Z" fill="#f4ead2"/>`;
+    if (m.nemes) s += `<path d="M${x - r - 8} ${hy + r} L${x - r} ${hy - r * .7} Q${x} ${hy - r - 14} ${x + r} ${hy - r * .7} L${x + r + 8} ${hy + r} Z" fill="#e9b949"/><g stroke="#2f5f9e" stroke-width="4">${[-.8, -.4, .4, .8].map(d => `<line x1="${x + d * r}" y1="${hy - r * .6}" x2="${x + d * (r + 8)}" y2="${hy + r}"/>`).join("")}</g>`;
+    s += `<circle cx="${x}" cy="${hy}" r="${r}" fill="${c}" stroke="rgba(0,0,0,.15)" stroke-width="2"/>`;
+    const eyes = m.augen === 1 ? [x] : [x - r * .35, x + r * .35], er = m.augen === 1 ? r * .32 : r * .2;
+    s += eyes.map(ex => `<circle cx="${ex}" cy="${hy - r * .12}" r="${er}" fill="#fff"/><circle class="pupille" cx="${ex}" cy="${hy - r * .08}" r="${er * .5}" fill="#1d1d1d"/>`).join("");
+    s += `<path d="M${x - r * .45} ${hy + r * .38} Q${x} ${hy + r * .7} ${x + r * .45} ${hy + r * .38} Z" fill="#5a1e1e"/><path d="M${x - r * .3} ${hy + r * .42} l${r * .1} ${r * .14} l${r * .1} -${r * .12} M${x + r * .1} ${hy + r * .44} l${r * .1} ${r * .14} l${r * .1} -${r * .14}" fill="#fff"/>`;
+  });
+  return s + "</svg>";
+}
+const bossVon = nr => (KURS.bosse || []).find(b => b.nr === nr);
+function boss(bnr) {
+  const B = bossVon(bnr); if (!B) return karte();
+  const L = []; for (let n = B.von; n <= B.bis; n++) if (lek(n)) L.push(lek(n));
+  if (!L.length) return karte();
+  bg(B.bis);
+  const pool = []; L.forEach(l => SPIELE.forEach(g => pool.push(...pick(fragen(l, g), 2))));
+  const Q = mix(pool), TREFFER = 10;
+  let i = 0, hp = TREFFER, herzen = 3, richtig = 0;
+  const zeig = () => {
+    const q = Q[i % Q.length];
+    app.innerHTML = `<div class="quiz kampf"><div class="meta"><button class="exit" id="exit">✕ ${t("beenden")}</button><span>${t("bosskampf")}: ${esc(B[S.lang])}</span><span class="herzen">${"❤️".repeat(herzen)}${"🤍".repeat(3 - herzen)}</span></div>
+    <div class="arena"><div class="held">${avatarSvg(av(), 1)}</div><div class="gegner" id="gegner">${monsterSvg(B)}<div class="hp"><i style="width:${hp / TREFFER * 100}%"></i></div></div></div>
+    <div class="q"><p class="ask">${esc(q.ask)}</p><p class="big">${esc(q.big)}</p>
+    <div class="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div><p class="fb" id="fb" aria-live="polite"></p></div></div>`;
+    app.querySelectorAll(".opt").forEach(b => b.onclick = () => antwort(+b.dataset.k));
+    $("#exit").onclick = () => geh(""); scrollTo(0, 0);
+  };
+  const antwort = k => {
+    const q = Q[i % Q.length], bs = app.querySelectorAll(".opt"), fb = $("#fb"), gg = $("#gegner");
+    bs.forEach(b => b.disabled = true); bs[q.ok].classList.add("right");
+    if (S.toene !== false) Musik.effekt(k === q.ok);
+    if (k === q.ok) { richtig++; hp--; gg.classList.add("getroffen"); gg.querySelector(".hp i").style.width = hp / TREFFER * 100 + "%"; fb.textContent = mix(t("treffer"))[0]; fb.style.color = "var(--ok)"; }
+    else { herzen--; bs[k].classList.add("wrong"); app.querySelector(".held").classList.add("getroffen"); fb.textContent = t("falsch") + " " + q.opts[q.ok]; fb.style.color = "var(--red)"; app.querySelector(".herzen").textContent = "❤️".repeat(herzen) + "🤍".repeat(3 - herzen); }
+    const n = document.createElement("button"); n.className = "next"; n.textContent = t("weiter");
+    n.onclick = () => { i++; hp <= 0 || herzen <= 0 ? ende() : zeig(); };
+    fb.after(n); n.focus();
+  };
+  const ende = () => {
+    const sieg = hp <= 0, erst = sieg && !(S.bosse || {})[bnr], bonus = sieg ? (erst ? 300 : 50) : 0;
+    if (sieg) { S.bosse = Object.assign({}, S.bosse, { [bnr]: true }); }
+    S.xp += richtig * 10 + bonus; save(); hud();
+    app.innerHTML = `<div class="result"><h2>${sieg ? t("sieg") : t("niederlage")}</h2>
+    <div class="arena klein">${sieg ? avatarSvg(av(), 1) : monsterSvg(B)}</div>
+    <p>${sieg ? esc(t("siegd").replace("%", B[S.lang])) : t("niederlaged")}</p><p>🪙 +${richtig * 10 + bonus}</p>
+    <div class="row"><button class="next" id="again">${sieg ? t("nochmal") : t("nochmalkampf")}</button><button class="next ghost" id="back">${t("karte")}</button></div></div>`;
+    $("#again").onclick = () => boss(bnr); $("#back").onclick = () => geh("");
+  };
+  zeig();
+}
+
 function route() {
   const h = location.hash.slice(1), m = h.match(/^(lektion|spiel|geschichte)-(\d+)(?:-(g\d))?$/);
+  const b = h.match(/^boss-(\d+)$/);
   if (h === "karten") sammlung();
+  else if (h === "laden") laden();
+  else if (b) boss(+b[1]);
   else if (m && m[1] === "spiel") quiz(+m[2], m[3]);
   else if (m && m[1] === "geschichte") geschichte(+m[2]);
   else if (m) lektion(+m[2]);
@@ -249,6 +417,7 @@ document.addEventListener("click", e => { const m = $("#musikmenu"); if (!m.hidd
 addEventListener("pointerdown", function erst() { removeEventListener("pointerdown", erst); if (S.musik) Musik.spielen(S.musik); }, { once: true });
 $("#home").onclick = () => geh("");
 $("#cards").onclick = () => geh("karten");
+$("#xp").onclick = () => geh("laden");
 $("#lang").onclick = () => { S.lang = S.lang === "de" ? "en" : "de"; save(); route(); };
 // Lektionsdateien laden (nur die in plan.js mit datei: true)
 Promise.all(STAT.filter(x => x.datei).map(x => new Promise(ok => {

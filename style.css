@@ -126,3 +126,35 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .mopt.on{background:var(--sea);border-color:var(--sea);color:#fff}
 .mtoene{display:flex;gap:10px;align-items:center;min-height:44px}.mtoene input{width:22px;height:22px}
 #mus{font-size:20px;min-width:44px;justify-content:center}#mus.an{background:var(--gold);color:var(--deep)}
+/* Avatar, Laden, Bosskampf */
+.avatar{width:100%;height:auto;display:block}
+.meinav{position:absolute;right:14px;bottom:10px;width:84px;background:rgba(255,255,255,.75);border:3px solid var(--gold,#e9b949);border-radius:18px;padding:4px;cursor:pointer;z-index:2}
+.scene{position:relative}
+.ankleide{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fff;border-radius:18px;padding:16px;margin:12px 0}
+.spiegel{width:170px;flex:none;background:linear-gradient(#f7efe0,#efe2c8);border-radius:16px;padding:8px}
+.wahl{flex:1;min-width:220px}.wahl p{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0}.wahl b{min-width:64px}
+.farbe{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #bbb;cursor:pointer}.farbe.on{box-shadow:0 0 0 3px #07484f}
+.next.klein{padding:6px 14px;font-size:.95rem}.next.on{background:#07484f;color:#fff}
+.geld{font-weight:800;font-size:1.2rem}
+.shop{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
+.ware{background:#fff;border:3px solid transparent;border-radius:16px;padding:8px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;font:inherit;text-align:center}
+.ware .avatar{width:90px}.ware.on{border-color:#07484f}.ware.zuteuer{opacity:.55}.ware small{color:#6b5a3a;font-weight:700}
+.wackeln{animation:wackeln .4s}
+@keyframes wackeln{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.stop.boss{background:linear-gradient(90deg,#5a1e3a,#8e3b5a);color:#fff}.stop.boss .num{background:#e9b949;color:#5a1e3a}.stop.boss small{color:#f3d9e2}
+.arena{display:flex;justify-content:space-around;align-items:flex-end;gap:10px;margin:6px 0 10px}
+.arena .held{width:min(26vw,130px)}.arena .gegner{width:min(40vw,210px)}
+.arena.klein{justify-content:center}.arena.klein svg{width:160px}
+.hp{height:14px;background:#ddd;border-radius:8px;overflow:hidden;margin-top:4px}.hp i{display:block;height:100%;background:linear-gradient(90deg,#d64545,#e98a3a);transition:width .4s}
+.getroffen{animation:treffer .5s}
+@keyframes treffer{20%{transform:translateX(-10px) rotate(-4deg);filter:brightness(1.6) saturate(.4)}60%{transform:translateX(8px) rotate(3deg)}}
+.monster{animation:schweben 3s ease-in-out infinite}
+@keyframes schweben{50%{transform:translateY(-6px)}}
+.herzen{letter-spacing:2px}
+.kampf .q{margin-top:0}
+.regal{font-family:Cinzel,serif;color:#07484f;margin:22px 0 10px;font-size:1.25rem}
+.kampf .arena{background:rgba(255,255,255,.82);border-radius:20px;padding:12px 10px 10px}
+.arena .held{width:min(28vw,150px)}
+.kampf .arena{background:linear-gradient(#fffaf0f2,#f3e6cdf2)}
+.meinav{top:12px;bottom:auto;width:92px;height:auto}
+.meinav .avatar{width:100%;height:120px}
