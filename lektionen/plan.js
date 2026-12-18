@@ -1,0 +1,48 @@
+// Der Kursplan: alle Stationen der Reise, in Reihenfolge.
+// So kommt eine neue Lektion dazu:
+//   1. Datei lektionen/L24.js anlegen (Vorlage: L01.js).
+//   2. Hier eine Zeile ergänzen bzw. bei einer vorhandenen Zeile  datei: true  setzen.
+// Felder: nr, de/en = Name der Station, szene = Hintergrund (siehe js/szenen.js), himmel = tag|abend|nacht|morgen,
+//         jahr = Schuljahr (für die Überschriften auf der Karte), datei = true sobald lektionen/Lxx.js existiert.
+window.KURS = {
+  buch: "prima N",
+  jahre: { 6: { de: "Klasse 6", en: "Year 6" }, 7: { de: "Klasse 7", en: "Year 7" }, 8: { de: "Klasse 8", en: "Year 8" } },
+  // Wörter, die in allen Geschichten nachschlagbar sein sollen (Namen, häufige Formen)
+  glossar: {
+    "fuit": { de: "er/sie/es war, ist gewesen", en: "he/she/it was" },
+    "fuerunt": { de: "sie waren, sind gewesen", en: "they were" },
+    "me": { de: "mich", en: "me" }, "mihi": { de: "mir", en: "to me" }, "te": { de: "dich", en: "you (acc.)" }, "tibi": { de: "dir", en: "to you" },
+    "roma": { de: "Rom", en: "Rome" }, "romam": { de: "Rom (Akk.); nach Rom", en: "Rome (acc.); to Rome" }, "romae": { de: "Roms; in Rom", en: "of Rome; in Rome" },
+    "romani": { de: "die Römer; römisch", en: "the Romans; Roman" }, "romanos": { de: "die Römer (Akk.)", en: "the Romans (acc.)" }, "romanas": { de: "römische (Akk. Pl. f.)", en: "Roman (acc. pl. f.)" }, "romanus": { de: "Römer; römisch", en: "Roman" },
+    "romulus": { de: "Romulus (Gründer Roms)", en: "Romulus (founder of Rome)" }, "romulo": { de: "dem Romulus", en: "to Romulus" }, "remus": { de: "Remus (Bruder des Romulus)", en: "Remus (Romulus' brother)" }, "remo": { de: "dem Remus", en: "to Remus" },
+    "scis": { de: "du weißt", en: "you know" }, "potuerunt": { de: "sie konnten", en: "they could" }, "potuit": { de: "er/sie konnte", en: "he/she could" },
+    "in": { de: "in, an, auf (wo? mit Abl. / wohin? mit Akk.)", en: "in, on (abl.) / into (acc.)" }
+  },
+  stationen: [
+    { nr: 1, jahr: 6, de: "Auf dem Weg zur Kurie", en: "On the way to the Senate", szene: "forum", himmel: "morgen", datei: true },
+    { nr: 2, jahr: 6, de: "Sieg im Circus Maximus", en: "Victory at the Circus", szene: "circus", himmel: "tag", datei: true },
+    { nr: 3, jahr: 6, de: "Aufregung in der Basilika", en: "Excitement in the basilica", szene: "forum", himmel: "tag", datei: true },
+    { nr: 4, jahr: 6, de: "Streit in den Thermen", en: "Trouble at the baths", szene: "thermen", himmel: "tag", datei: true },
+    { nr: 5, jahr: 6, de: "Jubel auf dem Forum", en: "Cheering at the Forum", szene: "forum", himmel: "abend", datei: true },
+    { nr: 6, jahr: 6, de: "Vorbereitung eines großen Festes", en: "Preparing a big feast", szene: "haus", himmel: "tag", datei: true },
+    { nr: 7, jahr: 6, de: "Eine Toga für Publius", en: "A toga for Publius", szene: "haus", himmel: "morgen", datei: true },
+    { nr: 8, jahr: 6, de: "Das große Fest (I)", en: "The big feast (I)", szene: "haus", himmel: "abend", datei: true },
+    { nr: 9, jahr: 6, de: "Das große Fest (II)", en: "The big feast (II)", szene: "haus", himmel: "nacht", datei: true },
+    { nr: 10, jahr: 6, de: "Im Buchladen", en: "At the bookshop", szene: "stadt", himmel: "tag", datei: true },
+    { nr: 11, jahr: 6, de: "Romulus und Remus", en: "Romulus and Remus", szene: "stadt", himmel: "abend", datei: true },
+    { nr: 12, jahr: 6, de: "Das Maß ist voll", en: "Enough is enough", szene: "forum", himmel: "abend", datei: true },
+    { nr: 13, jahr: 6, de: "Hannibal ante portas", en: "Hannibal at the gates", szene: "held", himmel: "abend", datei: true },
+    { nr: 14, jahr: 6, de: "Scipio contra Hannibalem", en: "Scipio against Hannibal", szene: "held", himmel: "tag", datei: true },
+    { nr: 15, jahr: 6, de: "Anschlag auf Cicero", en: "Plot against Cicero", szene: "forum", himmel: "nacht", datei: true },
+    { nr: 16, jahr: 7, de: "Cäsar und Kleopatra", en: "Caesar and Cleopatra", szene: "meer", himmel: "abend" },
+    { nr: 17, jahr: 7, de: "Aufregung im Haus des Senators", en: "Trouble at the senator's house", szene: "haus", himmel: "tag" },
+    { nr: 18, jahr: 7, de: "Den Entführern auf der Spur", en: "On the kidnappers' trail", szene: "held", himmel: "abend" },
+    { nr: 19, jahr: 7, de: "Auf hoher See", en: "On the high seas", szene: "meer", himmel: "tag" },
+    { nr: 20, jahr: 7, de: "Ein glückliches Ende?", en: "A happy ending?", szene: "held", himmel: "morgen" },
+    { nr: 21, jahr: 7, de: "Äneas und das Trojanische Pferd", en: "Aeneas and the Trojan Horse", szene: "pferd", himmel: "abend" },
+    { nr: 22, jahr: 7, de: "Ein Götterspruch aus Delphi", en: "A message from Delphi", szene: "orakel", himmel: "morgen" }
+  ]
+};
+
+// Sammelstelle für die Lektionsdateien
+window.Lateinspiel = { daten: {}, lektion(l) { this.daten[l.nr] = l; } };

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Latein">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#07484f">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Lateinspiel</title>
+<meta name="claude:search" content="Ein Lernspiel für Latein in der Unterstufe: Man reist von Station zu Station durch die römische und griechische Mythologie und löst Mini-Spiele zu Vokabeln, Formen und Sätzen. Mit Punkten, Sternen und Götterkarten zum Sammeln. Deutsch mit englischer Sprachwahl, im Stil eines antiken Mittelmeer-Posters.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <button class="brand" id="home" aria-label="Karte">Iter ad Olympum</button>
+  <div class="hud">
+    <span class="pill" id="xp" title="Ambrosia">0</span>
+    <button class="pill btn" id="cards"><span data-t="karten">Karten</span> <b id="ncards">0</b></button>
+    <button class="pill btn" id="lang" aria-label="Sprache wechseln">EN</button>
+  </div>
+</header>
+
+<div id="bg" aria-hidden="true"></div>
+<main id="app"></main>
+
+<script src="lektionen/plan.js"></script>
+<script src="js/szenen.js"></script>
+<script src="js/spiel.js"></script>
+</body>
+</html>

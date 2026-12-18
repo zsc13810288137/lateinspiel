@@ -1,0 +1,19 @@
+# Iter ad Olympum – Lateinspiel
+
+Ein Lernspiel für Latein (Lehrwerk prima N, Klasse 6 und 7). Statische Website ohne Build-Schritt: `index.html` im Browser öffnen genügt.
+
+## Aufbau
+- `index.html`, `style.css` – Seite und Aussehen (für iPad optimiert, als Web-App auf den Home-Bildschirm legbar)
+- `js/spiel.js` – Spiellogik (Karte, Geschichten, 4 Mini-Spiele, Götterkarten, Fortschritt im Browser)
+- `js/szenen.js` – gezeichnete Hintergründe (forum, thermen, circus, haus, meer, tempel, pferd, stadt, orakel, held)
+- `lektionen/plan.js` – Kursplan: alle Stationen der Karte
+- `lektionen/L01.js` … – eine Datei pro Lektion (Vokabeln, Grammatik, Geschichte, Formen, Sätze)
+
+## Neue Lektion hinzufügen
+1. `lektionen/L01.js` als Vorlage kopieren, z. B. nach `lektionen/L16.js`, und Inhalte ändern.
+2. In `lektionen/plan.js` bei der Station `datei: true` setzen (oder eine neue Zeile anlegen).
+
+Die Geschichten sind eigene, abgewandelte Texte; es werden keine Lehrbuchtexte übernommen.
+
+## Veröffentlichen
+GitHub Pages aus dem Branch `main`, Ordner `/`. Die Datei `CNAME` enthält die Domain `lateinspiel.qi-kleinodd.com`.
