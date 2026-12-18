@@ -26,6 +26,7 @@ const T = {
 const KEY = "lateinspiel.v1";
 let S = { lang:"de", xp:0, sterne:{}, karten:[] };
 try { Object.assign(S, JSON.parse(localStorage.getItem(KEY)) || {}); } catch (e) {}
+if (!("musik" in S)) S.musik = "roma"; // Standard: Musik an (startet beim ersten Tippen)
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} if (S.konto) wolkePlan(); };
 const t = k => T[S.lang][k];
 const $ = s => document.querySelector(s);
@@ -535,6 +536,7 @@ function musikmenu() {
 $("#mus").onclick = e => { e.stopPropagation(); const m = $("#musikmenu"); m.hidden = !m.hidden; $("#mus").setAttribute("aria-expanded", !m.hidden); if (!m.hidden) musikmenu(); };
 document.addEventListener("click", e => { const m = $("#musikmenu"); if (!m.hidden && !m.contains(e.target)) { m.hidden = true; $("#mus").setAttribute("aria-expanded", "false"); } });
 // Browser erlauben Ton erst nach einer Berührung: gespeicherte Musik beim ersten Tippen starten
+document.addEventListener("pointerdown", e => { const b = e.target.closest("button"); if (b && !b.disabled && S.toene !== false && !b.closest(".opts")) Musik.klick(); });
 addEventListener("pointerdown", function erst() { removeEventListener("pointerdown", erst); if (S.musik) Musik.spielen(S.musik); }, { once: true });
 $("#home").onclick = () => geh("");
 $("#cards").onclick = () => geh("karten");

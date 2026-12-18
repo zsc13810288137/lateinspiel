@@ -25,6 +25,16 @@ window.Musik = {
     if (audio) blende(0, 600, () => { audio.pause(); neu(); }); else neu();
   },
   aus() { stil = null; if (audio) { const a = audio; blende(0, 800, () => a.pause()); } },
+  // leiser Klick beim Tippen auf Knöpfe
+  klick() {
+    try {
+      if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); master = ctx.createGain(); master.gain.value = .25; master.connect(ctx.destination); }
+      ctx.resume?.(); const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = "triangle"; o.frequency.setValueAtTime(660, t); o.frequency.exponentialRampToValueAtTime(990, t + .05);
+      g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.25, t + .005); g.gain.exponentialRampToValueAtTime(.0001, t + .08);
+      o.connect(g); g.connect(master); o.start(t); o.stop(t + .1);
+    } catch (e) {}
+  },
   // kurze Klänge für richtig / falsch (Web Audio)
   effekt(ok) {
     try {
