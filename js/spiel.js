@@ -63,6 +63,7 @@ function karte() {
   bg(0);
   let jahr = 0;
   app.innerHTML = `<section class="scene">${szene("tempel", "tag", t("reise"))}<div class="cap"><h1>${t("reise")}</h1><p>${t("intro")}</p></div><button class="meinav" id="meinav" aria-label="${t("shop")}">${avatarSvg(av(), 1)}</button></section>
+  <div class="schnell"><button class="next" id="zugal">★ ${t("galerie")}</button><button class="next" id="zulad">🪙 ${t("shop")}</button></div>
   ${STAT.map(({ nr, de, en, jahr: j }) => {
     const offen = !!lek(nr), kopf = j !== jahr ? `${jahr ? "</div>" : ""}<h3 class="jahr">${esc(KURS.jahre[j]?.[S.lang] || j)}</h3><div class="path">` : "";
     jahr = j;
@@ -72,6 +73,7 @@ function karte() {
   app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => geh("lektion-" + b.dataset.l));
   app.querySelectorAll("[data-boss]").forEach(b => b.onclick = () => geh("boss-" + b.dataset.boss));
   $("#meinav").onclick = () => geh("laden");
+  $("#zugal").onclick = () => geh("galerie"); $("#zulad").onclick = () => geh("laden");
   hud(); scrollTo(0, 0);
 }
 
