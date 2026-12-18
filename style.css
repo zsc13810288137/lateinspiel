@@ -119,3 +119,10 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 @media (min-width:760px){.opt{min-height:60px;font-size:18px}.satz{font-size:23px}.wort{padding:4px 5px}}
 .backup{margin-top:28px;background:var(--card);border-radius:14px;padding:14px 18px}.backup summary{font-weight:800;cursor:pointer;min-height:32px}.backup textarea{width:100%;font:16px monospace;border-radius:10px;border:2px solid var(--line);padding:8px;background:var(--marble);color:var(--ink);margin-top:8px}
 @media(min-width:600px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:960px){.games{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* Musik */
+.musikmenu{position:fixed;z-index:9;top:calc(64px + env(safe-area-inset-top));right:max(16px,4vw);width:min(300px,calc(100vw - 32px));display:grid;gap:8px;padding:16px;border-radius:16px;background:var(--card);color:var(--ink);box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.musikmenu[hidden]{display:none}
+.mopt{min-height:46px;border-radius:12px;border:2px solid var(--line);background:var(--marble);font-weight:800;text-align:left;padding:8px 14px}
+.mopt.on{background:var(--sea);border-color:var(--sea);color:#fff}
+.mtoene{display:flex;gap:10px;align-items:center;min-height:44px}.mtoene input{width:22px;height:22px}
+#mus{font-size:20px;min-width:44px;justify-content:center}#mus.an{background:var(--gold);color:var(--deep)}

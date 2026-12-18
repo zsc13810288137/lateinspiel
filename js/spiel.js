@@ -10,7 +10,7 @@ const T = {
     zurueck:"Zur Lektion", punkte:"Punkte", neueKarte:"Neue Götterkarte!", sammlung:"Deine Götterkarten",
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
     gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
-    karte:"Zur Karte", beenden:"Beenden", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
+    karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Bei manchen iPads muss der Lautlos-Schalter aus sein.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
   en: { karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
@@ -21,7 +21,7 @@ const T = {
     zurueck:"Back to lesson", punkte:"points", neueKarte:"New god card!", sammlung:"Your god cards",
     sammlungd:"Finish all four games of a lesson with at least one star to win its card.",
     gesperrt:"Still hidden", vokhinweis:"New words from the prima N lesson text.",
-    karte:"To the map", beenden:"Quit", sichern:"Back up or move your progress", sichernd:"Copy this code and keep it safe. On another device, paste it below and tap Load.", kopieren:"Copy code", einfuegen:"Paste code here", laden:"Load", gesch:"Story", geschd:"Read the story of this lesson first. Tap a word to translate it.", lesen:"Read", uebersetzung:"Translation", gelesen:"Finished reading", zuUebungen:"To the exercises", unbekannt:"(not in the word list)" }
+    karte:"To the map", beenden:"Quit", musik:"Music", aus:"Off", roma:"Rome", graecia:"Greece", aegyptus:"Egypt", toene:"Sounds for answers", musikd:"Tap a style of music. On some iPads the silent switch must be off.", sichern:"Back up or move your progress", sichernd:"Copy this code and keep it safe. On another device, paste it below and tap Load.", kopieren:"Copy code", einfuegen:"Paste code here", laden:"Load", gesch:"Story", geschd:"Read the story of this lesson first. Tap a word to translate it.", lesen:"Read", uebersetzung:"Translation", gelesen:"Finished reading", zuUebungen:"To the exercises", unbekannt:"(not in the word list)" }
 };
 const KEY = "lateinspiel.v1";
 let S = { lang:"de", xp:0, sterne:{}, karten:[] };
@@ -49,6 +49,7 @@ const medaille = n => `<svg viewBox="0 0 200 150" aria-hidden="true"><circle cx=
 <text x="100" y="94" text-anchor="middle" font-family="Cinzel,serif" font-size="52" font-weight="800" fill="#07484f">${esc(n[0])}</text></svg>`;
 
 function hud() {
+  $("#mus").classList.toggle("an", !!S.musik);
   $("#xp").textContent = S.xp;
   $("#ncards").textContent = S.karten.length;
   $("#lang").textContent = S.lang === "de" ? "EN" : "DE";
@@ -140,6 +141,7 @@ function quiz(nr, g) {
     bs.forEach(b => b.disabled = true);
     bs[q.ok].classList.add("right");
     const fb = $("#fb");
+    if (S.toene !== false) Musik.effekt(k === q.ok);
     if (k === q.ok) { richtig++; serie++; const p = 10 + Math.min(serie - 1, 5) * 2; punkte += p;
       fb.textContent = mix(t("richtig"))[0] + "  +" + p; fb.style.color = "var(--ok)"; }
     else { serie = 0; bs[k].classList.add("wrong"); fb.textContent = t("falsch") + " " + q.opts[q.ok]; fb.style.color = "var(--red)"; }
@@ -233,6 +235,18 @@ function route() {
 }
 function geh(h) { if (location.hash.slice(1) === h) route(); else location.hash = h; }
 addEventListener("hashchange", route);
+// Musikmenü
+function musikmenu() {
+  const m = $("#musikmenu"), an = S.musik || "aus";
+  m.innerHTML = `<b>${t("musik")}</b>${["aus", ...Musik.stile].map(x => `<button class="mopt ${x === an ? "on" : ""}" data-m="${x}">${t(x)}</button>`).join("")}
+  <label class="mtoene"><input type="checkbox" id="toene" ${S.toene !== false ? "checked" : ""}> ${t("toene")}</label><p class="note">${t("musikd")}</p>`;
+  m.querySelectorAll("[data-m]").forEach(b => b.onclick = () => { S.musik = b.dataset.m === "aus" ? null : b.dataset.m; save(); S.musik ? Musik.spielen(S.musik) : Musik.aus(); musikmenu(); hud(); });
+  $("#toene").onchange = e => { S.toene = e.target.checked; save(); };
+}
+$("#mus").onclick = e => { e.stopPropagation(); const m = $("#musikmenu"); m.hidden = !m.hidden; $("#mus").setAttribute("aria-expanded", !m.hidden); if (!m.hidden) musikmenu(); };
+document.addEventListener("click", e => { const m = $("#musikmenu"); if (!m.hidden && !m.contains(e.target)) { m.hidden = true; $("#mus").setAttribute("aria-expanded", "false"); } });
+// Browser erlauben Ton erst nach einer Berührung: gespeicherte Musik beim ersten Tippen starten
+addEventListener("pointerdown", function erst() { removeEventListener("pointerdown", erst); if (S.musik) Musik.spielen(S.musik); }, { once: true });
 $("#home").onclick = () => geh("");
 $("#cards").onclick = () => geh("karten");
 $("#lang").onclick = () => { S.lang = S.lang === "de" ? "en" : "de"; save(); route(); };
