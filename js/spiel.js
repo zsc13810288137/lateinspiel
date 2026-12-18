@@ -1,6 +1,6 @@
 {
 const T = {
-  de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
+  de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", figur:"Figur", maedchen:"Mädchen", junge:"Junge", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
     g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen",
@@ -11,7 +11,7 @@ const T = {
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
     gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
     karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Freie Musik (CC0) von OpenGameArt.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
-  en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
+  en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
     g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences",
@@ -240,49 +240,49 @@ const muenzen = () => S.xp - (S.ausgegeben || 0);
 const HAUT = ["#f6d7bf", "#e8b98f", "#c68c5f", "#8d5a3b"], HAAR = ["#3b2416", "#7a4a26", "#d9a441", "#1d1d1d", "#a33b22"];
 const LADEN = {
   kleid: [
-    { id: "tunica", de: "Einfache Tunika", en: "Simple tunic", p: 0, f: "#e8dcc4" },
-    { id: "stolarosa", de: "Rosa Stola", en: "Pink stola", p: 200, f: "#e7a1b0", rand: "#e9b949" },
-    { id: "stolablau", de: "Blaue Stola", en: "Blue stola", p: 300, f: "#6f9fd8", rand: "#fff" },
-    { id: "chiton", de: "Griechischer Chiton", en: "Greek chiton", p: 400, f: "#f4f1ea", rand: "#2f5f9e", maeander: 1 },
-    { id: "peplos", de: "Safran-Peplos", en: "Saffron peplos", p: 500, f: "#e9a83a", rand: "#b8332a" },
-    { id: "kalasiris", de: "Ägyptisches Leinenkleid", en: "Egyptian linen dress", p: 600, f: "#fbf7ec", falten: 1, rand: "#3aa3a0" },
+    { id: "tunica", g: "w", de: "Einfache Tunika", en: "Simple tunic", p: 0, f: "#e8dcc4" },
+    { id: "stolarosa", g: "w", de: "Rosa Stola", en: "Pink stola", p: 200, f: "#e7a1b0", rand: "#e9b949" },
+    { id: "stolablau", g: "w", de: "Blaue Stola", en: "Blue stola", p: 300, f: "#6f9fd8", rand: "#fff" },
+    { id: "chiton", g: "w", de: "Griechischer Chiton", en: "Greek chiton", p: 400, f: "#f4f1ea", rand: "#2f5f9e", maeander: 1 },
+    { id: "peplos", g: "w", de: "Safran-Peplos", en: "Saffron peplos", p: 500, f: "#e9a83a", rand: "#b8332a" },
+    { id: "kalasiris", g: "w", de: "Ägyptisches Leinenkleid", en: "Egyptian linen dress", p: 600, f: "#fbf7ec", falten: 1, rand: "#3aa3a0" },
     { id: "toga", de: "Toga praetexta", en: "Toga praetexta", p: 800, f: "#f7f5ef", toga: 1 },
-    { id: "purpur", de: "Kaiserliches Purpurkleid", en: "Imperial purple gown", p: 1500, f: "#6b2d6b", rand: "#e9b949" },
-    { id: "tunicakurz", de: "Kurze Tunika", en: "Short tunic", p: 0, f: "#e8dcc4", kurz: 1 },
-    { id: "chitonkurz", de: "Kurzer Chiton", en: "Short chiton", p: 300, f: "#6f9fd8", kurz: 1, rand: "#fff" },
-    { id: "schendyt", de: "Ägyptischer Schurz", en: "Egyptian kilt", p: 450, f: "#fbf7ec", kurz: 1, brust: 1, falten: 1 },
-    { id: "legionaer", de: "Legionärs-Tunika", en: "Legionary tunic", p: 600, f: "#b8332a", kurz: 1, guertel: 1 },
-    { id: "togavirilis", de: "Toga virilis", en: "Toga virilis", p: 700, f: "#f7f5ef", toga: 1, streifen: "#d8d2c2" },
-    { id: "togapicta", de: "Triumph-Toga", en: "Triumphal toga", p: 1500, f: "#6b2d6b", toga: 1, streifen: "#e9b949" }
+    { id: "purpur", g: "w", de: "Kaiserliches Purpurkleid", en: "Imperial purple gown", p: 1500, f: "#6b2d6b", rand: "#e9b949" },
+    { id: "tunicakurz", g: "m", de: "Kurze Tunika", en: "Short tunic", p: 0, f: "#e8dcc4", kurz: 1 },
+    { id: "chitonkurz", g: "m", de: "Kurzer Chiton", en: "Short chiton", p: 300, f: "#6f9fd8", kurz: 1, rand: "#fff" },
+    { id: "schendyt", g: "m", de: "Ägyptischer Schurz", en: "Egyptian kilt", p: 450, f: "#fbf7ec", kurz: 1, brust: 1, falten: 1 },
+    { id: "legionaer", g: "m", de: "Legionärs-Tunika", en: "Legionary tunic", p: 600, f: "#b8332a", kurz: 1, guertel: 1 },
+    { id: "togavirilis", g: "m", de: "Toga virilis", en: "Toga virilis", p: 700, f: "#f7f5ef", toga: 1, streifen: "#d8d2c2" },
+    { id: "togapicta", g: "m", de: "Triumph-Toga", en: "Triumphal toga", p: 1500, f: "#6b2d6b", toga: 1, streifen: "#e9b949" }
   ],
   umhang: [
     { id: "", de: "Kein Umhang", en: "No cloak", p: 0 },
-    { id: "pallagruen", de: "Grüne Palla", en: "Green palla", p: 250, f: "#5c9e7a" },
+    { id: "pallagruen", g: "w", de: "Grüne Palla", en: "Green palla", p: 250, f: "#5c9e7a" },
     { id: "himation", de: "Blaues Himation", en: "Blue himation", p: 350, f: "#3c6fb0" },
-    { id: "pallapurpur", de: "Purpur-Palla", en: "Purple palla", p: 700, f: "#8e3b8e" },
-    { id: "chlamys", de: "Griechische Chlamys", en: "Greek chlamys", p: 300, f: "#c8a05a" },
-    { id: "paludamentum", de: "Roter Feldherrnmantel", en: "Red general's cloak", p: 650, f: "#a8282c" }
+    { id: "pallapurpur", g: "w", de: "Purpur-Palla", en: "Purple palla", p: 700, f: "#8e3b8e" },
+    { id: "chlamys", g: "m", de: "Griechische Chlamys", en: "Greek chlamys", p: 300, f: "#c8a05a" },
+    { id: "paludamentum", g: "m", de: "Roter Feldherrnmantel", en: "Red general's cloak", p: 650, f: "#a8282c" }
   ],
   kopf: [
     { id: "", de: "Nichts", en: "Nothing", p: 0 },
-    { id: "blumen", de: "Blumenkranz", en: "Flower wreath", p: 150 },
+    { id: "blumen", g: "w", de: "Blumenkranz", en: "Flower wreath", p: 150 },
     { id: "lorbeer", de: "Lorbeerkranz", en: "Laurel wreath", p: 300 },
-    { id: "uraeus", de: "Ägyptisches Stirnband", en: "Egyptian headband", p: 500 },
-    { id: "diadem", de: "Goldenes Diadem", en: "Golden diadem", p: 900 },
-    { id: "helm", de: "Helm der Minerva", en: "Minerva's helmet", p: 1200 },
-    { id: "petasos", de: "Flügelhut des Merkur", en: "Mercury's winged hat", p: 450 },
-    { id: "galea", de: "Legionärshelm", en: "Legionary helmet", p: 800 },
-    { id: "nemes", de: "Pharaonen-Kopftuch", en: "Pharaoh's headcloth", p: 1000 }
+    { id: "uraeus", g: "w", de: "Ägyptisches Stirnband", en: "Egyptian headband", p: 500 },
+    { id: "diadem", g: "w", de: "Goldenes Diadem", en: "Golden diadem", p: 900 },
+    { id: "helm", g: "w", de: "Helm der Minerva", en: "Minerva's helmet", p: 1200 },
+    { id: "petasos", g: "m", de: "Flügelhut des Merkur", en: "Mercury's winged hat", p: 450 },
+    { id: "galea", g: "m", de: "Legionärshelm", en: "Legionary helmet", p: 800 },
+    { id: "nemes", g: "m", de: "Pharaonen-Kopftuch", en: "Pharaoh's headcloth", p: 1000 }
   ],
   schmuck: [
     { id: "", de: "Kein Schmuck", en: "No jewellery", p: 0 },
-    { id: "perlen", de: "Perlenkette", en: "Pearl necklace", p: 200 },
-    { id: "reifen", de: "Goldene Armreifen", en: "Golden bangles", p: 300 },
+    { id: "perlen", g: "w", de: "Perlenkette", en: "Pearl necklace", p: 200 },
+    { id: "reifen", g: "w", de: "Goldene Armreifen", en: "Golden bangles", p: 300 },
     { id: "usekh", de: "Ägyptischer Halskragen", en: "Egyptian collar", p: 700 },
-    { id: "bulla", de: "Goldene Bulla", en: "Golden bulla", p: 150 }
+    { id: "bulla", g: "m", de: "Goldene Bulla", en: "Golden bulla", p: 150 }
   ]
 };
-const AV0 = { haut: 0, haar: 0, frisur: "dutt", kleid: "tunica", umhang: "", kopf: "", schmuck: "" };
+const AV0 = { g: "w", haut: 0, haar: 0, frisur: "dutt", kleid: "tunica", umhang: "", kopf: "", schmuck: "" };
 const av = () => Object.assign({}, AV0, S.avatar);
 const hat = id => !id || Object.values(LADEN).some(l => l.some(x => x.id === id && !x.p)) || (S.besitz || []).includes(id);
 const ding = (k, id) => LADEN[k].find(x => x.id === id) || LADEN[k][0];
@@ -326,23 +326,31 @@ function avatarSvg(a = av(), klein) {
   if (a.kopf === "helm") s += `<path d="M64 60 Q64 22 100 22 Q136 22 136 60 L128 60 Q126 40 100 40 Q74 40 72 60 Z" fill="#c9cdd2" stroke="#8a9096"/><path d="M84 22 Q100 -6 116 22 Z" fill="#d64545"/>`;
   return s + "</svg>";
 }
+const passt = (x, g) => !x.g || x.g === g, FRISUR = { w: ["dutt", "lang", "locken"], m: ["kurz", "locken"] };
 function laden() {
   bg(0); const a = av(), lg = S.lang;
-  const reihe = (k) => `<h3 class="regal">${t("k_" + k)}</h3><div class="shop">${LADEN[k].map(x => {
+  const reihe = (k) => `<h3 class="regal">${t("k_" + k)}</h3><div class="shop">${LADEN[k].filter(x => passt(x, a.g)).sort((x, y) => x.p - y.p).map(x => {
     const besitzt = hat(x.id), an = a[k] === x.id, kann = muenzen() >= x.p;
     const probe = Object.assign({}, a, { [k]: x.id });
     return `<button class="ware ${an ? "on" : ""} ${!besitzt && !kann ? "zuteuer" : ""}" data-k="${k}" data-id="${x.id}">${avatarSvg(probe, 1)}<b>${esc(x[lg])}</b><small>${an ? t("traegt") : besitzt ? t("anziehen") : "🪙 " + x.p}</small></button>`;
   }).join("")}</div>`;
   app.innerHTML = `<div class="lesson-head"><h2>${t("shop")}</h2><p>${t("ladend")}</p></div>
   <div class="ankleide"><div class="spiegel">${avatarSvg(a)}</div><div class="wahl">
+  <p><b>${t("figur")}</b> ${[["w", "maedchen"], ["m", "junge"]].map(([g, k]) => `<button class="next ghost klein ${a.g === g ? "on" : ""}" data-figur="${g}">${t(k)}</button>`).join(" ")}</p>
   <p><b>${t("haut")}</b> ${HAUT.map((c, i) => `<button class="farbe ${a.haut === i ? "on" : ""}" style="background:${c}" data-haut="${i}" aria-label="${i}"></button>`).join("")}</p>
   <p><b>${t("haar")}</b> ${HAAR.map((c, i) => `<button class="farbe ${a.haar === i ? "on" : ""}" style="background:${c}" data-haar="${i}" aria-label="${i}"></button>`).join("")}</p>
-  <p><b>${t("frisur")}</b> ${["dutt", "lang", "kurz", "locken"].map(f => `<button class="next ghost klein ${a.frisur === f ? "on" : ""}" data-frisur="${f}">${t(f)}</button>`).join(" ")}</p>
+  <p><b>${t("frisur")}</b> ${FRISUR[a.g].map(f => `<button class="next ghost klein ${a.frisur === f ? "on" : ""}" data-frisur="${f}">${t(f)}</button>`).join(" ")}</p>
   <p class="geld">🪙 ${muenzen()} ${t("muenzen")}</p></div></div>
   ${["kleid", "umhang", "kopf", "schmuck"].map(reihe).join("")}<div class="row"><button class="next" id="tomap">${t("karte")}</button></div>`;
   const setz = o => { S.avatar = Object.assign(av(), o); save(); laden(); };
   app.querySelectorAll("[data-haut]").forEach(b => b.onclick = () => setz({ haut: +b.dataset.haut }));
   app.querySelectorAll("[data-haar]").forEach(b => b.onclick = () => setz({ haar: +b.dataset.haar }));
+  app.querySelectorAll("[data-figur]").forEach(b => b.onclick = () => {
+    const g = b.dataset.figur, o = { g }; if (g === a.g) return;
+    for (const k of ["kleid", "umhang", "kopf", "schmuck"]) { const x = ding(k, a[k]); if (!passt(x, g)) o[k] = k === "kleid" ? (g === "m" ? "tunicakurz" : "tunica") : ""; }
+    if (!FRISUR[g].includes(a.frisur)) o.frisur = FRISUR[g][0];
+    setz(o);
+  });
   app.querySelectorAll("[data-frisur]").forEach(b => b.onclick = () => setz({ frisur: b.dataset.frisur }));
   app.querySelectorAll(".ware").forEach(b => b.onclick = () => {
     const k = b.dataset.k, id = b.dataset.id, x = ding(k, id);

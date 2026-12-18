@@ -23,11 +23,11 @@ window.KURS = {
     { nr: 1, von: 1, bis: 4, de: "Minotaurus", en: "Minotaur", farbe: "#8a5a3a", hoerner: 1, augen: 2 },
     { nr: 2, von: 5, bis: 8, de: "Medusa", en: "Medusa", farbe: "#7fae7a", schlangen: 1, augen: 2 },
     { nr: 3, von: 9, bis: 12, de: "Zyklop", en: "Cyclops", farbe: "#7d8fa8", augen: 1 },
-    { nr: 4, von: 13, bis: 16, de: "Hydra", en: "Hydra", farbe: "#3f7a5a", koepfe: 3, augen: 2 },
-    { nr: 5, von: 17, bis: 20, de: "Kerberos", en: "Cerberus", farbe: "#3d3a44", koepfe: 3, ohren: 1, augen: 2 },
-    { nr: 6, von: 21, bis: 24, de: "Chimära", en: "Chimera", farbe: "#d98b3a", maehne: 1, hoerner: 1, augen: 2 },
-    { nr: 7, von: 25, bis: 28, de: "Sphinx", en: "Sphinx", farbe: "#d9b26a", nemes: 1, augen: 2 },
-    { nr: 8, von: 29, bis: 30, de: "Skylla", en: "Scylla", farbe: "#8e5ab0", tentakel: 1, augen: 2 }
+    { nr: 4, von: 13, bis: 15, de: "Hydra", en: "Hydra", farbe: "#3f7a5a", koepfe: 3, augen: 2 },
+    { nr: 5, von: 16, bis: 19, de: "Kerberos", en: "Cerberus", farbe: "#3d3a44", koepfe: 3, ohren: 1, augen: 2 },
+    { nr: 6, von: 20, bis: 23, de: "Chimära", en: "Chimera", farbe: "#d98b3a", maehne: 1, hoerner: 1, augen: 2 },
+    { nr: 7, von: 24, bis: 27, de: "Sphinx", en: "Sphinx", farbe: "#d9b26a", nemes: 1, augen: 2 },
+    { nr: 8, von: 28, bis: 30, de: "Skylla", en: "Scylla", farbe: "#8e5ab0", tentakel: 1, augen: 2 }
   ],
   // Wörter, die in allen Geschichten nachschlagbar sein sollen (Namen, häufige Formen)
   glossar: {
