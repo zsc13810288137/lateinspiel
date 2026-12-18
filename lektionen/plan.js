@@ -6,7 +6,7 @@
 //         jahr = Schuljahr (für die Überschriften auf der Karte), datei = true sobald lektionen/Lxx.js existiert.
 window.KURS = {
   buch: "prima N",
-  jahre: { 6: { de: "Klasse 6", en: "Year 6" }, 7: { de: "Klasse 7", en: "Year 7" }, 8: { de: "Klasse 8", en: "Year 8" } },
+  jahre: { 6: { de: "Klasse 6", en: "Year 6" }, 7: { de: "Klasse 7", en: "Year 7" }, 8: { de: "Klasse 8", en: "Year 8" }, 9: { de: "Klasse 9", en: "Year 9" } },
   // Galerie: antike Bilder, die mit Sternen freigeschaltet werden (Bilder in bilder/, Lizenzen in bilder/LIZENZEN.md)
   galerie: [
     { id: "terentius", sterne: 5, de: "Das Ehepaar aus Pompeji", en: "The couple from Pompeii", ort: "Pompeji, um 60 n. Chr.", ortEn: "Pompeii, around AD 60", text: { de: "Der Bäcker Terentius Neo und seine Frau ließen sich wie auf einem Hochzeitsfoto malen. Er hält eine Buchrolle, sie eine Schreibtafel und einen Griffel – beide wollen zeigen, dass sie lesen und schreiben können.", en: "The baker Terentius Neo and his wife had themselves painted like a wedding photo. He holds a scroll, she a writing tablet and stylus – both want to show that they can read and write." } },
@@ -31,7 +31,8 @@ window.KURS = {
     { nr: 9, von: 31, bis: 34, de: "Harpyie", en: "Harpy", farbe: "#7a6a9e", ohren: 1, augen: 2 },
     { nr: 10, von: 35, bis: 38, de: "Python", en: "Python", farbe: "#4a7a2a", schlangen: 1, augen: 2 },
     { nr: 11, von: 39, bis: 42, de: "Charybdis", en: "Charybdis", farbe: "#1f5f8a", tentakel: 1, augen: 1 },
-    { nr: 12, von: 43, bis: 45, de: "Typhon", en: "Typhon", farbe: "#5a1a1a", koepfe: 3, hoerner: 1, maehne: 1, augen: 2 }
+    { nr: 12, von: 43, bis: 45, de: "Typhon", en: "Typhon", farbe: "#5a1a1a", koepfe: 3, hoerner: 1, maehne: 1, augen: 2 },
+    { nr: 13, von: 46, bis: 50, de: "Kronos", en: "Cronus", farbe: "#4a4a5e", hoerner: 1, maehne: 1, augen: 2 }
   ],
   // Wörter, die in allen Geschichten nachschlagbar sein sollen (Namen, häufige Formen)
   glossar: {
@@ -113,7 +114,12 @@ window.KURS = {
     { nr: 42, jahr: 8, de: "Die Seherin Veleda", en: "Veleda the seer", szene: "orakel", himmel: "nacht", datei: true },
     { nr: 43, jahr: 8, de: "Endstation Limes", en: "Last stop: the Limes", szene: "pferd", himmel: "morgen", datei: true },
     { nr: 44, jahr: 8, de: "Es geht nicht ohne Latein", en: "You can't do without Latin", szene: "haus", himmel: "tag", datei: true },
-    { nr: 45, jahr: 8, de: "Typisch germanisch?", en: "Typically Germanic?", szene: "held", himmel: "tag", datei: true }
+    { nr: 45, jahr: 8, de: "Typisch germanisch?", en: "Typically Germanic?", szene: "held", himmel: "tag", datei: true },
+    { nr: 46, jahr: 9, de: "Die Römer verstehen die Juden nicht", en: "The Romans don't understand the Jews", szene: "forum", himmel: "abend", datei: true },
+    { nr: 47, jahr: 9, de: "Gesprächsthema Christentum", en: "Talking about Christianity", szene: "stadt", himmel: "tag", datei: true },
+    { nr: 48, jahr: 9, de: "Christen auf dem Kaiserthron", en: "Christians on the imperial throne", szene: "tempel", himmel: "morgen", datei: true },
+    { nr: 49, jahr: 9, de: "Erlösung durch Isis", en: "Salvation through Isis", szene: "tempel", himmel: "nacht", datei: true },
+    { nr: 50, jahr: 9, de: "Der Weg nach Europa", en: "The road to Europe", szene: "meer", himmel: "morgen", datei: true }
   ]
 };
 
