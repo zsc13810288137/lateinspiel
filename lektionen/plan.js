@@ -9,6 +9,12 @@ window.KURS = {
   jahre: { 6: { de: "Klasse 6", en: "Year 6" }, 7: { de: "Klasse 7", en: "Year 7" }, 8: { de: "Klasse 8", en: "Year 8" } },
   // Wörter, die in allen Geschichten nachschlagbar sein sollen (Namen, häufige Formen)
   glossar: {
+    "iuvenem": { de: "den jungen Mann (Akk.)", en: "the young man (acc.)" },
+    "corpus": { de: "der Körper", en: "the body" },
+    "epistulam": { de: "den Brief (Akk.)", en: "the letter (acc.)" },
+    "locum": { de: "den Ort, den Platz (Akk.)", en: "the place (acc.)" },
+    "hanc": { de: "diese (Akk. f.)", en: "this (acc. f.)" },
+    "illorum": { de: "jener (Gen. Pl.)", en: "of those (gen. pl.)" },
     "volunt": { de: "sie wollen", en: "they want" },
     "unus": { de: "einer, ein einziger", en: "one" },
     "vocavit": { de: "er/sie rief", en: "he/she called" },
@@ -62,11 +68,11 @@ window.KURS = {
     { nr: 23, jahr: 7, de: "Keine Angst vor Gespenstern", en: "Don't be afraid of ghosts", szene: "haus", himmel: "nacht", datei: true },
     { nr: 24, jahr: 7, de: "Ein Opfer für Mars", en: "A sacrifice for Mars", szene: "tempel", himmel: "morgen", datei: true },
     { nr: 25, jahr: 7, de: "Der Triumph des Paullus", en: "The triumph of Paullus", szene: "forum", himmel: "tag", datei: true },
-    { nr: 26, jahr: 7, de: "Narziss und Echo", en: "Narcissus and Echo", szene: "orakel", himmel: "abend" },
-    { nr: 27, jahr: 7, de: "Penelope vermisst Odysseus", en: "Penelope misses Odysseus", szene: "meer", himmel: "abend" },
-    { nr: 28, jahr: 7, de: "Was steckt hinter den Naturgewalten?", en: "What lies behind the forces of nature?", szene: "tempel", himmel: "nacht" },
-    { nr: 29, jahr: 7, de: "Gespräch über Epikur", en: "A talk about Epicurus", szene: "stadt", himmel: "tag" },
-    { nr: 30, jahr: 7, de: "Die Tragödie der Antigone", en: "The tragedy of Antigone", szene: "stadt", himmel: "abend" }
+    { nr: 26, jahr: 7, de: "Narziss und Echo", en: "Narcissus and Echo", szene: "orakel", himmel: "abend", datei: true },
+    { nr: 27, jahr: 7, de: "Penelope vermisst Odysseus", en: "Penelope misses Odysseus", szene: "meer", himmel: "abend", datei: true },
+    { nr: 28, jahr: 7, de: "Was steckt hinter den Naturgewalten?", en: "What lies behind the forces of nature?", szene: "tempel", himmel: "nacht", datei: true },
+    { nr: 29, jahr: 7, de: "Gespräch über Epikur", en: "A talk about Epicurus", szene: "stadt", himmel: "tag", datei: true },
+    { nr: 30, jahr: 7, de: "Die Tragödie der Antigone", en: "The tragedy of Antigone", szene: "stadt", himmel: "abend", datei: true }
   ]
 };
 
