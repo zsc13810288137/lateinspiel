@@ -45,6 +45,7 @@ main{max-width:1240px;margin:0 auto;padding:0 max(16px,4vw) 48px}
 .vocab table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden}
 .vocab td{padding:9px 12px;border-bottom:1px solid var(--line)}
 .vocab td:first-child{font-weight:800;color:var(--sea)}
+.vocab tr.gelernt td:first-child::after{content:" ✓";color:var(--ok)}
 .note{color:var(--soft);font-size:14px}
 
 /* Quiz */

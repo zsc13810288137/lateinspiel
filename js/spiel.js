@@ -9,7 +9,7 @@ const T = {
     falsch:"Leider nicht. Richtig ist:", weiter:"Weiter", frage:"Frage", von:"von", fertig:"Geschafft!", nochmal:"Nochmal",
     zurueck:"Zur Lektion", punkte:"Punkte", neueKarte:"Neue Götterkarte!", sammlung:"Deine Götterkarten",
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
-    gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
+    gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.", vokstand:"✓ = schon einmal richtig. Die Vokabelspiele fragen zuerst Wörter, die noch fehlen oder falsch waren.",
     karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Freie Musik (CC0) von OpenGameArt.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
   en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", kleiderschrank:"Wardrobe", bib:"Library", bibd:"Almost every lesson has a scroll with an extra story. It unlocks once you have finished the lesson. Read it and answer three questions to earn coins. Finish all the scrolls of a school year for a bonus!", gesperrt:"Finish lesson % first", zufragen:"To the questions", rollefrage:"Question", rollefertig:"Scroll completed!", jahrbonus:"All scrolls of % read: +100 coins bonus!", lesen:"Read", rolle:"Scroll", galeriek:"Gallery", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
@@ -20,7 +20,7 @@ const T = {
     falsch:"Not quite. The answer is:", weiter:"Next", frage:"Question", von:"of", fertig:"Done!", nochmal:"Play again",
     zurueck:"Back to lesson", punkte:"points", neueKarte:"New god card!", sammlung:"Your god cards",
     sammlungd:"Finish all four games of a lesson with at least one star to win its card.",
-    gesperrt:"Still hidden", vokhinweis:"New words from the prima N lesson text.",
+    gesperrt:"Still hidden", vokhinweis:"New words from the prima N lesson text.", vokstand:"✓ = answered correctly at least once. The word games ask missing or wrong words first.",
     karte:"To the map", beenden:"Quit", musik:"Music", aus:"Off", roma:"Rome", graecia:"Greece", aegyptus:"Egypt", toene:"Sounds for answers", musikd:"Tap a style of music. Free music (CC0) from OpenGameArt.", sichern:"Back up or move your progress", sichernd:"Copy this code and keep it safe. On another device, paste it below and tap Load.", kopieren:"Copy code", einfuegen:"Paste code here", laden:"Load", gesch:"Story", geschd:"Read the story of this lesson first. Tap a word to translate it.", lesen:"Read", uebersetzung:"Translation", gelesen:"Finished reading", zuUebungen:"To the exercises", unbekannt:"(not in the word list)" }
 };
 const KEY = "lateinspiel.v1";
@@ -97,8 +97,8 @@ function lektion(nr) {
   <div class="gram"><b>${t("grammatik")}:</b> ${L.grammatik[S.lang]}</div>
   ${L.geschichte ? `<button class="story" id="story"><span><h3>${t("gesch")}: ${esc(L.geschichte.titel[S.lang])}</h3><p>${t("geschd")}</p></span><span class="stars">${S.gelesen?.includes(nr) ? "★" : "☆"}</span></button>` : ""}
   <div class="games">${SPIELE.map(g => `<button class="game" data-g="${g}"><h3>${t(g)}</h3><p>${t(g + "d")}</p><span class="stars">${sternText(sterneVon(nr, g))}</span></button>`).join("")}</div>
-  <section class="vocab"><h3>${t("vokabeln")}</h3><p class="note">${t("vokhinweis")}</p>
-  <div class="scroll"><table>${L.vokabeln.map(v => `<tr><td>${esc(v.la)}${v.pl ? ", Pl. " + esc(v.pl) : ""}</td><td>${esc(v[S.lang])}</td></tr>`).join("")}</table></div></section>`;
+  <section class="vocab"><h3>${t("vokabeln")} · ${L.vokabeln.filter(v => vokGelernt(nr, v)).length}/${L.vokabeln.length} ✓</h3><p class="note">${t("vokhinweis")} ${t("vokstand")}</p>
+  <div class="scroll"><table>${L.vokabeln.map(v => `<tr${vokGelernt(nr, v) ? ' class="gelernt"' : ""}><td>${esc(v.la)}${v.pl ? ", Pl. " + esc(v.pl) : ""}</td><td>${esc(v[S.lang])}</td></tr>`).join("")}</table></div></section>`;
   app.querySelectorAll("[data-g]").forEach(b => b.onclick = () => geh(`spiel-${nr}-${b.dataset.g}`));
   if (L.geschichte) $("#story").onclick = () => geh("geschichte-" + nr);
   hud(); scrollTo(0, 0);
@@ -109,11 +109,20 @@ function frage(ask, big, richtig, falsche) {
   const opts = mix([richtig, ...[...new Set(falsche)].filter(x => x && x !== richtig).slice(0, 3)]);
   return { ask, big, opts, ok: opts.indexOf(richtig) };
 }
+// Vokabel-Lernstand: S.vok["nr|la"] = { r: richtig, f: falsch }. Neue und falsch beantwortete Wörter kommen zuerst dran.
+const vokKey = (nr, v) => nr + "|" + v.la;
+const vokGelernt = (nr, v) => ((S.vok || {})[vokKey(nr, v)] || {}).r > 0;
+function vokWahl(nr, V, n) {
+  const st = v => (S.vok || {})[vokKey(nr, v)] || { r: 0, f: 0 };
+  const W = mix(V), schwach = W.filter(v => st(v).f > st(v).r).sort((a, b) => (st(a).r - st(a).f) - (st(b).r - st(b).f));
+  const neu = W.filter(v => !st(v).r && !st(v).f), rest = W.filter(v => !schwach.includes(v) && !neu.includes(v)).sort((a, b) => st(a).r - st(b).r);
+  return [...new Set([...schwach.slice(0, 4), ...neu, ...schwach, ...rest])].slice(0, n);
+}
 function fragen(L, g) {
-  const V = L.vokabeln, lg = S.lang;
+  const V = L.vokabeln, lg = S.lang, mitKey = (v, q) => Object.assign(q, { vk: vokKey(L.nr, v) });
   const andere = (v, f) => mix(V.filter(w => w !== v && w[lg] !== v[lg])).sort((a, b) => (b.art === v.art) - (a.art === v.art)).map(f);
-  if (g === "g1") return pick(V, 10).map(v => frage(t("was"), v.la, v[lg], andere(v, w => w[lg])));
-  if (g === "g2") return pick(V, 10).map(v => frage(t("wie"), v[lg], v.la, andere(v, w => w.la)));
+  if (g === "g1") return mix(vokWahl(L.nr, V, 10)).map(v => mitKey(v, frage(t("was"), v.la, v[lg], andere(v, w => w[lg]))));
+  if (g === "g2") return mix(vokWahl(L.nr, V, 10)).map(v => mitKey(v, frage(t("wie"), v[lg], v.la, andere(v, w => w.la))));
   if (g === "g4") return mix(L.saetze).map(s => frage(t("uebers"), s.la, s[lg][0], s[lg].slice(1)));
   // g3 Formen
   const qs = [];
@@ -158,6 +167,7 @@ function quiz(nr, g) {
     bs[q.ok].classList.add("right");
     const fb = $("#fb");
     if (S.toene !== false) Musik.effekt(k === q.ok);
+    if (q.vk) { S.vok = S.vok || {}; const w = S.vok[q.vk] = S.vok[q.vk] || { r: 0, f: 0 }; k === q.ok ? w.r++ : w.f++; }
     if (k === q.ok) { richtig++; serie++; const p = 10 + Math.min(serie - 1, 5) * 2; punkte += p;
       fb.textContent = mix(t("richtig"))[0] + "  +" + p; fb.style.color = "var(--ok)"; }
     else { serie = 0; bs[k].classList.add("wrong"); fb.textContent = t("falsch") + " " + q.opts[q.ok]; fb.style.color = "var(--red)"; }
@@ -518,6 +528,7 @@ function mischen(a, b) {
   m.bosse = Object.assign({}, b.bosse, a.bosse);
   m.rollen = Object.assign({}, b.rollen); for (const k in a.rollen || {}) m.rollen[k] = Math.max(a.rollen[k], m.rollen[k] || 0);
   m.rollenJahr = U("rollenJahr");
+  m.vok = Object.assign({}, b.vok); for (const k in a.vok || {}) { const x = a.vok[k], y = m.vok[k] || { r: 0, f: 0 }; m.vok[k] = { r: Math.max(x.r, y.r), f: Math.max(x.f, y.f) }; }
   m.avatar = a.avatar || b.avatar;
   return m;
 }
