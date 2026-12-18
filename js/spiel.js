@@ -202,7 +202,7 @@ function sammlung() {
 // Ansichten über den Hash: #lektion-3, #spiel-3-g2, #karten. Zurück-Taste im Browser funktioniert.
 // Wörterbuch aus allen Lektionen bis nr (Grundform, Plural, Verbformen) + glossar der Geschichte
 function woerterbuch(nr) {
-  const W = {}, rein = x => x.toLowerCase().replace(/\(.*?\)|[?!.,;:„“"…–]/g, "").trim();
+  const W = {}, rein = x => x.toLowerCase().replace(/\(.*?\)|[?!.,;:„“‚‘"…–]/g, "").trim();
   Object.values(LEK).filter(L => L.nr <= nr).forEach(L => L.vokabeln.forEach(v => {
     const keys = [...(v.la.match(/\((.*?)\)/)?.[1] || "").split(/[\/,\s]+/), ...rein(v.la).split(/[\/,\s]+/), v.pl, ...(v.pr || [])].filter(Boolean).map(rein);
     const adj = v.la.match(/^(\w+?)(us|er), (-a|\w+a), (-um|\w+um)/);
