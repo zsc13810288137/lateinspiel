@@ -174,3 +174,7 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .schnell{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:16px 0 4px}.schnell .next{background:linear-gradient(90deg,#c98a1e,#e9b949);color:#3b2410}
 .konto form,.konto>div{width:100%;max-width:420px;margin:0 auto}
 .konto label{display:block;font-weight:800;margin:10px 0}.konto input{display:block;width:100%;margin-top:6px;padding:12px;font:inherit;font-size:1.1rem;border:2px solid #d8cfb8;border-radius:12px}
+.path{grid-template-columns:1fr}@media(min-width:460px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:900px){.path{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.stop.boss{grid-column:1/-1;justify-content:center;gap:16px;min-height:88px;padding:10px 18px;box-shadow:0 6px 18px rgba(90,30,58,.25)}
+.stop.boss .mon{flex:none;width:72px;height:72px;display:grid;place-items:center}.stop.boss .mon svg{width:100%;height:100%}
+.stop.boss b{font-size:19px}.stop.boss.done{background:linear-gradient(90deg,#3d5a2a,#6b8e3b)}

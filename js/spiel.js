@@ -1,6 +1,6 @@
 {
 const T = {
-  de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", k_kleid:"Kleider", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleider aus Rom, Griechenland und Ägypten. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
+  de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
     g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen",
@@ -11,7 +11,7 @@ const T = {
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
     gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
     karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Freie Musik (CC0) von OpenGameArt.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
-  en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", k_kleid:"Dresses", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
+  en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
     g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences",
@@ -81,7 +81,7 @@ const SPIELE = ["g1", "g2", "g3", "g4"];
 function bossStop(nr) {
   const B = (KURS.bosse || []).find(b => b.bis === nr); if (!B) return "";
   const offen = !!lek(B.bis), besiegt = (S.bosse || {})[B.nr];
-  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>`;
+  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="mon">${monsterSvg(B)}</span><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>`;
 }
 function lektion(nr) {
   const L = lek(nr); if (!L) return karte();
@@ -247,13 +247,21 @@ const LADEN = {
     { id: "peplos", de: "Safran-Peplos", en: "Saffron peplos", p: 500, f: "#e9a83a", rand: "#b8332a" },
     { id: "kalasiris", de: "Ägyptisches Leinenkleid", en: "Egyptian linen dress", p: 600, f: "#fbf7ec", falten: 1, rand: "#3aa3a0" },
     { id: "toga", de: "Toga praetexta", en: "Toga praetexta", p: 800, f: "#f7f5ef", toga: 1 },
-    { id: "purpur", de: "Kaiserliches Purpurkleid", en: "Imperial purple gown", p: 1500, f: "#6b2d6b", rand: "#e9b949" }
+    { id: "purpur", de: "Kaiserliches Purpurkleid", en: "Imperial purple gown", p: 1500, f: "#6b2d6b", rand: "#e9b949" },
+    { id: "tunicakurz", de: "Kurze Tunika", en: "Short tunic", p: 0, f: "#e8dcc4", kurz: 1 },
+    { id: "chitonkurz", de: "Kurzer Chiton", en: "Short chiton", p: 300, f: "#6f9fd8", kurz: 1, rand: "#fff" },
+    { id: "schendyt", de: "Ägyptischer Schurz", en: "Egyptian kilt", p: 450, f: "#fbf7ec", kurz: 1, brust: 1, falten: 1 },
+    { id: "legionaer", de: "Legionärs-Tunika", en: "Legionary tunic", p: 600, f: "#b8332a", kurz: 1, guertel: 1 },
+    { id: "togavirilis", de: "Toga virilis", en: "Toga virilis", p: 700, f: "#f7f5ef", toga: 1, streifen: "#d8d2c2" },
+    { id: "togapicta", de: "Triumph-Toga", en: "Triumphal toga", p: 1500, f: "#6b2d6b", toga: 1, streifen: "#e9b949" }
   ],
   umhang: [
     { id: "", de: "Kein Umhang", en: "No cloak", p: 0 },
     { id: "pallagruen", de: "Grüne Palla", en: "Green palla", p: 250, f: "#5c9e7a" },
     { id: "himation", de: "Blaues Himation", en: "Blue himation", p: 350, f: "#3c6fb0" },
-    { id: "pallapurpur", de: "Purpur-Palla", en: "Purple palla", p: 700, f: "#8e3b8e" }
+    { id: "pallapurpur", de: "Purpur-Palla", en: "Purple palla", p: 700, f: "#8e3b8e" },
+    { id: "chlamys", de: "Griechische Chlamys", en: "Greek chlamys", p: 300, f: "#c8a05a" },
+    { id: "paludamentum", de: "Roter Feldherrnmantel", en: "Red general's cloak", p: 650, f: "#a8282c" }
   ],
   kopf: [
     { id: "", de: "Nichts", en: "Nothing", p: 0 },
@@ -261,38 +269,48 @@ const LADEN = {
     { id: "lorbeer", de: "Lorbeerkranz", en: "Laurel wreath", p: 300 },
     { id: "uraeus", de: "Ägyptisches Stirnband", en: "Egyptian headband", p: 500 },
     { id: "diadem", de: "Goldenes Diadem", en: "Golden diadem", p: 900 },
-    { id: "helm", de: "Helm der Minerva", en: "Minerva's helmet", p: 1200 }
+    { id: "helm", de: "Helm der Minerva", en: "Minerva's helmet", p: 1200 },
+    { id: "petasos", de: "Flügelhut des Merkur", en: "Mercury's winged hat", p: 450 },
+    { id: "galea", de: "Legionärshelm", en: "Legionary helmet", p: 800 },
+    { id: "nemes", de: "Pharaonen-Kopftuch", en: "Pharaoh's headcloth", p: 1000 }
   ],
   schmuck: [
     { id: "", de: "Kein Schmuck", en: "No jewellery", p: 0 },
     { id: "perlen", de: "Perlenkette", en: "Pearl necklace", p: 200 },
     { id: "reifen", de: "Goldene Armreifen", en: "Golden bangles", p: 300 },
-    { id: "usekh", de: "Ägyptischer Halskragen", en: "Egyptian collar", p: 700 }
+    { id: "usekh", de: "Ägyptischer Halskragen", en: "Egyptian collar", p: 700 },
+    { id: "bulla", de: "Goldene Bulla", en: "Golden bulla", p: 150 }
   ]
 };
 const AV0 = { haut: 0, haar: 0, frisur: "dutt", kleid: "tunica", umhang: "", kopf: "", schmuck: "" };
 const av = () => Object.assign({}, AV0, S.avatar);
-const hat = id => !id || id === "tunica" || (S.besitz || []).includes(id);
+const hat = id => !id || Object.values(LADEN).some(l => l.some(x => x.id === id && !x.p)) || (S.besitz || []).includes(id);
 const ding = (k, id) => LADEN[k].find(x => x.id === id) || LADEN[k][0];
 function avatarSvg(a = av(), klein) {
   const haut = HAUT[a.haut] || HAUT[0], haar = HAAR[a.haar] || HAAR[0], K = ding("kleid", a.kleid), U = ding("umhang", a.umhang);
-  const kleid = "M72 118 Q100 110 128 118 L150 272 Q100 280 50 272 Z";
+  const h = K.kurz ? 212 : 272, stoff = K.brust ? haut : K.f;
+  const kleid = K.kurz ? "M72 118 Q100 110 128 118 L142 212 Q100 220 58 212 Z" : "M72 118 Q100 110 128 118 L150 272 Q100 280 50 272 Z";
   let s = `<svg viewBox="0 0 200 285" class="avatar${klein ? " klein" : ""}" aria-hidden="true">`;
   if (a.frisur === "lang") s += `<path d="M62 70 Q60 30 100 28 Q140 30 138 70 L144 150 Q100 160 56 150 Z" fill="${haar}"/>`;
   s += `<ellipse cx="62" cy="185" rx="11" ry="52" fill="${haut}" transform="rotate(8 62 185)"/><ellipse cx="138" cy="185" rx="11" ry="52" fill="${haut}" transform="rotate(-8 138 185)"/>`;
   if (a.schmuck === "reifen") s += `<g fill="none" stroke="#e9b949" stroke-width="5"><path d="M50 205 q12 5 22 0"/><path d="M128 205 q12 5 22 0"/></g>`;
-  s += `<rect x="90" y="96" width="20" height="24" fill="${haut}"/><path d="${kleid}" fill="${K.f}"/>`;
-  s += `<path d="M72 118 L56 165 L74 168 L80 128 Z M128 118 L144 165 L126 168 L120 128 Z" fill="${K.f}"/>`;
-  if (K.falten) s += `<g stroke="#d8cfb8" stroke-width="2">${[70, 85, 100, 115, 130].map(x => `<line x1="${100 + (x - 100) * .4}" y1="125" x2="${x}" y2="270"/>`).join("")}</g>`;
-  if (K.rand) s += `<path d="M53 255 Q100 263 147 255 L149 268 Q100 276 51 268 Z" fill="${K.rand}"/><path d="M84 116 Q100 130 116 116" fill="none" stroke="${K.rand}" stroke-width="5"/>`;
+  if (K.kurz) s += `<rect x="74" y="200" width="18" height="66" rx="8" fill="${haut}"/><rect x="108" y="200" width="18" height="66" rx="8" fill="${haut}"/><path d="M70 262 h26 v8 h-26 Z M104 262 h26 v8 h-26 Z" fill="#7a4a26"/><path d="M78 248 l14 8 M78 256 l14 -8 M112 248 l14 8 M112 256 l14 -8" stroke="#7a4a26" stroke-width="2.5"/>`;
+  s += `<rect x="90" y="96" width="20" height="24" fill="${haut}"/><path d="${kleid}" fill="${stoff}"/>`;
+  s += `<path d="M72 118 L56 165 L74 168 L80 128 Z M128 118 L144 165 L126 168 L120 128 Z" fill="${stoff}"/>`;
+  if (K.brust) s += `<path d="M62 168 Q100 160 138 168 L142 212 Q100 220 58 212 Z" fill="${K.f}"/><path d="M62 166 Q100 158 138 166 L138 174 Q100 166 62 174 Z" fill="#e9b949"/><path d="M100 172 L92 214 L108 214 Z" fill="#e9b949" opacity=".8"/>`;
+  if (K.falten) s += `<g stroke="#d8cfb8" stroke-width="2">${[70, 85, 100, 115, 130].map(x => `<line x1="${100 + (x - 100) * .4}" y1="${K.brust ? 175 : 125}" x2="${x - (K.kurz ? (x - 100) * .15 : 0)}" y2="${h - 2}"/>`).join("")}</g>`;
+  if (K.rand) s += `<path d="M${K.kurz ? 60 : 53} ${h - 17} Q100 ${h - 9} ${K.kurz ? 140 : 147} ${h - 17} L${K.kurz ? 142 : 149} ${h - 4} Q100 ${h + 4} ${K.kurz ? 58 : 51} ${h - 4} Z" fill="${K.rand}"/><path d="M84 116 Q100 130 116 116" fill="none" stroke="${K.rand}" stroke-width="5"/>`;
   if (K.maeander) s += `<path d="M55 261 ${Array.from({ length: 9 }, (_, i) => `h5 v-5 h5 v5`).join(" ")}" fill="none" stroke="#fff" stroke-width="2"/>`;
-  if (K.toga) s += `<path d="M76 118 L92 118 L150 250 L138 262 Z" fill="#7b2d7b"/><path d="M50 268 Q100 278 150 268" stroke="#7b2d7b" stroke-width="6" fill="none"/>`;
+  if (K.guertel) s += `<path d="M64 168 Q100 160 136 168 L137 178 Q100 170 63 178 Z" fill="#5a3a1e"/>${[76, 88, 100, 112, 124].map(x => `<circle cx="${x}" cy="171" r="2.5" fill="#e9b949"/>`).join("")}<g stroke="#5a3a1e" stroke-width="4">${[92, 100, 108].map(x => `<line x1="${x}" y1="176" x2="${x}" y2="204"/>`).join("")}</g>`;
+  if (K.toga) s += `<path d="M76 118 L92 118 L150 250 L138 262 Z" fill="${K.streifen || "#7b2d7b"}"/><path d="M50 268 Q100 278 150 268" stroke="${K.streifen || "#7b2d7b"}" stroke-width="6" fill="none"/>`;
   if (U.f) s += `<path d="M70 118 Q100 104 132 118 L150 230 Q138 236 128 226 L118 140 Q100 150 82 140 L64 200 Q58 204 52 198 Z" fill="${U.f}" opacity=".95"/>`;
+  if (a.schmuck === "bulla") s += `<path d="M86 118 Q100 140 114 118" fill="none" stroke="#7a4a26" stroke-width="2"/><circle cx="100" cy="142" r="8" fill="#e9b949" stroke="#b8862a" stroke-width="2"/>`;
   if (a.schmuck === "perlen") s += `<g fill="#fffdf6" stroke="#cfc6b0">${[86, 92, 100, 108, 114].map((x, i) => `<circle cx="${x}" cy="${123 + (i === 2 ? 6 : i % 4 === 0 ? 0 : 4)}" r="3.5"/>`).join("")}</g>`;
   if (a.schmuck === "usekh") s += `<path d="M76 116 Q100 112 124 116 Q122 146 100 148 Q78 146 76 116 Z" fill="#e9b949"/><path d="M82 120 Q100 138 118 120" fill="none" stroke="#2f5f9e" stroke-width="4"/><path d="M80 126 Q100 148 120 126" fill="none" stroke="#3aa3a0" stroke-width="4"/>`;
   s += `<circle cx="100" cy="66" r="34" fill="${haut}"/>`;
   s += `<path d="M66 64 Q66 30 100 30 Q134 30 134 64 Q124 44 100 44 Q76 44 66 64 Z" fill="${haar}"/>`;
   if (a.frisur === "dutt") s += `<circle cx="100" cy="26" r="15" fill="${haar}"/>`;
+  if (a.frisur === "locken") s += [[68, 56], [72, 42], [82, 33], [94, 29], [106, 29], [118, 33], [128, 42], [132, 56]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="9" fill="${haar}"/>`).join("");
   s += `<circle cx="88" cy="68" r="4" fill="#2b2b2b"/><circle cx="112" cy="68" r="4" fill="#2b2b2b"/><circle cx="89.5" cy="66.5" r="1.3" fill="#fff"/><circle cx="113.5" cy="66.5" r="1.3" fill="#fff"/>
   <circle cx="81" cy="80" r="5" fill="#f2a0a0" opacity=".55"/><circle cx="119" cy="80" r="5" fill="#f2a0a0" opacity=".55"/><path d="M91 83 Q100 91 109 83" fill="none" stroke="#9a4a3a" stroke-width="2.5" stroke-linecap="round"/>`;
   if (a.kopf === "lorbeer" || a.kopf === "blumen") {
@@ -302,6 +320,9 @@ function avatarSvg(a = av(), klein) {
   }
   if (a.kopf === "diadem") s += `<path d="M72 48 Q100 30 128 48 L124 40 L114 42 L108 30 L100 38 L92 30 L86 42 L76 40 Z" fill="#e9b949" stroke="#b8862a"/><circle cx="100" cy="36" r="3.5" fill="#d64545"/>`;
   if (a.kopf === "uraeus") s += `<path d="M66 54 Q100 40 134 54" fill="none" stroke="#e9b949" stroke-width="6"/><path d="M100 46 q-6 -10 0 -16 q6 6 0 16" fill="#3aa3a0" stroke="#e9b949" stroke-width="2"/>`;
+  if (a.kopf === "petasos") s += `<path d="M70 44 Q100 10 130 44 Z" fill="#8a6a3a"/><ellipse cx="100" cy="44" rx="50" ry="9" fill="#a07a44"/><g fill="#fff" stroke="#cfc6b0">${[[52, -1], [148, 1]].map(([x, d]) => `<path d="M${x} 40 q${-14 * d} -18 ${-24 * d} -12 q${8 * d} 2 ${10 * d} 6 q${-10 * d} -4 ${-16 * d} 2 q${10 * d} 0 ${12 * d} 6 Z" transform="translate(${4 * d} 0)"/>`).join("")}</g>`;
+  if (a.kopf === "galea") s += `<path d="M64 62 Q64 24 100 24 Q136 24 136 62 L128 62 Q126 42 100 42 Q74 42 72 62 Z" fill="#b8a46a" stroke="#7a6a3a"/><path d="M64 60 L70 92 L80 90 L76 60 Z M136 60 L130 92 L120 90 L124 60 Z" fill="#b8a46a" stroke="#7a6a3a"/><path d="M66 62 Q100 56 134 62" stroke="#7a6a3a" stroke-width="4" fill="none"/><path d="M76 26 Q100 0 124 26 Q100 18 76 26 Z" fill="#c0282c"/>`;
+  if (a.kopf === "nemes") s += `<path d="M64 66 Q62 26 100 26 Q138 26 136 66 L146 132 L126 132 L124 70 Q100 52 76 70 L74 132 L54 132 Z" fill="#e9b949"/><g stroke="#2f5f9e" stroke-width="4" fill="none">${[38, 50].map(y => `<path d="M72 ${y} H128"/>`).join("")}${[82, 94, 106, 118].map(y => `<path d="M58 ${y} H74 M126 ${y} H142"/>`).join("")}</g><path d="M64 66 Q100 54 136 66" stroke="#2f5f9e" stroke-width="5" fill="none"/><path d="M100 54 q-6 -12 0 -18 q6 6 0 18" fill="#3aa3a0" stroke="#e9b949" stroke-width="2"/>`;
   if (a.kopf === "helm") s += `<path d="M64 60 Q64 22 100 22 Q136 22 136 60 L128 60 Q126 40 100 40 Q74 40 72 60 Z" fill="#c9cdd2" stroke="#8a9096"/><path d="M84 22 Q100 -6 116 22 Z" fill="#d64545"/>`;
   return s + "</svg>";
 }
@@ -316,7 +337,7 @@ function laden() {
   <div class="ankleide"><div class="spiegel">${avatarSvg(a)}</div><div class="wahl">
   <p><b>${t("haut")}</b> ${HAUT.map((c, i) => `<button class="farbe ${a.haut === i ? "on" : ""}" style="background:${c}" data-haut="${i}" aria-label="${i}"></button>`).join("")}</p>
   <p><b>${t("haar")}</b> ${HAAR.map((c, i) => `<button class="farbe ${a.haar === i ? "on" : ""}" style="background:${c}" data-haar="${i}" aria-label="${i}"></button>`).join("")}</p>
-  <p><b>${t("frisur")}</b> <button class="next ghost klein ${a.frisur === "dutt" ? "on" : ""}" data-frisur="dutt">${t("dutt")}</button> <button class="next ghost klein ${a.frisur === "lang" ? "on" : ""}" data-frisur="lang">${t("lang")}</button></p>
+  <p><b>${t("frisur")}</b> ${["dutt", "lang", "kurz", "locken"].map(f => `<button class="next ghost klein ${a.frisur === f ? "on" : ""}" data-frisur="${f}">${t(f)}</button>`).join(" ")}</p>
   <p class="geld">🪙 ${muenzen()} ${t("muenzen")}</p></div></div>
   ${["kleid", "umhang", "kopf", "schmuck"].map(reihe).join("")}<div class="row"><button class="next" id="tomap">${t("karte")}</button></div>`;
   const setz = o => { S.avatar = Object.assign(av(), o); save(); laden(); };
