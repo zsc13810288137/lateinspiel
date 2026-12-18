@@ -126,4 +126,4 @@ window.KURS = {
 // Sammelstelle für die Lektionsdateien
 window.Lateinspiel = { daten: {}, lektion(l) { this.daten[l.nr] = l; }, rollen: {}, rolle(r) { this.rollen[r.nr] = r; } };
 // Bibliothek: Schriftrollen (Zusatzgeschichten), je Schuljahr eine Datei
-KURS.rollenDateien = ["rollen/R6.js", "rollen/R7.js", "rollen/R8.js"];
+KURS.rollenDateien = ["rollen/R6.js", "rollen/R7.js", "rollen/R8.js", "rollen/R9.js"];
