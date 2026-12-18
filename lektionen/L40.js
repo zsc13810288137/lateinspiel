@@ -1,0 +1,66 @@
+// Lektion 40 (prima N: "500 Jahre hinterlassen Spuren")
+Lateinspiel.lektion({
+  nr: 40,
+  ort: { de: "Trier am Ende der Römerzeit", en: "Trier at the end of the Roman era" },
+  titel: { de: "500 Jahre hinterlassen Spuren", en: "500 years leave traces" },
+  grammatik: {
+    de: "<b>cum mit Konjunktiv</b> hat je nach Sinn verschiedene Bedeutungen: <b>kausal</b> „da, weil“ (cum ornata sit = da er geschmückt ist), <b>konzessiv</b> „obwohl“ (cum potentia Romana occiderit = obwohl die römische Macht untergegangen ist), <b>adversativ</b> „während (dagegen)“ (isti sermonem neglegunt, cum tu linguam conserves), <b>temporal</b> mit Konj. Plusquamperfekt „als, nachdem“ (cum legissem = nachdem ich gelesen hatte). <b>iste, ista, istud</b> = dieser (da), oft abwertend: <b>furor iste</b> = diese Raserei.",
+    en: "<b>cum with the subjunctive</b> has different meanings depending on sense: <b>causal</b> “since, because” (cum ornata sit = since it is decorated), <b>concessive</b> “although” (cum potentia Romana occiderit = although Roman power has fallen), <b>adversative</b> “whereas” (isti sermonem neglegunt, cum tu linguam conserves), <b>temporal</b> with pluperfect subj. “when, after” (cum legissem = when I had read). <b>iste, ista, istud</b> = that (of yours), often contemptuous: <b>furor iste</b> = that frenzy."
+  },
+  gott: { name: "Musen", de: "Die neun Töchter Jupiters, Schutzgöttinnen der Dichtung, Musik und Wissenschaft. Wer Gedichte schrieb, rief zuerst die Musen an – auch noch, als das Römische Reich zerfiel.", en: "The nine daughters of Jupiter, patrons of poetry, music and learning. Poets called on the Muses first – even when the Roman Empire was falling apart." },
+  geschichte: {
+    titel: { de: "Ein Brief an den Franken", en: "A letter to the Frank" },
+    einleitung: { de: "Um 470 n. Chr. herrschen in Trier fränkische Krieger. Der gallische Bischof Sidonius schreibt einen Brief an den Franken Arbogast – der wunderbar Latein kann.", en: "Around AD 470 Frankish warriors rule in Trier. The Gallic bishop Sidonius writes a letter to the Frank Arbogast – who writes excellent Latin." },
+    glossar: { "litteris": { de: "der Literatur (Dat./Abl.)", en: "literature (dat./abl.)" }, "litteras": { de: "die Literatur (Akk.)", en: "literature (acc.)" }, "romanorum": { de: "der Römer", en: "of the Romans" }, "latinam": { de: "lateinische (Akk.)", en: "Latin (acc.)" }, "romana": { de: "römische", en: "Roman" }, "sidonius": { de: "Sidonius (Bischof)", en: "Sidonius (bishop)" }, "arbogasto": { de: "dem Arbogast", en: "to Arbogast" }, "suo": { de: "seinem", en: "his" }, "salutem": { de: "einen Gruß", en: "greetings" }, "dicit": { de: "sagt", en: "says" }, "legissem": { de: "ich gelesen hatte (Konj.)", en: "I had read (subj.)" }, "gaudio": { de: "zur Freude", en: "a joy" }, "veterum": { de: "der alten", en: "of the old" }, "poetarum": { de: "der Dichter", en: "of the poets" }, "dictis": { de: "Aussprüchen", en: "sayings" }, "ornata": { de: "geschmückt", en: "decorated" }, "sit": { de: "ist (Konj.)", en: "is (subj.)" }, "repperi": { de: "ich habe gefunden", en: "I found" }, "vergilii": { de: "des Vergil", en: "of Virgil" }, "ciceronis": { de: "Ciceros", en: "of Cicero" }, "videam": { de: "ich sehe (Konj.)", en: "I see (subj.)" }, "studere": { de: "sich beschäftigen", en: "to study" }, "barbari": { de: "die Barbaren", en: "the barbarians" }, "feri": { de: "wilde", en: "wild" }, "rhenum": { de: "den Rhein", en: "the Rhine" }, "mosellam": { de: "die Mosel", en: "the Moselle" }, "isti": { de: "diese da (abwertend)", en: "those people (contemptuous)" }, "iste": { de: "dieser da (abwertend)", en: "that (contemptuous)" }, "istorum": { de: "dieser da (Gen.)", en: "of those (gen.)" }, "conserves": { de: "du bewahrst (Konj.)", en: "you preserve (subj.)" }, "retineas": { de: "du erhältst (Konj.)", en: "you keep (subj.)" }, "vivam": { de: "lebendig (Akk.)", en: "alive (acc.)" }, "colas": { de: "du pflegst (Konj.)", en: "you cultivate (subj.)" }, "natus": { de: "geboren", en: "born" }, "occiderit": { de: "untergegangen ist (Konj.)", en: "has fallen (subj.)" }, "impetu": { de: "durch den Angriff", en: "by the attack" }, "quantopere": { de: "wie sehr", en: "how much" }, "superet": { de: "überlegen ist (Konj.)", en: "surpasses (subj.)" }, "bestias": { de: "die Tiere (Akk.)", en: "beasts (acc.)" }, "latinae": { de: "lateinischen (Gen.)", en: "Latin (gen.)" }, "gente": { de: "Volk (Abl.)", en: "people (abl.)" }, "barbara": { de: "barbarischem (Abl.)", en: "barbarian (abl.)" }, "tu": { de: "du", en: "you" }, "ipse": { de: "selbst", en: "yourself" }, "per": { de: "durch", en: "through" }, "te": { de: "dich", en: "you" } },
+    saetze: [
+      { la: "Sidonius Arbogasto suo salutem dicit.", de: "Sidonius grüßt seinen Arbogast.", en: "Sidonius sends greetings to his friend Arbogast." },
+      { la: "Epistula tua, cum eam legissem, mihi maximo gaudio erat.", de: "Dein Brief bereitete mir, als ich ihn gelesen hatte, die größte Freude.", en: "Your letter, when I had read it, gave me the greatest joy." },
+      { la: "Pulcherrima est, cum veterum poetarum dictis ornata sit.", de: "Er ist wunderschön, da er mit Aussprüchen der alten Dichter geschmückt ist.", en: "It is beautiful, since it is decorated with sayings of the old poets." },
+      { la: "Repperi sententias Vergilii et Ciceronis – ita video te multos annos litteris studere.", de: "Ich habe Gedanken Vergils und Ciceros gefunden – so sehe ich, dass du dich viele Jahre mit Literatur beschäftigst.", en: "I found thoughts of Virgil and Cicero – so I see that you have studied literature for many years." },
+      { la: "Barbari feri Rhenum et Mosellam oppugnant.", de: "Wilde Barbaren greifen Rhein und Mosel an.", en: "Wild barbarians are attacking the Rhine and the Moselle." },
+      { la: "Isti sermonem Romanorum neglegunt, cum tu linguam Latinam vivam retineas.", de: "Diese da missachten die Sprache der Römer, während du die lateinische Sprache lebendig erhältst.", en: "Those people disregard the Romans' language, whereas you keep Latin alive." },
+      { la: "Furor iste litteras nescit, cum tu – barbara gente natus – artes colas.", de: "Diese Raserei kennt keine Literatur, während du – aus einem Barbarenvolk stammend – die Künste pflegst.", en: "That frenzy knows nothing of literature, whereas you – born of a barbarian people – cultivate the arts." },
+      { la: "Cum potentia Romana occiderit, tamen per te omnes vident, quantopere homo litteris superet bestias.", de: "Obwohl die römische Macht untergegangen ist, sehen doch durch dich alle, wie sehr der Mensch durch die Literatur den Tieren überlegen ist.", en: "Although Roman power has fallen, through you everyone sees how far literature raises people above beasts." }
+    ]
+  },
+  vokabeln: [
+    { la: "cum (+ Konj.)", de: "als, nachdem; da, weil; obwohl; während", en: "when, after; since; although; whereas", art: "x" },
+    { la: "iste, ista, istud", de: "dieser (da), der da (oft abwertend)", en: "that (of yours), often contemptuous", art: "x" },
+    { la: "epistula", de: "der Brief", en: "letter", art: "n", pl: "epistulae" },
+    { la: "gaudium", de: "die Freude", en: "joy", art: "x" },
+    { la: "poeta", de: "der Dichter", en: "poet", art: "n", pl: "poetae" },
+    { la: "sententia", de: "die Meinung, der Satz, der Gedanke", en: "opinion, sentence", art: "n", pl: "sententiae" },
+    { la: "lingua", de: "die Sprache, die Zunge", en: "language, tongue", art: "n", pl: "linguae" },
+    { la: "ars (artis)", de: "die Kunst, die Fertigkeit", en: "art, skill", art: "n", pl: "artes" },
+    { la: "gladius", de: "das Schwert", en: "sword", art: "n", pl: "gladii" },
+    { la: "impetus (impetus)", de: "der Angriff, der Schwung", en: "attack", art: "x" },
+    { la: "potentia", de: "die Macht", en: "power", art: "x" },
+    { la: "bestia", de: "das (wilde) Tier", en: "beast", art: "n", pl: "bestiae" },
+    { la: "vetus (veteris)", de: "alt", en: "old", art: "x" },
+    { la: "ferus, -a, -um", de: "wild", en: "wild", art: "x" },
+    { la: "vivus, -a, -um", de: "lebendig", en: "alive", art: "x" },
+    { la: "reperire (repperi)", de: "finden", en: "to find", art: "v", pr: ["reperit", "reperiunt"] },
+    { la: "oppugnare", de: "angreifen, bestürmen", en: "to attack", art: "v", pr: ["oppugnat", "oppugnant"] },
+    { la: "neglegere (neglexi)", de: "vernachlässigen, missachten", en: "to neglect, to ignore", art: "v", pr: ["neglegit", "neglegunt"] },
+    { la: "conservare", de: "bewahren, retten", en: "to preserve", art: "v", pr: ["conservat", "conservant"] },
+    { la: "nescire", de: "nicht wissen, nicht kennen", en: "not to know", art: "v", pr: ["nescit", "nesciunt"] },
+    { la: "superare", de: "übertreffen, besiegen", en: "to surpass, to defeat", art: "v", pr: ["superat", "superant"] }
+  ],
+  formen: [
+    { frage: { de: "Wie übersetzt du cum hier? Cum epistulam legissem, gaudebam.", en: "How do you translate cum here? Cum epistulam legissem, gaudebam." }, la: "cum + Konj. Plqpf.", ok: "als / nachdem", falsch: ["obwohl", "während dagegen", "mit"] },
+    { frage: { de: "Wie übersetzt du cum hier? Cum potentia Romana occiderit, tamen …", en: "How do you translate cum here? Cum potentia Romana occiderit, tamen …" }, la: "cum … tamen", ok: "obwohl", falsch: ["als", "da", "mit"] },
+    { frage: { de: "Wie übersetzt du cum hier? Isti linguam neglegunt, cum tu eam conserves.", en: "How do you translate cum here? Isti linguam neglegunt, cum tu eam conserves." }, la: "cum (Gegensatz)", ok: "während (dagegen)", falsch: ["nachdem", "weil", "sobald"] },
+    { frage: { de: "Was heißt", en: "What does this mean?" }, la: "cum ornata sit", ok: "da sie geschmückt ist", falsch: ["mit dem Schmuck", "als sie schmückte", "obwohl sie schmückt"] },
+    { frage: { de: "Was heißt", en: "What does this mean?" }, la: "furor iste", ok: "diese Raserei (da)", falsch: ["dein Wahnsinn ist", "diese Wut ist", "jener berühmte Zorn"] },
+    { frage: { de: "Welche Form passt? cum tu linguam vivam … (erhältst)", en: "Which form fits? cum tu linguam vivam … (keep)" }, la: "retinere", ok: "retineas", falsch: ["retines", "retinebis", "retinuisti"] },
+    { frage: { de: "Welche Form passt? cum epistulam … (gelesen hatte)", en: "Which form fits? cum epistulam … (had read)" }, la: "legere, legi", ok: "legissem", falsch: ["legerem", "legeram", "legam"] }
+  ],
+  saetze: [
+    { la: "Cum epistulam tuam legissem, maximo gaudio eram.", de: ["Als ich deinen Brief gelesen hatte, war ich voller Freude.", "Obwohl ich deinen Brief las, freute ich mich nicht.", "Ich werde mich freuen, wenn ich deinen Brief lese.", "Weil du meinen Brief gelesen hast, freue ich mich."], en: ["When I had read your letter, I was full of joy.", "Although I read your letter, I wasn't happy.", "I'll be happy when I read your letter.", "Because you read my letter, I'm happy."] },
+    { la: "Epistula pulcherrima est, cum dictis poetarum ornata sit.", de: ["Der Brief ist wunderschön, da er mit Aussprüchen der Dichter geschmückt ist.", "Der Brief ist schön, obwohl er keine Dichterworte hat.", "Die Dichter schmückten den Brief mit Bildern.", "Als der Brief geschmückt war, war er schön."], en: ["The letter is beautiful, since it is decorated with sayings of the poets.", "The letter is beautiful although it has no poets' words.", "The poets decorated the letter with pictures.", "When the letter was decorated, it was beautiful."] },
+    { la: "Barbari feri villas et oppida oppugnant.", de: ["Wilde Barbaren greifen Landhäuser und Städte an.", "Die Barbaren bauen Landhäuser und Städte.", "Die Landhäuser schützen sich vor den Barbaren.", "Wilde Tiere greifen die Barbaren an."], en: ["Wild barbarians attack villas and towns.", "The barbarians build villas and towns.", "The villas protect themselves from the barbarians.", "Wild animals attack the barbarians."] },
+    { la: "Isti linguam Latinam neglegunt, cum tu eam conserves.", de: ["Diese da missachten die lateinische Sprache, während du sie bewahrst.", "Weil du die lateinische Sprache bewahrst, missachten sie sie.", "Du missachtest die lateinische Sprache wie sie.", "Sie bewahren die lateinische Sprache mit dir."], en: ["Those people ignore Latin, whereas you preserve it.", "Because you preserve Latin, they ignore it.", "You ignore Latin like them.", "They preserve Latin with you."] },
+    { la: "Cum potentia Romana occiderit, tamen artes vivunt.", de: ["Obwohl die römische Macht untergegangen ist, leben die Künste dennoch.", "Weil die römische Macht untergeht, sterben die Künste.", "Mit der römischen Macht leben auch die Künste.", "Als die Künste starben, ging Rom unter."], en: ["Although Roman power has fallen, the arts still live.", "Because Roman power is falling, the arts die.", "Together with Roman power, the arts live too.", "When the arts died, Rome fell."] },
+    { la: "Furor iste barbarorum litteras nescit.", de: ["Diese Raserei der Barbaren kennt keine Literatur.", "Die Barbaren wissen alles über Literatur.", "Die Literatur kennt keine Barbaren.", "Dieser Barbar schreibt rasend schnell."], en: ["That frenzy of the barbarians knows nothing of literature.", "The barbarians know everything about literature.", "Literature knows no barbarians.", "This barbarian writes furiously fast."] }
+  ]
+});
