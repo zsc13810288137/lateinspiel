@@ -16,4 +16,4 @@ Ein Lernspiel für Latein (Lehrwerk prima N, Klasse 6 und 7). Statische Website 
 Die Geschichten sind eigene, abgewandelte Texte; es werden keine Lehrbuchtexte übernommen.
 
 ## Veröffentlichen
-GitHub Pages aus dem Branch `main`, Ordner `/`. Die Datei `CNAME` enthält die Domain `lateinspiel.qi-kleinodd.com`.
+Vercel-Projekt `lateinspiel`: jeder Push auf `main` wird automatisch unter https://lateinspiel.qi-kleinodd.com veröffentlicht (DNS: CNAME `lateinspiel` → `cname.vercel-dns.com`).
