@@ -3,7 +3,7 @@ const T = {
   de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", kleiderschrank:"Kleiderschrank", bib:"Bibliothek", bibd:"Zu fast jeder Lektion gibt es eine Schriftrolle mit einer zusätzlichen Geschichte. Sie wird frei, sobald du die Lektion geschafft hast. Lies sie und beantworte drei Fragen – dafür gibt es Münzen. Wer alle Rollen eines Schuljahres schafft, bekommt einen Bonus!", gesperrt:"Erst Lektion % schaffen", zufragen:"Zu den Fragen", rollefrage:"Frage", rollefertig:"Schriftrolle geschafft!", jahrbonus:"Alle Rollen von % gelesen: +100 Münzen Bonus!", lesen:"Lesen", rolle:"Schriftrolle", galeriek:"Galerie", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", figur:"Figur", maedchen:"Mädchen", junge:"Junge", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
-    g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen",
+    g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen", g5:"Kasus-Labyrinth", g5d:"Deklination: Fälle bestimmen und bilden", g6:"Zeit-Orakel", g6d:"Konjugation: Person und Zeit", bestimme:"Welche Form ist das?", bilde:"Bilde:",
     was:"Was bedeutet …", wie:"Wie heißt auf Latein …", plural:"Plural von", sing:"Singular von", form:"Welche Form passt?",
     er:"er/sie/es", sie:"sie (Plural)", bed:"Was heißt:", uebers:"Übersetze:", richtig:["Optime!","Recte!","Bene!","Perfekt!"],
     falsch:"Leider nicht. Richtig ist:", weiter:"Weiter", frage:"Frage", von:"von", fertig:"Geschafft!", nochmal:"Nochmal",
@@ -14,7 +14,7 @@ const T = {
   en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", kleiderschrank:"Wardrobe", bib:"Library", bibd:"Almost every lesson has a scroll with an extra story. It unlocks once you have finished the lesson. Read it and answer three questions to earn coins. Finish all the scrolls of a school year for a bonus!", gesperrt:"Finish lesson % first", zufragen:"To the questions", rollefrage:"Question", rollefertig:"Scroll completed!", jahrbonus:"All scrolls of % read: +100 coins bonus!", lesen:"Read", rolle:"Scroll", galeriek:"Gallery", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
-    g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences",
+    g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences", g5:"Case Labyrinth", g5d:"Declension: identify and build cases", g6:"Time Oracle", g6d:"Conjugation: person and tense", bestimme:"Which form is this?", bilde:"Build:",
     was:"What does this mean …", wie:"What is the Latin for …", plural:"Plural of", sing:"Singular of", form:"Which form fits?",
     er:"he/she/it", sie:"they", bed:"What does this mean:", uebers:"Translate:", richtig:["Optime!","Recte!","Well done!","Perfect!"],
     falsch:"Not quite. The answer is:", weiter:"Next", frage:"Question", von:"of", fertig:"Done!", nochmal:"Play again",
@@ -80,7 +80,11 @@ function karte() {
   hud(); scrollTo(0, 0);
 }
 
-const SPIELE = ["g1", "g2", "g3", "g4"];
+const SPIELE = ["g1", "g2", "g3", "g4", "g5", "g6"];
+const KARTEN_SPIELE = ["g1", "g2", "g3", "g4"];
+// Deklination ab Lektion 3 (Akkusativ), Konjugation ab Lektion 5 (alle Personen)
+const SPIEL_AB = { g5: 3, g6: 5 };
+const spieleVon = nr => SPIELE.filter(g => nr >= (SPIEL_AB[g] || 1));
 // von sanft (erste Bosse) bis wild (letzte Bosse)
 const BOSSFARBE = [["#6f9fb8", "#8fb8a0"], ["#6a9a86", "#9a8cc0"], ["#4f72a8", "#8a72b8"], ["#2a6f78", "#3f5aa0"], ["#5a3a8e", "#a03a72"], ["#b0482a", "#e08a2a"], ["#8a1f2a", "#d0502a"], ["#140c24", "#8a0a2a"], ["#3a2a6a", "#7a3aa0"], ["#1a3a12", "#6a8a12"], ["#06203a", "#0a6a8a"], ["#000000", "#c0100a"], ["#1a1206", "#c8952a"]];
 function bossStop(nr) {
@@ -96,7 +100,7 @@ function lektion(nr) {
   app.innerHTML = `<section class="scene">${szene(st.szene, st.himmel, L.ort[S.lang]).replace(/xMidYMax/, "xMidYMid")}<div class="cap"><h1>${t("lektion")} ${nr}: ${esc(L.titel[S.lang])}</h1><p>${esc(L.ort[S.lang])}</p></div></section><div style="height:22px"></div>
   <div class="gram"><b>${t("grammatik")}:</b> ${L.grammatik[S.lang]}</div>
   ${L.geschichte ? `<button class="story" id="story"><span><h3>${t("gesch")}: ${esc(L.geschichte.titel[S.lang])}</h3><p>${t("geschd")}</p></span><span class="stars">${S.gelesen?.includes(nr) ? "★" : "☆"}</span></button>` : ""}
-  <div class="games">${SPIELE.map(g => `<button class="game" data-g="${g}"><h3>${t(g)}</h3><p>${t(g + "d")}</p><span class="stars">${sternText(sterneVon(nr, g))}</span></button>`).join("")}</div>
+  <div class="games">${spieleVon(nr).map(g => `<button class="game" data-g="${g}"><h3>${t(g)}</h3><p>${t(g + "d")}</p><span class="stars">${sternText(sterneVon(nr, g))}</span></button>`).join("")}</div>
   <section class="vocab"><h3>${t("vokabeln")} · ${L.vokabeln.filter(v => vokGelernt(nr, v)).length}/${L.vokabeln.length} ✓</h3><p class="note">${t("vokhinweis")} ${t("vokstand")}</p>
   <div class="scroll"><table>${L.vokabeln.map(v => `<tr${vokGelernt(nr, v) ? ' class="gelernt"' : ""}><td>${esc(v.la)}${v.pl ? ", Pl. " + esc(v.pl) : ""}</td><td>${esc(v[S.lang])}</td></tr>`).join("")}</table></div></section>`;
   app.querySelectorAll("[data-g]").forEach(b => b.onclick = () => geh(`spiel-${nr}-${b.dataset.g}`));
@@ -118,11 +122,40 @@ function vokWahl(nr, V, n) {
   const neu = W.filter(v => !st(v).r && !st(v).f), rest = W.filter(v => !schwach.includes(v) && !neu.includes(v)).sort((a, b) => st(a).r - st(b).r);
   return [...new Set([...schwach.slice(0, 4), ...neu, ...schwach, ...rest])].slice(0, n);
 }
+// Deklination (g5) und Konjugation (g6): Form bestimmen oder Form bilden. Wörter der Lektion zuerst, sonst frühere.
+const KASUSNAME = { de: { nom: "Nom.", gen: "Gen.", dat: "Dat.", akk: "Akk.", abl: "Abl.", sg: "Sg.", pl: "Pl." }, en: { nom: "nom.", gen: "gen.", dat: "dat.", akk: "acc.", abl: "abl.", sg: "sg.", pl: "pl." } };
+const TEMPUSNAME = { de: { praes: "Präsens", impf: "Imperfekt", perf: "Perfekt", plqpf: "Plusquamperfekt", fut: "Futur" }, en: { praes: "present", impf: "imperfect", perf: "perfect", plqpf: "pluperfect", fut: "future" } };
+const PERSNAME = { de: ["1. Pers. Sg.", "2. Pers. Sg.", "3. Pers. Sg.", "1. Pers. Pl.", "2. Pers. Pl.", "3. Pers. Pl."], en: ["1st sg.", "2nd sg.", "3rd sg.", "1st pl.", "2nd pl.", "3rd pl."] };
+function formenFragen(L, g) {
+  const nr = L.nr, lg = S.lang, F = window.Formen;
+  const kas = F.kasusAb(nr), mehrTempora = nr >= F.TEMPUS_AB.perf;
+  const name = k => { const [a, b] = k.split("."); return g === "g5" ? KASUSNAME[lg][a] + " " + KASUSNAME[lg][b] : PERSNAME[lg][+b] + (mehrTempora ? " " + TEMPUSNAME[lg][a] : ""); };
+  const para = v => { if (g === "g6") return F.verb(v, nr); const p = F.nomen(v); if (!p) return null; const o = {}; for (const k in p) { const [c, n] = k.split("."); if (kas.includes(c) && (n === "sg" || nr >= 2)) o[k] = p[k]; } return o; };
+  const lek = Object.values(LEK).filter(l => l.nr <= nr).sort((a, b) => b.nr - a.nr);
+  const woerter = []; lek.forEach(l => l.vokabeln.forEach(v => { if (woerter.length < 40 && (l.nr === nr || woerter.length < 14) && para(v)) woerter.push(v); }));
+  const qs = [];
+  for (const v of [...mix(woerter), ...mix(woerter)]) {
+    const P = para(v), grund = g === "g5" ? v.la.replace(/\s*\+.*$/, "").replace(/\s*\((.*?)\)/, ", $1") : v.la.split(/\s*\(/)[0];
+    const gruppen = {}; for (const k in P) (gruppen[P[k]] = gruppen[P[k]] || []).push(k);
+    const formen = Object.keys(gruppen);
+    if (formen.length < 4) continue;
+    if (Math.random() < .5) { // bestimmen
+      const f = mix(formen)[0], ok = gruppen[f].map(name).join(" / ");
+      qs.push(frage(t("bestimme") + " (" + grund + ")", f, ok, mix(formen.filter(x => x !== f)).map(x => gruppen[x].map(name).join(" / "))));
+    } else { // bilden
+      const k = mix(Object.keys(P))[0];
+      qs.push(frage(t("bilde") + " " + name(k), grund, P[k], mix(formen.filter(x => x !== P[k]))));
+    }
+    if (qs.length >= 10) break;
+  }
+  return qs;
+}
 function fragen(L, g) {
   const V = L.vokabeln, lg = S.lang, mitKey = (v, q) => Object.assign(q, { vk: vokKey(L.nr, v) });
   const andere = (v, f) => mix(V.filter(w => w !== v && w[lg] !== v[lg])).sort((a, b) => (b.art === v.art) - (a.art === v.art)).map(f);
   if (g === "g1") return mix(vokWahl(L.nr, V, 10)).map(v => mitKey(v, frage(t("was"), v.la, v[lg], andere(v, w => w[lg]))));
   if (g === "g2") return mix(vokWahl(L.nr, V, 10)).map(v => mitKey(v, frage(t("wie"), v[lg], v.la, andere(v, w => w.la))));
+  if (g === "g5" || g === "g6") return formenFragen(L, g);
   if (g === "g4") return mix(L.saetze).map(s => frage(t("uebers"), s.la, s[lg][0], s[lg].slice(1)));
   // g3 Formen
   const qs = [];
@@ -179,7 +212,7 @@ function quiz(nr, g) {
     const quote = richtig / Q.length, st = quote >= .9 ? 3 : quote >= .7 ? 2 : quote >= .5 ? 1 : 0;
     const k = nr + "-" + g; S.sterne[k] = Math.max(S.sterne[k] || 0, st); S.xp += punkte;
     let neu = false;
-    if (!S.karten.includes(nr) && SPIELE.every(x => sterneVon(nr, x) > 0)) { S.karten.push(nr); neu = true; }
+    if (!S.karten.includes(nr) && KARTEN_SPIELE.every(x => sterneVon(nr, x) > 0)) { S.karten.push(nr); neu = true; }
     save(); hud();
     app.innerHTML = `<div class="result"><h2>${t("fertig")}</h2><p class="stars pop">${sternText(st)}</p>
     <p>${richtig} / ${Q.length} · +${punkte} ${t("punkte")}</p>
@@ -459,7 +492,7 @@ function boss(bnr) {
   const L = []; for (let n = B.von; n <= B.bis; n++) if (lek(n)) L.push(lek(n));
   if (!L.length) return karte();
   bg(B.bis);
-  const pool = []; L.forEach(l => SPIELE.forEach(g => pool.push(...pick(fragen(l, g), 2))));
+  const pool = []; L.forEach(l => spieleVon(l.nr).forEach(g => pool.push(...pick(fragen(l, g), 2))));
   const Q = mix(pool), TREFFER = 10;
   let i = 0, hp = TREFFER, herzen = 3, richtig = 0;
   const zeig = () => {
