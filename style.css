@@ -187,3 +187,6 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 @media (max-width:520px){.hud .trenn{display:none}.hud .rund{padding:6px 8px}}
 .stop.boss.done{background-blend-mode:normal;box-shadow:0 0 0 4px var(--gold),0 6px 18px rgba(0,0,0,.2)}.stop.boss.done .num{background:#fff}
 .stop.boss .mon{background:rgba(255,255,255,.3);border-radius:50%;padding:4px}.stop.boss b,.stop.boss small{text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.regal-rollen{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:20px}
+.rolle-btn{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding:14px 10px;border-radius:16px;border:2px solid #d9c08a;background:linear-gradient(180deg,#fbf3dc,#f1e2b8);color:#3b2410;font:inherit;cursor:pointer;min-height:130px}
+.rolle-btn .rolle-ic{font-size:34px}.rolle-btn small{color:#7a5a2a;font-weight:700}.rolle-btn.locked{opacity:.5;cursor:default;filter:grayscale(.6)}.rolle-btn.done{border-color:var(--gold);box-shadow:0 0 0 3px var(--gold)}

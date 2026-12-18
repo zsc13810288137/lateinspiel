@@ -1,6 +1,6 @@
 {
 const T = {
-  de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", kleiderschrank:"Kleiderschrank", galeriek:"Galerie", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", figur:"Figur", maedchen:"Mädchen", junge:"Junge", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
+  de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", kleiderschrank:"Kleiderschrank", bib:"Bibliothek", bibd:"Zu fast jeder Lektion gibt es eine Schriftrolle mit einer zusätzlichen Geschichte. Sie wird frei, sobald du die Lektion geschafft hast. Lies sie und beantworte drei Fragen – dafür gibt es Münzen. Wer alle Rollen eines Schuljahres schafft, bekommt einen Bonus!", gesperrt:"Erst Lektion % schaffen", zufragen:"Zu den Fragen", rollefrage:"Frage", rollefertig:"Schriftrolle geschafft!", jahrbonus:"Alle Rollen von % gelesen: +100 Münzen Bonus!", lesen:"Lesen", rolle:"Schriftrolle", galeriek:"Galerie", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", figur:"Figur", maedchen:"Mädchen", junge:"Junge", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
     g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen",
@@ -11,7 +11,7 @@ const T = {
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
     gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
     karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Freie Musik (CC0) von OpenGameArt.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
-  en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", kleiderschrank:"Wardrobe", galeriek:"Gallery", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
+  en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", kleiderschrank:"Wardrobe", bib:"Library", bibd:"Almost every lesson has a scroll with an extra story. It unlocks once you have finished the lesson. Read it and answer three questions to earn coins. Finish all the scrolls of a school year for a bonus!", gesperrt:"Finish lesson % first", zufragen:"To the questions", rollefrage:"Question", rollefertig:"Scroll completed!", jahrbonus:"All scrolls of % read: +100 coins bonus!", lesen:"Read", rolle:"Scroll", galeriek:"Gallery", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
     g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences",
@@ -54,9 +54,10 @@ function hud() {
   $("#nxp").textContent = muenzen();
   $("#kontoname").textContent = S.konto ? (S.konto.anzeige || S.konto.name) : t("anmelden");
   const h = location.hash.slice(1);
-  [["xp", "laden"], ["stars", "galerie"], ["cards", "karten"], ["konto", "konto"]].forEach(([id, r]) => $("#" + id).classList.toggle("aktiv", h === r));
+  [["xp", "laden"], ["stars", "galerie"], ["cards", "karten"], ["bib", "bibliothek"], ["konto", "konto"]].forEach(([id, r]) => $("#" + id).classList.toggle("aktiv", h === r));
   $("#nstars").textContent = alleSterne();
   $("#ncards").textContent = S.karten.length;
+  $("#nbib").textContent = Object.keys(S.rollen || {}).length;
   $("#lang").textContent = S.lang === "de" ? "EN" : "DE";
   document.documentElement.lang = S.lang;
   document.querySelectorAll("[data-t]").forEach(e => e.textContent = t(e.dataset.t));
@@ -212,7 +213,11 @@ function woerterbuch(nr) {
 }
 function geschichte(nr) {
   const L = lek(nr); if (!L || !L.geschichte) return karte();
-  const G = L.geschichte, { W, rein } = woerterbuch(nr), gl = Object.assign({}, KURS.glossar, G.glossar);
+  leser(L.geschichte, nr, t("gesch"), () => geh("lektion-" + nr), t("gelesen"), () => { S.gelesen = S.gelesen || []; if (!S.gelesen.includes(nr)) { S.gelesen.push(nr); S.xp += 20; save(); } geh("lektion-" + nr); });
+}
+// Lesansicht mit antippbaren Wörtern (für Lektionsgeschichten und Schriftrollen)
+function leser(G, nr, art, zurueck, fertigText, fertig) {
+  const { W, rein } = woerterbuch(nr), gl = Object.assign({}, KURS.glossar, G.glossar);
   bg(nr);
   const finde = w => {
     let k = rein(w); if (!k) return null;
@@ -223,21 +228,73 @@ function geschichte(nr) {
     for (const x in W) { let i = 0; while (i < x.length && x[i] === k[i]) i++; if ((i >= 4 || (i >= 3 && x.length <= 4 && k.length - i <= 2)) && i > bl && x.length - i <= 4 && k.length - i <= 5) { best = W[x]; bl = i; } }
     return best;
   };
-  app.innerHTML = `<div class="quiz"><div class="meta"><button class="exit" id="exit">✕ ${t("beenden")}</button><span>${t("gesch")}</span></div>
+  app.innerHTML = `<div class="quiz"><div class="meta"><button class="exit" id="exit">✕ ${t("beenden")}</button><span>${art}</span></div>
   <article class="q story-text"><h2>${esc(G.titel[S.lang])}</h2><p class="ask">${esc(G.einleitung[S.lang])}</p>
   ${G.saetze.map((z, i) => `<p class="satz">${z.la.split(/\s+/).map(w => `<button class="wort">${esc(w)}</button>`).join(" ")}
    <button class="tr" data-i="${i}" aria-label="${t("uebersetzung")}">⇄</button><span class="trans" hidden>${esc(z[S.lang])}</span></p>`).join("")}
   <div class="pop-wort" id="pw" aria-live="polite">${t("geschd")}</div>
-  <div class="row"><button class="next" id="done">${t("gelesen")}</button></div></article></div>`;
+  <div class="row"><button class="next" id="done">${fertigText}</button></div></article></div>`;
   app.querySelectorAll(".wort").forEach(b => b.onclick = () => {
     app.querySelectorAll(".wort.on").forEach(x => x.classList.remove("on")); b.classList.add("on");
     const v = finde(b.textContent);
     $("#pw").innerHTML = v ? `<b>${esc(v.la)}</b>${v.pl ? ", Pl. " + esc(v.pl) : ""}: ${esc(v[S.lang])}` : `<b>${esc(rein(b.textContent))}</b> ${t("unbekannt")}`;
   });
   app.querySelectorAll(".tr").forEach(b => b.onclick = () => { const s = b.nextElementSibling; s.hidden = !s.hidden; });
-  $("#exit").onclick = () => geh("lektion-" + nr);
-  $("#done").onclick = () => { S.gelesen = S.gelesen || []; if (!S.gelesen.includes(nr)) { S.gelesen.push(nr); S.xp += 20; save(); } geh("lektion-" + nr); };
+  $("#exit").onclick = zurueck;
+  $("#done").onclick = fertig;
   hud(); scrollTo(0, 0);
+}
+
+// ===== Bibliothek: Zusatzgeschichten als Schriftrollen =====
+const ROLLEN = window.Lateinspiel.rollen, rollenListe = () => Object.values(ROLLEN).sort((a, b) => a.nr - b.nr);
+const rolleFrei = nr => S.karten.includes(nr), rolleDone = nr => (S.rollen || {})[nr] !== undefined;
+function bibliothek() {
+  bg(0); let jahr = 0;
+  app.innerHTML = `<div class="lesson-head"><h2>📜 ${t("bib")}</h2><p>${t("bibd")}</p></div>
+  ${rollenListe().map(r => {
+    const j = (stat(r.nr) || {}).jahr, kopf = j !== jahr ? `${jahr ? "</div>" : ""}<h3 class="jahr">${esc(KURS.jahre[j]?.[S.lang] || j)} · ${rollenListe().filter(x => (stat(x.nr) || {}).jahr === j && rolleDone(x.nr)).length}/${rollenListe().filter(x => (stat(x.nr) || {}).jahr === j).length}</h3><div class="regal-rollen">` : "";
+    jahr = j; const frei = rolleFrei(r.nr), done = rolleDone(r.nr);
+    return kopf + `<button class="rolle-btn ${frei ? "" : "locked"} ${done ? "done" : ""}" ${frei ? `data-r="${r.nr}"` : "disabled"}>
+      <span class="rolle-ic">${frei ? "📜" : "🔒"}</span><b>${esc(r.titel[S.lang])}</b>
+      <small>${t("lektion")} ${r.nr} · ${frei ? (done ? "★".repeat(S.rollen[r.nr]) + "☆".repeat(3 - S.rollen[r.nr]) : t("lesen")) : t("gesperrt").replace("%", r.nr)}</small></button>`;
+  }).join("")}${jahr ? "</div>" : ""}<div class="row"><button class="next" id="tomap">${t("karte")}</button></div>`;
+  app.querySelectorAll("[data-r]").forEach(b => b.onclick = () => geh("rolle-" + b.dataset.r));
+  $("#tomap").onclick = () => geh(""); hud(); scrollTo(0, 0);
+}
+function rolle(nr) {
+  const R = ROLLEN[nr]; if (!R || !rolleFrei(nr)) return bibliothek();
+  leser(R, nr, "📜 " + t("rolle"), () => geh("bibliothek"), t("zufragen"), () => rollenFragen(nr));
+}
+function rollenFragen(nr) {
+  const R = ROLLEN[nr], F = R.fragen.map(f => { const o = f; const opts = mix(o.a[S.lang].map((x, k) => ({ x, k }))); return { ask: o[S.lang], opts: opts.map(y => y.x), ok: opts.findIndex(y => y.k === 0) }; });
+  let i = 0, richtig = 0;
+  const zeig = () => {
+    const q = F[i];
+    app.innerHTML = `<div class="quiz"><div class="meta"><button class="exit" id="exit">✕ ${t("beenden")}</button><span>📜 ${esc(R.titel[S.lang])} · ${t("rollefrage")} ${i + 1}/${F.length}</span></div>
+    <div class="q"><p class="big" style="font-size:1.2rem">${esc(q.ask)}</p>
+    <div class="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div><p class="fb" id="fb" aria-live="polite"></p></div></div>`;
+    app.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      const k = +b.dataset.k, bs = app.querySelectorAll(".opt"), fb = $("#fb");
+      bs.forEach(x => x.disabled = true); bs[q.ok].classList.add("right");
+      if (S.toene !== false) Musik.effekt(k === q.ok);
+      if (k === q.ok) { richtig++; fb.textContent = mix(t("treffer"))[0]; fb.style.color = "var(--ok)"; }
+      else { bs[k].classList.add("wrong"); fb.textContent = t("falsch") + " " + q.opts[q.ok]; fb.style.color = "var(--red)"; }
+      const n = document.createElement("button"); n.className = "next"; n.textContent = t("weiter");
+      n.onclick = () => { i++; i < F.length ? zeig() : ende(); }; fb.after(n); n.focus();
+    });
+    $("#exit").onclick = () => geh("bibliothek"); scrollTo(0, 0);
+  };
+  const ende = () => {
+    const erst = !rolleDone(nr); let plus = richtig * 10 + (erst ? 20 : 0), extra = "";
+    S.rollen = Object.assign({}, S.rollen, { [nr]: Math.max(richtig, (S.rollen || {})[nr] || 0) });
+    const j = (stat(nr) || {}).jahr; S.rollenJahr = S.rollenJahr || [];
+    if (!S.rollenJahr.includes(j) && rollenListe().filter(x => (stat(x.nr) || {}).jahr === j).every(x => rolleDone(x.nr))) { S.rollenJahr.push(j); plus += 100; extra = `<p><b>${esc(t("jahrbonus").replace("%", KURS.jahre[j]?.[S.lang] || j))}</b></p>`; }
+    S.xp += plus; save(); hud();
+    app.innerHTML = `<div class="result"><h2>📜 ${t("rollefertig")}</h2><p class="stars">${"★".repeat(richtig)}${"☆".repeat(F.length - richtig)}</p><p>🪙 +${plus}</p>${extra}
+    <div class="row"><button class="next" id="again">${t("nochmal")}</button><button class="next ghost" id="back">${t("bib")}</button></div></div>`;
+    $("#again").onclick = () => rollenFragen(nr); $("#back").onclick = () => geh("bibliothek");
+  };
+  zeig();
 }
 
 // ===== Münzen, Avatar & Laden =====
@@ -459,6 +516,8 @@ function mischen(a, b) {
   m.xp = Math.max(a.xp || 0, b.xp || 0); m.ausgegeben = Math.max(a.ausgegeben || 0, b.ausgegeben || 0);
   m.karten = U("karten"); m.gelesen = U("gelesen"); m.besitz = U("besitz");
   m.bosse = Object.assign({}, b.bosse, a.bosse);
+  m.rollen = Object.assign({}, b.rollen); for (const k in a.rollen || {}) m.rollen[k] = Math.max(a.rollen[k], m.rollen[k] || 0);
+  m.rollenJahr = U("rollenJahr");
   m.avatar = a.avatar || b.avatar;
   return m;
 }
@@ -517,6 +576,8 @@ function route() {
   else if (h === "laden") laden();
   else if (h === "galerie") galerie();
   else if (h === "konto") konto();
+  else if (h === "bibliothek") bibliothek();
+  else if (/^rolle-\d+$/.test(h)) rolle(+h.slice(6));
   else if (b) boss(+b[1]);
   else if (m && m[1] === "spiel") quiz(+m[2], m[3]);
   else if (m && m[1] === "geschichte") geschichte(+m[2]);
@@ -543,10 +604,11 @@ $("#cards").onclick = () => geh("karten");
 $("#xp").onclick = () => geh("laden");
 $("#stars").onclick = () => geh("galerie");
 $("#konto").onclick = () => geh("konto");
+$("#bib").onclick = () => geh("bibliothek");
 $("#lang").onclick = () => { S.lang = S.lang === "de" ? "en" : "de"; save(); route(); };
 // Lektionsdateien laden (nur die in plan.js mit datei: true)
-Promise.all(STAT.filter(x => x.datei).map(x => new Promise(ok => {
-  const el = document.createElement("script"); el.src = `lektionen/L${String(x.nr).padStart(2, "0")}.js`;
+Promise.all([...STAT.filter(x => x.datei).map(x => `lektionen/L${String(x.nr).padStart(2, "0")}.js`), ...(KURS.rollenDateien || [])].map(src => new Promise(ok => {
+  const el = document.createElement("script"); el.src = src;
   el.onload = el.onerror = ok; document.body.append(el);
 }))).then(() => { route(); wolkeStart(); });
 }
