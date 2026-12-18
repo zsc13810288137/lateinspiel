@@ -170,3 +170,4 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 #stars{color:#fff}
 @media (max-width:520px){.top .brand{font-size:.85rem;max-width:30vw;line-height:1.1;white-space:normal;text-align:left}.hud{gap:4px}.hud .pill{padding:6px 9px;min-height:36px;font-size:.9rem}#cards span{display:none}}
 @media (max-width:520px){.hud{flex-wrap:nowrap}#cards::before{content:"🃏"}.meinav{width:58px;top:8px;right:8px}.meinav .avatar{height:78px}}
+.bild img{object-position:center 15%}
