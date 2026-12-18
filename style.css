@@ -158,3 +158,15 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .kampf .arena{background:linear-gradient(#fffaf0f2,#f3e6cdf2)}
 .meinav{top:12px;bottom:auto;width:92px;height:auto}
 .meinav .avatar{width:100%;height:120px}
+/* Galerie */
+.wand{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.bild{background:#fff;border:0;border-radius:16px;padding:10px;display:flex;flex-direction:column;gap:4px;text-align:left;font:inherit;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.bild img{width:100%;height:170px;object-fit:cover;border-radius:10px;border:5px solid #e9d7b0}
+.bild.zu{cursor:default;opacity:.8}.schloss{height:170px;border-radius:10px;background:repeating-linear-gradient(45deg,#e8dcc4,#e8dcc4 10px,#efe5d2 10px,#efe5d2 20px);display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;color:#8a6d3b;font-size:1.3rem}
+.bild small{color:#6b5a3a}
+.lupe{position:fixed;inset:0;background:rgba(10,30,35,.8);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px}
+.lupebox{background:#fffaf0;border-radius:18px;padding:16px;max-width:760px;max-height:92vh;overflow:auto}
+.lupebox img{width:100%;max-height:60vh;object-fit:contain;border-radius:10px}
+#stars{color:#fff}
+@media (max-width:520px){.top .brand{font-size:.85rem;max-width:30vw;line-height:1.1;white-space:normal;text-align:left}.hud{gap:4px}.hud .pill{padding:6px 9px;min-height:36px;font-size:.9rem}#cards span{display:none}}
+@media (max-width:520px){.hud{flex-wrap:nowrap}#cards::before{content:"🃏"}.meinav{width:58px;top:8px;right:8px}.meinav .avatar{height:78px}}

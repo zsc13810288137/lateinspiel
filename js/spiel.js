@@ -1,6 +1,6 @@
 {
 const T = {
-  de: { k_kleid:"Kleider", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleider aus Rom, Griechenland und Ägypten. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
+  de: { galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", k_kleid:"Kleider", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleider aus Rom, Griechenland und Ägypten. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
     g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen",
@@ -11,7 +11,7 @@ const T = {
     sammlungd:"Schließe alle vier Spiele einer Lektion mit mindestens einem Stern ab, um ihre Karte zu bekommen.",
     gesperrt:"Noch versteckt", vokhinweis:"Neue Wörter aus dem Lektionstext von prima N.",
     karte:"Zur Karte", beenden:"Beenden", musik:"Musik", aus:"Aus", roma:"Rom", graecia:"Griechenland", aegyptus:"Ägypten", toene:"Klänge bei Antworten", musikd:"Tippe auf eine Musik. Freie Musik (CC0) von OpenGameArt.", sichern:"Fortschritt sichern oder übertragen", sichernd:"Kopiere diesen Code und bewahre ihn auf. Auf einem anderen Gerät fügst du ihn unten ein und tippst auf Laden.", kopieren:"Code kopieren", einfuegen:"Code hier einfügen", laden:"Laden", gesch:"Geschichte", geschd:"Lies zuerst die Geschichte dieser Lektion. Tippe auf ein Wort, um es zu übersetzen.", lesen:"Lesen", uebersetzung:"Übersetzung", gelesen:"Fertig gelesen", zuUebungen:"Zu den Übungen", unbekannt:"(nicht in der Vokabelliste)" },
-  en: { k_kleid:"Dresses", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
+  en: { galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", k_kleid:"Dresses", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
     g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences",
@@ -51,6 +51,7 @@ const medaille = n => `<svg viewBox="0 0 200 150" aria-hidden="true"><circle cx=
 function hud() {
   $("#mus").classList.toggle("an", !!S.musik);
   $("#xp").textContent = muenzen();
+  $("#nstars").textContent = alleSterne();
   $("#ncards").textContent = S.karten.length;
   $("#lang").textContent = S.lang === "de" ? "EN" : "DE";
   document.documentElement.lang = S.lang;
@@ -390,11 +391,32 @@ function boss(bnr) {
   zeig();
 }
 
+// ===== Galerie: Sterne schalten antike Bilder frei =====
+const alleSterne = () => Object.values(S.sterne).reduce((a, b) => a + b, 0);
+function galerie() {
+  bg(0); const n = alleSterne(), G = (KURS.galerie || []).filter(g => !g.fehlt);
+  app.innerHTML = `<div class="lesson-head"><h2>${t("galerie")}</h2><p>${t("galeried")}</p><p class="geld">★ ${n}</p></div>
+  <div class="wand">${G.map(g => n >= g.sterne
+    ? `<button class="bild" data-id="${g.id}"><img src="bilder/${g.id}.jpg" alt="${esc(g[S.lang])}" loading="lazy"><b>${esc(g[S.lang])}</b><small>${esc(S.lang === "de" ? g.ort : g.ortEn)}</small></button>`
+    : `<div class="bild zu"><div class="schloss">🔒<br>★ ${g.sterne}</div><b>?</b><small>${t("nochsterne").replace("%", g.sterne - n)}</small></div>`).join("")}</div>
+  <p class="note">${t("bildquelle")}</p><div class="row"><button class="next" id="tomap">${t("karte")}</button></div>`;
+  app.querySelectorAll(".bild[data-id]").forEach(b => b.onclick = () => {
+    const g = G.find(x => x.id === b.dataset.id);
+    const d = document.createElement("div"); d.className = "lupe";
+    d.innerHTML = `<div class="lupebox"><img src="bilder/${g.id}.jpg" alt=""><h3>${esc(g[S.lang])}</h3><small>${esc(S.lang === "de" ? g.ort : g.ortEn)}</small><p>${esc(g.text[S.lang])}</p><button class="next">${t("schliessen")}</button></div>`;
+    d.onclick = e => { if (e.target === d || e.target.tagName === "BUTTON") d.remove(); };
+    document.body.append(d);
+  });
+  $("#tomap").onclick = () => geh(""); hud(); scrollTo(0, 0);
+}
+
 function route() {
+  document.querySelectorAll(".lupe").forEach(x => x.remove());
   const h = location.hash.slice(1), m = h.match(/^(lektion|spiel|geschichte)-(\d+)(?:-(g\d))?$/);
   const b = h.match(/^boss-(\d+)$/);
   if (h === "karten") sammlung();
   else if (h === "laden") laden();
+  else if (h === "galerie") galerie();
   else if (b) boss(+b[1]);
   else if (m && m[1] === "spiel") quiz(+m[2], m[3]);
   else if (m && m[1] === "geschichte") geschichte(+m[2]);
@@ -418,6 +440,7 @@ addEventListener("pointerdown", function erst() { removeEventListener("pointerdo
 $("#home").onclick = () => geh("");
 $("#cards").onclick = () => geh("karten");
 $("#xp").onclick = () => geh("laden");
+$("#stars").onclick = () => geh("galerie");
 $("#lang").onclick = () => { S.lang = S.lang === "de" ? "en" : "de"; save(); route(); };
 // Lektionsdateien laden (nur die in plan.js mit datei: true)
 Promise.all(STAT.filter(x => x.datei).map(x => new Promise(ok => {
