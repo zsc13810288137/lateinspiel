@@ -7,6 +7,15 @@ const pfad = (name, pin) => "staende/" + crypto.createHash("sha256").update(SALZ
 
 module.exports = async (req, res) => {
   res.setHeader("Cache-Control", "no-store");
+  if (req.method === "GET" && req.query && req.query.selbsttest === "1") {
+    try {
+      const z = String(Date.now());
+      await put("test/selbsttest.json", z, { access: "private", contentType: "application/json", addRandomSuffix: false, allowOverwrite: true });
+      const r = await get("test/selbsttest.json", { access: "private", useCache: false });
+      const t = r ? await new Response(r.stream).text() : null;
+      return res.status(200).json({ ok: t === z });
+    } catch (e) { return res.status(500).json({ fehler: String(e.message || e) }); }
+  }
   if (req.method !== "POST") return res.status(405).json({ fehler: "nur POST" });
   let b = req.body;
   if (typeof b === "string") { try { b = JSON.parse(b); } catch (e) { b = null; } }
