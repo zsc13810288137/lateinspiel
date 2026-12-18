@@ -9,6 +9,13 @@ window.KURS = {
   jahre: { 6: { de: "Klasse 6", en: "Year 6" }, 7: { de: "Klasse 7", en: "Year 7" }, 8: { de: "Klasse 8", en: "Year 8" } },
   // Wörter, die in allen Geschichten nachschlagbar sein sollen (Namen, häufige Formen)
   glossar: {
+    "puto": { de: "ich glaube, ich halte für", en: "I think" },
+    "vidit": { de: "er/sie hat gesehen", en: "he/she saw" },
+    "vidi": { de: "ich habe gesehen", en: "I saw" },
+    "omnes": { de: "alle", en: "all, everyone" },
+    "foro": { de: "auf dem Forum (Abl.)", en: "in the Forum (abl.)" },
+    "abest": { de: "er/sie ist weg, fehlt", en: "he/she is away, missing" },
+    "atrium": { de: "das Atrium (Halle des Hauses)", en: "the atrium (main hall)" },
     "fuit": { de: "er/sie/es war, ist gewesen", en: "he/she/it was" },
     "fuerunt": { de: "sie waren, sind gewesen", en: "they were" },
     "me": { de: "mich", en: "me" }, "mihi": { de: "mir", en: "to me" }, "te": { de: "dich", en: "you (acc.)" }, "tibi": { de: "dir", en: "to you" },
@@ -34,13 +41,21 @@ window.KURS = {
     { nr: 13, jahr: 6, de: "Hannibal ante portas", en: "Hannibal at the gates", szene: "held", himmel: "abend", datei: true },
     { nr: 14, jahr: 6, de: "Scipio contra Hannibalem", en: "Scipio against Hannibal", szene: "held", himmel: "tag", datei: true },
     { nr: 15, jahr: 6, de: "Anschlag auf Cicero", en: "Plot against Cicero", szene: "forum", himmel: "nacht", datei: true },
-    { nr: 16, jahr: 7, de: "Cäsar und Kleopatra", en: "Caesar and Cleopatra", szene: "meer", himmel: "abend" },
-    { nr: 17, jahr: 7, de: "Aufregung im Haus des Senators", en: "Trouble at the senator's house", szene: "haus", himmel: "tag" },
-    { nr: 18, jahr: 7, de: "Den Entführern auf der Spur", en: "On the kidnappers' trail", szene: "held", himmel: "abend" },
-    { nr: 19, jahr: 7, de: "Auf hoher See", en: "On the high seas", szene: "meer", himmel: "tag" },
-    { nr: 20, jahr: 7, de: "Ein glückliches Ende?", en: "A happy ending?", szene: "held", himmel: "morgen" },
-    { nr: 21, jahr: 7, de: "Äneas und das Trojanische Pferd", en: "Aeneas and the Trojan Horse", szene: "pferd", himmel: "abend" },
-    { nr: 22, jahr: 7, de: "Ein Götterspruch aus Delphi", en: "A message from Delphi", szene: "orakel", himmel: "morgen" }
+    { nr: 16, jahr: 7, de: "Cäsar im Bann Kleopatras", en: "Caesar under Cleopatra's spell", szene: "meer", himmel: "abend", datei: true },
+    { nr: 17, jahr: 7, de: "Aufregung im Haus des Senators", en: "Trouble at the senator's house", szene: "haus", himmel: "morgen", datei: true },
+    { nr: 18, jahr: 7, de: "Den Entführern auf der Spur", en: "On the kidnappers' trail", szene: "stadt", himmel: "abend", datei: true },
+    { nr: 19, jahr: 7, de: "Auf hoher See", en: "On the high seas", szene: "meer", himmel: "nacht", datei: true },
+    { nr: 20, jahr: 7, de: "Ein glückliches Ende?", en: "A happy ending?", szene: "meer", himmel: "morgen", datei: true },
+    { nr: 21, jahr: 7, de: "Äneas, Vater der Römer", en: "Aeneas, father of the Romans", szene: "pferd", himmel: "abend" },
+    { nr: 22, jahr: 7, de: "Ein Götterspruch aus Delphi", en: "A message from Delphi", szene: "orakel", himmel: "morgen" },
+    { nr: 23, jahr: 7, de: "Keine Angst vor Gespenstern", en: "Don't be afraid of ghosts", szene: "haus", himmel: "nacht" },
+    { nr: 24, jahr: 7, de: "Ein Opfer für Mars", en: "A sacrifice for Mars", szene: "tempel", himmel: "morgen" },
+    { nr: 25, jahr: 7, de: "Der Triumph des Paullus", en: "The triumph of Paullus", szene: "forum", himmel: "tag" },
+    { nr: 26, jahr: 7, de: "Narziss und Echo", en: "Narcissus and Echo", szene: "orakel", himmel: "abend" },
+    { nr: 27, jahr: 7, de: "Penelope vermisst Odysseus", en: "Penelope misses Odysseus", szene: "meer", himmel: "abend" },
+    { nr: 28, jahr: 7, de: "Was steckt hinter den Naturgewalten?", en: "What lies behind the forces of nature?", szene: "tempel", himmel: "nacht" },
+    { nr: 29, jahr: 7, de: "Gespräch über Epikur", en: "A talk about Epicurus", szene: "stadt", himmel: "tag" },
+    { nr: 30, jahr: 7, de: "Die Tragödie der Antigone", en: "The tragedy of Antigone", szene: "stadt", himmel: "abend" }
   ]
 };
 
