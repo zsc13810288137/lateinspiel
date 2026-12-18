@@ -79,10 +79,13 @@ function karte() {
 }
 
 const SPIELE = ["g1", "g2", "g3", "g4"];
+// von sanft (erste Bosse) bis wild (letzte Bosse)
+const BOSSFARBE = [["#6f9fb8", "#8fb8a0"], ["#6a9a86", "#9a8cc0"], ["#4f72a8", "#8a72b8"], ["#2a6f78", "#3f5aa0"], ["#5a3a8e", "#a03a72"], ["#b0482a", "#e08a2a"], ["#8a1f2a", "#d0502a"], ["#140c24", "#8a0a2a"]];
 function bossStop(nr) {
   const B = (KURS.bosse || []).find(b => b.bis === nr); if (!B) return "";
   const offen = !!lek(B.bis), besiegt = (S.bosse || {})[B.nr];
-  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="mon">${monsterSvg(B)}</span><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>`;
+  const [c1, c2] = BOSSFARBE[(B.nr - 1) % BOSSFARBE.length];
+  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" style="background:linear-gradient(100deg,${c1},${c2})" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="mon">${monsterSvg(B)}</span><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>`;
 }
 function lektion(nr) {
   const L = lek(nr); if (!L) return karte();

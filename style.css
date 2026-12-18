@@ -177,7 +177,7 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .path{grid-template-columns:1fr}@media(min-width:460px){.path{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(min-width:900px){.path{grid-template-columns:repeat(4,minmax(0,1fr))}}
 .stop.boss{grid-column:1/-1;justify-content:center;gap:16px;min-height:88px;padding:10px 18px;box-shadow:0 6px 18px rgba(90,30,58,.25)}
 .stop.boss .mon{flex:none;width:72px;height:72px;display:grid;place-items:center}.stop.boss .mon svg{width:100%;height:100%}
-.stop.boss b{font-size:19px}.stop.boss.done{background:linear-gradient(90deg,#3d5a2a,#6b8e3b)}
+.stop.boss b{font-size:19px}
 .hud{align-items:center;flex-wrap:nowrap}
 .hud .lbl{font-weight:700;opacity:.9;margin-left:2px;max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .hud .pill.aktiv{background:var(--gold);color:var(--deep)}
@@ -185,3 +185,5 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .hud .rund{padding:6px 12px}
 @media (max-width:1000px){.hud .lbl{display:none}}
 @media (max-width:520px){.hud .trenn{display:none}.hud .rund{padding:6px 8px}}
+.stop.boss.done{background-blend-mode:normal;box-shadow:0 0 0 4px var(--gold),0 6px 18px rgba(0,0,0,.2)}.stop.boss.done .num{background:#fff}
+.stop.boss .mon{background:rgba(255,255,255,.3);border-radius:50%;padding:4px}.stop.boss b,.stop.boss small{text-shadow:0 1px 3px rgba(0,0,0,.45)}
