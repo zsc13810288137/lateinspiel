@@ -124,6 +124,8 @@ window.KURS = {
 };
 
 // Sammelstelle für die Lektionsdateien
-window.Lateinspiel = { daten: {}, lektion(l) { this.daten[l.nr] = l; }, rollen: {}, rolle(r) { this.rollen[r.nr] = r; } };
+window.Lateinspiel = { daten: {}, lektion(l) { this.daten[l.nr] = l; }, rollen: {}, rolle(r) { this.rollen[r.nr] = r; }, arbeiten: {}, arbeit(a) { this.arbeiten[a.boss] = a; } };
 // Bibliothek: Schriftrollen (Zusatzgeschichten), je Schuljahr eine Datei
 KURS.rollenDateien = ["rollen/R6.js", "rollen/R7.js", "rollen/R8.js", "rollen/R9.js"];
+// Probe-Klassenarbeiten: je Bosskampf eine Arbeit über dessen Lektionen
+KURS.arbeitDateien = ["arbeiten/A7.js"];

@@ -3,7 +3,7 @@ const T = {
   de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", kleiderschrank:"Kleiderschrank", bib:"Bibliothek", bibd:"Zu fast jeder Lektion gibt es eine Schriftrolle mit einer zusätzlichen Geschichte. Sie wird frei, sobald du die Lektion geschafft hast. Lies sie und beantworte drei Fragen – dafür gibt es Münzen. Wer alle Rollen eines Schuljahres schafft, bekommt einen Bonus!", gesperrt:"Erst Lektion % schaffen", zufragen:"Zu den Fragen", rollefrage:"Frage", rollefertig:"Schriftrolle geschafft!", jahrbonus:"Alle Rollen von % gelesen: +100 Münzen Bonus!", lesen:"Lesen", rolle:"Schriftrolle", galeriek:"Galerie", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", figur:"Figur", maedchen:"Mädchen", junge:"Junge", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
-    g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen", g5:"Kasus-Labyrinth", g5d:"Deklination: Fälle bestimmen und bilden", g6:"Zeit-Orakel", g6d:"Konjugation: Person und Zeit", bestimme:"Welche Form ist das?", bilde:"Bilde:",
+    g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen", probe:"Probe-Klassenarbeit", besteNote:"beste Note", thema:"Thema", wortangaben:"Wortangaben", tVerstehen:"Textverständnis", tUebersetzen:"Übersetzung", tGrammatik:"Grammatik", tVokabeln:"Vokabeln", tKasus:"Formen bestimmen: Nomen", tVerben:"Formen bestimmen: Verben", abgeben:"Abgeben", offen:"noch offen", note:"Note", noten:["sehr gut","gut","befriedigend","ausreichend","mangelhaft","ungenügend"], korrektur:"Scroll nach oben: Grün ist die richtige Lösung, Rot war deine Antwort.", g5:"Kasus-Labyrinth", g5d:"Deklination: Fälle bestimmen und bilden", g6:"Zeit-Orakel", g6d:"Konjugation: Person und Zeit", bestimme:"Welche Form ist das?", bilde:"Bilde:",
     was:"Was bedeutet …", wie:"Wie heißt auf Latein …", plural:"Plural von", sing:"Singular von", form:"Welche Form passt?",
     er:"er/sie/es", sie:"sie (Plural)", bed:"Was heißt:", uebers:"Übersetze:", richtig:["Optime!","Recte!","Bene!","Perfekt!"],
     falsch:"Leider nicht. Richtig ist:", weiter:"Weiter", frage:"Frage", von:"von", fertig:"Geschafft!", nochmal:"Nochmal",
@@ -14,7 +14,7 @@ const T = {
   en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", kleiderschrank:"Wardrobe", bib:"Library", bibd:"Almost every lesson has a scroll with an extra story. It unlocks once you have finished the lesson. Read it and answer three questions to earn coins. Finish all the scrolls of a school year for a bonus!", gesperrt:"Finish lesson % first", zufragen:"To the questions", rollefrage:"Question", rollefertig:"Scroll completed!", jahrbonus:"All scrolls of % read: +100 coins bonus!", lesen:"Read", rolle:"Scroll", galeriek:"Gallery", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
-    g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences", g5:"Case Labyrinth", g5d:"Declension: identify and build cases", g6:"Time Oracle", g6d:"Conjugation: person and tense", bestimme:"Which form is this?", bilde:"Build:",
+    g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences", probe:"Practice test", besteNote:"best grade", thema:"Topic", wortangaben:"Vocabulary help", tVerstehen:"Comprehension", tUebersetzen:"Translation", tGrammatik:"Grammar", tVokabeln:"Vocabulary", tKasus:"Identify forms: nouns", tVerben:"Identify forms: verbs", abgeben:"Hand in", offen:"left", note:"Grade", noten:["very good","good","satisfactory","sufficient","poor","fail"], korrektur:"Scroll up: green is the right answer, red was your answer.", g5:"Case Labyrinth", g5d:"Declension: identify and build cases", g6:"Time Oracle", g6d:"Conjugation: person and tense", bestimme:"Which form is this?", bilde:"Build:",
     was:"What does this mean …", wie:"What is the Latin for …", plural:"Plural of", sing:"Singular of", form:"Which form fits?",
     er:"he/she/it", sie:"they", bed:"What does this mean:", uebers:"Translate:", richtig:["Optime!","Recte!","Well done!","Perfect!"],
     falsch:"Not quite. The answer is:", weiter:"Next", frage:"Question", von:"of", fertig:"Done!", nochmal:"Play again",
@@ -76,6 +76,7 @@ function karte() {
   }).join("")}</div>`;
   app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => geh("lektion-" + b.dataset.l));
   app.querySelectorAll("[data-boss]").forEach(b => b.onclick = () => geh("boss-" + b.dataset.boss));
+  app.querySelectorAll("[data-arbeit]").forEach(b => b.onclick = () => geh("arbeit-" + b.dataset.arbeit));
   $("#meinav").onclick = () => geh("laden");
   hud(); scrollTo(0, 0);
 }
@@ -91,7 +92,12 @@ function bossStop(nr) {
   const B = (KURS.bosse || []).find(b => b.bis === nr); if (!B) return "";
   const offen = !!lek(B.bis), besiegt = (S.bosse || {})[B.nr];
   const [c1, c2] = BOSSFARBE[(B.nr - 1) % BOSSFARBE.length];
-  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" style="background:linear-gradient(100deg,${c1},${c2})" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="mon">${monsterSvg(B)}</span><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>`;
+  return `<button class="stop boss ${offen ? "" : "locked"} ${besiegt ? "done" : ""}" style="background:linear-gradient(100deg,${c1},${c2})" ${offen ? `data-boss="${B.nr}"` : "disabled"}><span class="mon">${monsterSvg(B)}</span><span class="num">⚔</span><span><b>${t("bosskampf")}: ${esc(B[S.lang])}</b><small>${t("bossd")} ${B.von}–${B.bis}${besiegt ? " · " + t("besiegt") : ""}</small></span></button>${arbeitStop(B, offen)}`;
+}
+function arbeitStop(B, offen) {
+  if (!window.Lateinspiel.arbeiten[B.nr]) return "";
+  const best = (S.arbeiten || {})[B.nr];
+  return `<button class="stop arbeit ${offen ? "" : "locked"}" ${offen ? `data-arbeit="${B.nr}"` : "disabled"}><span class="num">📝</span><span><b>${t("probe")}</b><small>${t("lektion")} ${B.von}–${B.bis}${best ? " · " + t("besteNote") + " " + note(best).n : ""}</small></span></button>`;
 }
 function lektion(nr) {
   const L = lek(nr); if (!L) return karte();
@@ -487,6 +493,61 @@ function monsterSvg(m) {
   return s + "</svg>";
 }
 const bossVon = nr => (KURS.bosse || []).find(b => b.nr === nr);
+// ===== Probe-Klassenarbeit: Text mit Wortangaben, Verständnis, Übersetzung, Grammatik, Vokabeln, Formen; Punkte und Note =====
+const note = proz => { const n = proz >= 92 ? 1 : proz >= 81 ? 2 : proz >= 67 ? 3 : proz >= 50 ? 4 : proz >= 30 ? 5 : 6; return { n, wort: t("noten")[n - 1] }; };
+function arbeit(bnr) {
+  const A = window.Lateinspiel.arbeiten[bnr], B = bossVon(bnr); if (!A || !B || !lek(B.bis)) return karte();
+  const lg = S.lang, X = A.text, block = []; for (let n = B.von; n <= B.bis; n++) if (lek(n)) block.push(lek(n));
+  bg(B.bis);
+  const mc = (q, a) => frage(q.de ? q[lg] : q.ask, q.big || "", a[0], a.slice(1));
+  const auto = (g, n) => { const p = []; block.forEach(l => p.push(...fragen(l, g))); return pick(p, n); };
+  const T = [
+    { titel: t("tVerstehen"), pkt: 2, Q: A.verstehen.map(q => mc(q, q.a[lg])) },
+    { titel: t("tUebersetzen"), pkt: 3, Q: A.uebersetzen.map(u => frage(t("uebers"), (u.s + 1) + ". " + X.saetze[u.s].la, u[lg][0], u[lg].slice(1))) },
+    { titel: t("tGrammatik"), pkt: 2, Q: A.grammatik.map(q => mc(q, q.a[lg])) },
+    { titel: t("tVokabeln"), pkt: 1, Q: auto("g1", 6) },
+    { titel: t("tKasus"), pkt: 1, Q: auto("g5", 4) },
+    { titel: t("tVerben"), pkt: 1, Q: auto("g6", 5) }
+  ].filter(x => x.Q.length);
+  const max = T.reduce((s, x) => s + x.pkt * x.Q.length, 0), wahl = {};
+  app.innerHTML = `<div class="arbeitblatt"><div class="meta"><button class="exit" id="exit">✕ ${t("beenden")}</button><span>${t("probe")}</span><span>${t("lektion")} ${B.von}–${B.bis}</span></div>
+  <article class="blatt"><h2>${esc(A.titel[lg])}</h2><p class="thema"><b>${t("thema")}:</b> ${esc(A.thema[lg])}</p><p class="thema">${t("punkte")}: ___ / ${max}</p>
+  <section class="ab-text"><h3>${esc(X.titel)}</h3><p class="ask">${esc(X.einleitung[lg])}</p><p class="latein">${X.saetze.map((z, i) => `<sup>${i + 1}</sup> ${esc(z.la)}`).join(" ")}</p>
+  <table class="wa"><caption>${t("wortangaben")}</caption>${X.wortangaben.map(w => `<tr><td>${esc(w[0])}</td><td>${esc(lg === "de" ? w[1] : w[2])}</td></tr>`).join("")}</table></section>
+  ${T.map((x, ti) => `<section class="teil"><h3>${String.fromCharCode(65 + ti)}. ${x.titel} <small>(${x.pkt * x.Q.length} ${t("punkte")})</small></h3>
+   ${x.Q.map((q, qi) => `<div class="aufg" data-id="${ti}-${qi}"><p class="ask">${qi + 1}) ${esc(q.ask)}</p>${q.big ? `<p class="big">${esc(q.big)}</p>` : ""}
+    <div class="opts">${q.opts.map((o, k) => `<button class="opt" data-k="${k}">${esc(o)}</button>`).join("")}</div></div>`).join("")}</section>`).join("")}
+  <div class="row"><button class="next" id="abgeben"></button></div><div id="ergebnis"></div></article></div>`;
+  const offen = () => T.reduce((s, x, ti) => s + x.Q.filter((_, qi) => wahl[ti + "-" + qi] === undefined).length, 0);
+  const knopf = () => { const o = offen(); $("#abgeben").textContent = t("abgeben") + (o ? ` (${o} ${t("offen")})` : ""); };
+  app.querySelectorAll(".aufg").forEach(d => d.querySelectorAll(".opt").forEach(b => b.onclick = () => {
+    if (d.closest(".fertig")) return;
+    d.querySelectorAll(".opt").forEach(x => x.classList.remove("sel")); b.classList.add("sel"); wahl[d.dataset.id] = +b.dataset.k; knopf();
+  }));
+  knopf();
+  $("#exit").onclick = () => geh("");
+  $("#abgeben").onclick = () => {
+    let pkt = 0; const fehler = [];
+    T.forEach((x, ti) => { x.teilPkt = 0; x.Q.forEach((q, qi) => {
+      const d = app.querySelector(`.aufg[data-id="${ti}-${qi}"]`), k = wahl[ti + "-" + qi], bs = d.querySelectorAll(".opt");
+      bs.forEach(b => b.disabled = true); bs[q.ok].classList.add("right");
+      if (k === q.ok) { pkt += x.pkt; x.teilPkt += x.pkt; } else { if (k !== undefined) bs[k].classList.add("wrong"); fehler.push(x.titel); }
+    }); });
+    app.querySelector(".blatt").classList.add("fertig");
+    const proz = Math.round(pkt / max * 100), N = note(proz), erst = !(S.arbeiten || {})[bnr];
+    S.arbeiten = Object.assign({}, S.arbeiten, { [bnr]: Math.max(proz, (S.arbeiten || {})[bnr] || 0) });
+    const muenzen = pkt * 2 + (erst ? 30 : 0); S.xp += muenzen; save(); hud();
+    $("#abgeben").remove();
+    $("#ergebnis").innerHTML = `<div class="result note${N.n}"><h2>${t("note")}: ${N.n}</h2><p class="big">${esc(N.wort)}</p>
+     <p>${pkt} / ${max} ${t("punkte")} (${proz} %) · 🪙 +${muenzen}</p>
+     <table class="wa">${T.map(x => `<tr><td>${x.titel}</td><td>${x.teilPkt} / ${x.pkt * x.Q.length}</td></tr>`).join("")}</table>
+     <p class="ask">${t("korrektur")}</p>
+     <div class="row"><button class="next" id="nochmal">${t("nochmal")}</button><button class="next ghost" id="zurk">${t("zurueck")}</button></div></div>`;
+    $("#nochmal").onclick = () => arbeit(bnr); $("#zurk").onclick = () => geh("");
+    $("#ergebnis").scrollIntoView({ behavior: "smooth" });
+  };
+  scrollTo(0, 0);
+}
 function boss(bnr) {
   const B = bossVon(bnr); if (!B) return karte();
   const L = []; for (let n = B.von; n <= B.bis; n++) if (lek(n)) L.push(lek(n));
@@ -561,6 +622,7 @@ function mischen(a, b) {
   m.bosse = Object.assign({}, b.bosse, a.bosse);
   m.rollen = Object.assign({}, b.rollen); for (const k in a.rollen || {}) m.rollen[k] = Math.max(a.rollen[k], m.rollen[k] || 0);
   m.rollenJahr = U("rollenJahr");
+  m.arbeiten = Object.assign({}, b.arbeiten); for (const k in a.arbeiten || {}) m.arbeiten[k] = Math.max(a.arbeiten[k], m.arbeiten[k] || 0);
   m.vok = Object.assign({}, b.vok); for (const k in a.vok || {}) { const x = a.vok[k], y = m.vok[k] || { r: 0, f: 0 }; m.vok[k] = { r: Math.max(x.r, y.r), f: Math.max(x.f, y.f) }; }
   m.avatar = a.avatar || b.avatar;
   return m;
@@ -623,6 +685,7 @@ function route() {
   else if (h === "bibliothek") bibliothek();
   else if (/^rolle-\d+$/.test(h)) rolle(+h.slice(6));
   else if (b) boss(+b[1]);
+  else if (/^arbeit-\d+$/.test(h)) arbeit(+h.slice(7));
   else if (m && m[1] === "spiel") quiz(+m[2], m[3]);
   else if (m && m[1] === "geschichte") geschichte(+m[2]);
   else if (m) lektion(+m[2]);
@@ -651,7 +714,7 @@ $("#konto").onclick = () => geh("konto");
 $("#bib").onclick = () => geh("bibliothek");
 $("#lang").onclick = () => { S.lang = S.lang === "de" ? "en" : "de"; save(); route(); };
 // Lektionsdateien laden (nur die in plan.js mit datei: true)
-Promise.all([...STAT.filter(x => x.datei).map(x => `lektionen/L${String(x.nr).padStart(2, "0")}.js`), ...(KURS.rollenDateien || [])].map(src => new Promise(ok => {
+Promise.all([...STAT.filter(x => x.datei).map(x => `lektionen/L${String(x.nr).padStart(2, "0")}.js`), ...(KURS.rollenDateien || []), ...(KURS.arbeitDateien || [])].map(src => new Promise(ok => {
   const el = document.createElement("script"); el.src = src;
   el.onload = el.onerror = ok; document.body.append(el);
 }))).then(() => { route(); wolkeStart(); });
