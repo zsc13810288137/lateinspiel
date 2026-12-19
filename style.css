@@ -206,7 +206,7 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .aufg .opt.sel{outline:3px solid var(--gold);background:#fff6dc}
 .result.note1 h2,.result.note2 h2{color:var(--ok)}.result.note5 h2,.result.note6 h2{color:var(--red)}
 .aufg .opt.sel.right{background:var(--ok);color:#fff}.aufg .opt.sel.wrong{background:var(--red);color:#fff}.aufg .opt:disabled{opacity:1}
-/* Magie an den Seiten der Startseite: Blitze links, Zauberstab mit Funken rechts */
+/* Magie an den Seiten der Startseite: Blitze (Jupiter) links, Dreizack und Meer (Neptun) rechts */
 .magie{display:none}
 body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}
 .magie .seite{position:absolute;top:64px;bottom:0;width:min(180px,max(44px,calc((100vw - 1240px) / 2)))}
@@ -215,14 +215,16 @@ body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-inde
 @keyframes blitz{0%,88%,100%{opacity:0;transform:scale(.9)}90%{opacity:1;transform:scale(1)}91.5%{opacity:.2}93%{opacity:1}96%{opacity:0}}
 .glanz{position:absolute;inset:0;background:radial-gradient(ellipse at 0 30%,rgba(160,210,255,.35),transparent 70%);opacity:0;animation:glanz 5.2s infinite}
 @keyframes glanz{0%,88%,100%{opacity:0}90%,93%{opacity:1}}
-.stabbox{position:absolute;right:12%;top:38%;width:min(70px,70%);animation:wackeln 3.4s ease-in-out infinite;transform-origin:50% 100%}
-.stab{width:100%;filter:drop-shadow(0 4px 8px rgba(0,0,0,.25))}
-.stab .stern{transform-origin:30px 30px;animation:leuchten 1.8s ease-in-out infinite}
-@keyframes wackeln{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(8deg)}}
-@keyframes leuchten{0%,100%{filter:drop-shadow(0 0 3px #ffe27a)}50%{filter:drop-shadow(0 0 14px #fff2a8)}}
 .funke{position:absolute;left:50%;font-style:normal;font-size:16px;opacity:0;animation:funke var(--t) var(--d) infinite ease-out}
-.funke.gold{top:0;color:#ffd84a;text-shadow:0 0 8px #ffe27a}
 .funke.blau{top:90%;color:#9fd8ff;text-shadow:0 0 8px #bfe6ff}
 @keyframes funke{0%{opacity:0;transform:translate(0,0) scale(.4)}15%{opacity:1}100%{opacity:0;transform:translate(var(--x),-160px) scale(1.2) rotate(120deg)}}
 @media (max-width:600px){body.home .magie{display:none}}
 @media (prefers-reduced-motion:reduce){.magie *{animation:none!important}.blitz{opacity:.6}}
+.meer{position:absolute;inset:0;overflow:hidden}
+.dreizack{position:absolute;left:50%;top:28%;width:min(80px,70%);transform:translateX(-50%);animation:dreizack 6s ease-in-out infinite;filter:drop-shadow(0 0 6px #2ab3d6)}
+@keyframes dreizack{0%,100%{opacity:.75;transform:translate(-50%,8px);filter:drop-shadow(0 0 3px #1c9cc0)}50%{opacity:1;transform:translate(-50%,-8px);filter:drop-shadow(0 0 16px #36d0ff)}}
+.welle{position:absolute;left:0;bottom:0;width:200%;height:70px;animation:welle 7s linear infinite}
+.welle path{fill:rgba(20,110,140,.55)}.welle.w2{height:52px;animation-duration:4.5s;animation-direction:reverse}.welle.w2 path{fill:rgba(120,210,230,.5)}
+@keyframes welle{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.blase{position:absolute;bottom:30px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;border:1.5px solid rgba(40,150,185,.75);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.95),rgba(90,190,225,.25) 60%);opacity:0;animation:blase var(--t) var(--d) infinite ease-in}
+@keyframes blase{0%{opacity:0;transform:translate(0,0)}15%{opacity:.9}100%{opacity:0;transform:translate(10px,-55vh)}}
