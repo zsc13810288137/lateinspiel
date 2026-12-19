@@ -128,4 +128,4 @@ window.Lateinspiel = { daten: {}, lektion(l) { this.daten[l.nr] = l; }, rollen: 
 // Bibliothek: Schriftrollen (Zusatzgeschichten), je Schuljahr eine Datei
 KURS.rollenDateien = ["rollen/R6.js", "rollen/R7.js", "rollen/R8.js", "rollen/R9.js"];
 // Probe-Klassenarbeiten: je Bosskampf eine Arbeit über dessen Lektionen
-KURS.arbeitDateien = ["arbeiten/A7.js"];
+KURS.arbeitDateien = ["arbeiten/A7.js", "arbeiten/A8.js"];
