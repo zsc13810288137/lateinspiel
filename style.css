@@ -228,3 +228,18 @@ body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-inde
 @keyframes welle{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .blase{position:absolute;bottom:30px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;border:1.5px solid rgba(40,150,185,.75);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.95),rgba(90,190,225,.25) 60%);opacity:0;animation:blase var(--t) var(--d) infinite ease-in}
 @keyframes blase{0%{opacity:0;transform:translate(0,0)}15%{opacity:.9}100%{opacity:0;transform:translate(10px,-55vh)}}
+/* Unterwelt am Ende der Karte */
+.unterwelt{position:relative;margin:40px calc(-1 * max(16px,4vw)) -48px;min-height:420px;overflow:hidden;color:#e9e2ff;border-top:2px solid #3a2a55}
+.unterwelt svg{position:absolute;inset:0;width:100%;height:100%}
+.unterwelt .cap{position:relative;z-index:2;max-width:560px;padding:36px max(16px,4vw);text-shadow:0 2px 12px #000}
+.unterwelt h2{margin:0 0 6px;color:#d9c8ff}.unterwelt .latein{font-style:italic;color:#9fe8c8;margin:0 0 8px}.unterwelt small{color:#b9a8d8}
+.unterwelt .glut{animation:glut 3s ease-in-out infinite}
+@keyframes glut{0%,100%{opacity:.55}50%{opacity:1}}
+.unterwelt .augen{animation:augen 4s infinite}
+@keyframes augen{0%,44%,52%,100%{opacity:1}48%{opacity:0}}
+.unterwelt .boot{animation:boot 9s ease-in-out infinite}
+@keyframes boot{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,3px)}}
+.unterwelt .laterne{filter:drop-shadow(0 0 8px #ffcf6a);animation:glut 2s ease-in-out infinite}
+.seele{position:absolute;bottom:70px;width:14px;height:26px;border-radius:50% 50% 40% 40%;background:radial-gradient(ellipse at 50% 35%,rgba(220,240,255,.85),rgba(150,190,255,.15) 70%,transparent);filter:blur(1px);opacity:0;animation:seele var(--t) var(--d) infinite ease-in;z-index:1}
+@keyframes seele{0%{opacity:0;transform:translate(0,0)}20%{opacity:.8}100%{opacity:0;transform:translate(14px,-300px) scale(.6)}}
+@media (prefers-reduced-motion:reduce){.unterwelt *{animation:none!important}}
