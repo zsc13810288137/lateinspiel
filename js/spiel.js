@@ -65,6 +65,7 @@ function hud() {
 
 function karte() {
   const done = nr => S.karten.includes(nr);
+  document.body.classList.add("home");
   bg(0);
   let jahr = 0;
   app.innerHTML = `<section class="scene">${szene("tempel", "tag", t("reise"))}<div class="cap"><h1>${t("reise")}</h1><p>${t("intro")}</p></div><button class="meinav" id="meinav" aria-label="${t("shop")}">${avatarSvg(av(), 1)}</button></section>
@@ -676,6 +677,7 @@ function konto() {
 
 function route() {
   document.querySelectorAll(".lupe").forEach(x => x.remove());
+  document.body.classList.remove("home");
   const h = location.hash.slice(1), m = h.match(/^(lektion|spiel|geschichte)-(\d+)(?:-(g\d))?$/);
   const b = h.match(/^boss-(\d+)$/);
   if (h === "karten") sammlung();
