@@ -243,3 +243,8 @@ body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-inde
 .seele{position:absolute;bottom:70px;width:14px;height:26px;border-radius:50% 50% 40% 40%;background:radial-gradient(ellipse at 50% 35%,rgba(220,240,255,.85),rgba(150,190,255,.15) 70%,transparent);filter:blur(1px);opacity:0;animation:seele var(--t) var(--d) infinite ease-in;z-index:1}
 @keyframes seele{0%{opacity:0;transform:translate(0,0)}20%{opacity:.8}100%{opacity:0;transform:translate(14px,-300px) scale(.6)}}
 @media (prefers-reduced-motion:reduce){.unterwelt *{animation:none!important}}
+/* Link zurück zur nauhcnes-Startseite, oben links */
+.links-oben{display:flex;align-items:center;gap:10px;min-width:0}
+.nauhcnes{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;min-height:32px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:.8rem;font-weight:700;white-space:nowrap}
+.nauhcnes:hover{background:rgba(255,255,255,.25)}
+@media (max-width:1000px){.nauhcnes span{display:none}.nauhcnes{padding:4px 9px}}
