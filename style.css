@@ -195,7 +195,7 @@ main{padding-left:max(16px,4vw,env(safe-area-inset-left));padding-right:max(16px
 .stop.arbeit{grid-column:1/-1;justify-content:center;gap:12px;background:#fffaf0;border:2px dashed #c8952a;color:#5a3a10;min-height:56px}
 .stop.arbeit .num{background:#c8952a;color:#fff}.stop.arbeit small{color:#7a5a2a}
 .arbeitblatt{max-width:820px;margin:0 auto;padding:16px}
-.blatt{background:#fffdf7;border-radius:18px;padding:22px 20px;box-shadow:0 8px 24px rgba(0,0,0,.12);background-image:repeating-linear-gradient(transparent 0 31px,#e8eef5 31px 32px)}
+.blatt{color-scheme:light;color:#10282b;background:#fffdf7;border-radius:18px;padding:22px 20px;box-shadow:0 8px 24px rgba(0,0,0,.12);background-image:repeating-linear-gradient(transparent 0 31px,#e8eef5 31px 32px)}
 .blatt h2{margin-top:0}.blatt .thema{margin:4px 0;color:#444}
 .ab-text{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:16px 0}
 .ab-text .latein{font-size:1.12em;line-height:1.75}.ab-text sup{color:var(--sea);font-weight:800}
