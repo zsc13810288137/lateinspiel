@@ -3,7 +3,7 @@ const T = {
   de: { wolke:"Cloud-Speicher", wolked:"Speichere deinen Fortschritt online. Dann kannst du auf jedem Gerät weiterspielen – du brauchst nur deinen Namen und deine PIN.", angemeldet:"Angemeldet als", gesichert:"Zuletzt gesichert um", wolkefehler:"Die Cloud ist gerade nicht erreichbar. Dein Fortschritt ist trotzdem auf diesem Gerät gespeichert.", jetztsichern:"Jetzt sichern", abmelden:"Abmelden", spielername:"Dein Name", pin:"Geheime PIN (4 Ziffern)", pind:"Merk dir die PIN gut! Mit Name und PIN findest du deinen Spielstand auf jedem Gerät.", anmelden:"Anmelden", neuanlegen:"Zu diesem Namen und dieser PIN gibt es noch keinen Spielstand. Stimmen Name und PIN? Dann lege einen neuen an.", janeu:"Ja, neu anlegen", galerie:"Bildergalerie", galeried:"Mit deinen Sternen schaltest du echte Bilder aus der Antike frei – aus Rom, Griechenland und Ägypten. Tippe auf ein Bild, um es groß zu sehen.", nochsterne:"noch % Sterne", bildquelle:"Fotos: Wikimedia Commons (Lizenzen siehe bilder/LIZENZEN.md).", schliessen:"Schließen", kleiderschrank:"Kleiderschrank", bib:"Bibliothek", bibd:"Zu fast jeder Lektion gibt es eine Schriftrolle mit einer zusätzlichen Geschichte. Sie wird frei, sobald du die Lektion geschafft hast. Lies sie und beantworte drei Fragen – dafür gibt es Münzen. Wer alle Rollen eines Schuljahres schafft, bekommt einen Bonus!", gesperrt:"Erst Lektion % schaffen", zufragen:"Zu den Fragen", rollefrage:"Frage", rollefertig:"Schriftrolle geschafft!", jahrbonus:"Alle Rollen von % gelesen: +100 Münzen Bonus!", lesen:"Lesen", rolle:"Schriftrolle", galeriek:"Galerie", k_kleid:"Kleidung", k_umhang:"Umhänge", k_kopf:"Kopfschmuck", k_schmuck:"Schmuck", shop:"Kleiderschrank & Laden", ladend:"Mit deinen Münzen kaufst du antike Kleidung aus Rom, Griechenland und Ägypten – für Mädchen und Jungen. Tippe auf etwas, um es zu kaufen oder anzuziehen.", traegt:"trägst du", anziehen:"anziehen", haut:"Haut", haar:"Haare", frisur:"Frisur", dutt:"Dutt", lang:"Lang", figur:"Figur", maedchen:"Mädchen", junge:"Junge", kurz:"Kurz", locken:"Locken", muenzen:"Münzen", bosskampf:"Bosskampf", bossd:"Wiederholung Lektion", besiegt:"besiegt ✓", treffer:["Treffer!","Volltreffer!","Optime!","Das sitzt!"], sieg:"Sieg!", niederlage:"Oh nein!", siegd:"Du hast % besiegt!", niederlaged:"Das Monster war diesmal stärker. Wiederhole die Lektionen und versuch es nochmal!", nochmalkampf:"Nochmal kämpfen", karten:"Karten", reise:"Deine Reise zum Olymp", intro:"Löse an jeder Station die Aufgaben der Götter. Für jede geschaffte Lektion bekommst du eine Götterkarte.",
     lektion:"Lektion", bald:"kommt bald", grammatik:"Grammatik", vokabeln:"Vokabeln dieser Lektion",
     g1:"Vokabel-Orakel", g1d:"Latein → Deutsch", g2:"Hermes' Botschaft", g2d:"Deutsch → Latein",
-    g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen", uwTitel:"Die Unterwelt des Pluto", uwText:"Hier am Fluss Styx wartet der Fährmann Charon, und Kerberos bewacht das Tor. Nur wer alle Prüfungen besteht, kehrt als Held zurück ans Licht.", probe:"Probe-Klassenarbeit", besteNote:"beste Note", thema:"Thema", wortangaben:"Wortangaben", tVerstehen:"Textverständnis", tUebersetzen:"Übersetzung", tGrammatik:"Grammatik", tVokabeln:"Vokabeln", tKasus:"Formen bestimmen: Nomen", tVerben:"Formen bestimmen: Verben", abgeben:"Abgeben", offen:"noch offen", note:"Note", noten:["sehr gut","gut","befriedigend","ausreichend","mangelhaft","ungenügend"], korrektur:"Scroll nach oben: Grün ist die richtige Lösung, Rot war deine Antwort.", g5:"Kasus-Labyrinth", g5d:"Deklination: Fälle bestimmen und bilden", g6:"Zeit-Orakel", g6d:"Konjugation: Person und Zeit", bestimme:"Welche Form ist das?", bilde:"Bilde:",
+    g3:"Formen-Schmiede", g3d:"Singular, Plural und Endungen", g4:"Satz-Rätsel", g4d:"Sätze übersetzen", uwTitel:"Die Unterwelt des Pluto", uwText:"Hier am Fluss Styx wartet der Fährmann Charon, und Kerberos bewacht das Tor. Nur wer alle Prüfungen besteht, kehrt als Held zurück ans Licht.", vorlesen:"Vorlesen", allesvorlesen:"Ganze Geschichte vorlesen", stopp:"Stopp", probe:"Probe-Klassenarbeit", besteNote:"beste Note", thema:"Thema", wortangaben:"Wortangaben", tVerstehen:"Textverständnis", tUebersetzen:"Übersetzung", tGrammatik:"Grammatik", tVokabeln:"Vokabeln", tKasus:"Formen bestimmen: Nomen", tVerben:"Formen bestimmen: Verben", abgeben:"Abgeben", offen:"noch offen", note:"Note", noten:["sehr gut","gut","befriedigend","ausreichend","mangelhaft","ungenügend"], korrektur:"Scroll nach oben: Grün ist die richtige Lösung, Rot war deine Antwort.", g5:"Kasus-Labyrinth", g5d:"Deklination: Fälle bestimmen und bilden", g6:"Zeit-Orakel", g6d:"Konjugation: Person und Zeit", bestimme:"Welche Form ist das?", bilde:"Bilde:",
     was:"Was bedeutet …", wie:"Wie heißt auf Latein …", plural:"Plural von", sing:"Singular von", form:"Welche Form passt?",
     er:"er/sie/es", sie:"sie (Plural)", bed:"Was heißt:", uebers:"Übersetze:", richtig:["Optime!","Recte!","Bene!","Perfekt!"],
     falsch:"Leider nicht. Richtig ist:", weiter:"Weiter", frage:"Frage", von:"von", fertig:"Geschafft!", nochmal:"Nochmal",
@@ -14,7 +14,7 @@ const T = {
   en: { wolke:"Cloud save", wolked:"Save your progress online so you can keep playing on any device – all you need is your name and PIN.", angemeldet:"Signed in as", gesichert:"Last saved at", wolkefehler:"The cloud can't be reached right now. Your progress is still saved on this device.", jetztsichern:"Save now", abmelden:"Sign out", spielername:"Your name", pin:"Secret PIN (4 digits)", pind:"Remember your PIN! With your name and PIN you can find your progress on any device.", anmelden:"Sign in", neuanlegen:"There is no saved game for this name and PIN yet. Are they correct? Then create a new one.", janeu:"Yes, create it", galerie:"Picture gallery", galeried:"Your stars unlock real pictures from the ancient world – from Rome, Greece and Egypt. Tap a picture to see it large.", nochsterne:"% more stars", bildquelle:"Photos: Wikimedia Commons (licences in bilder/LIZENZEN.md).", schliessen:"Close", kleiderschrank:"Wardrobe", bib:"Library", bibd:"Almost every lesson has a scroll with an extra story. It unlocks once you have finished the lesson. Read it and answer three questions to earn coins. Finish all the scrolls of a school year for a bonus!", gesperrt:"Finish lesson % first", zufragen:"To the questions", rollefrage:"Question", rollefertig:"Scroll completed!", jahrbonus:"All scrolls of % read: +100 coins bonus!", lesen:"Read", rolle:"Scroll", galeriek:"Gallery", k_kleid:"Clothes", k_umhang:"Cloaks", k_kopf:"Headwear", k_schmuck:"Jewellery", shop:"Wardrobe & shop", ladend:"Spend your coins on ancient clothes from Rome, Greece and Egypt – for girls and boys. Tap something to buy it or put it on.", traegt:"wearing", anziehen:"put on", haut:"Skin", haar:"Hair", frisur:"Hairstyle", dutt:"Bun", lang:"Long", figur:"Character", maedchen:"Girl", junge:"Boy", kurz:"Short", locken:"Curls", muenzen:"coins", bosskampf:"Boss fight", bossd:"Review of lessons", besiegt:"defeated ✓", treffer:["Hit!","Direct hit!","Optime!","Got it!"], sieg:"Victory!", niederlage:"Oh no!", siegd:"You defeated %!", niederlaged:"The monster was stronger this time. Review the lessons and try again!", nochmalkampf:"Fight again", karten:"Cards", reise:"Your journey to Olympus", intro:"Solve the gods' tasks at every station. Each lesson you finish earns you a god card.",
     lektion:"Lesson", bald:"coming soon", grammatik:"Grammar", vokabeln:"Words in this lesson",
     g1:"Word Oracle", g1d:"Latin → English", g2:"Hermes' Message", g2d:"English → Latin",
-    g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences", uwTitel:"The Underworld of Pluto", uwText:"Here by the river Styx the ferryman Charon waits, and Cerberus guards the gate. Only those who pass every trial return to the light as heroes.", probe:"Practice test", besteNote:"best grade", thema:"Topic", wortangaben:"Vocabulary help", tVerstehen:"Comprehension", tUebersetzen:"Translation", tGrammatik:"Grammar", tVokabeln:"Vocabulary", tKasus:"Identify forms: nouns", tVerben:"Identify forms: verbs", abgeben:"Hand in", offen:"left", note:"Grade", noten:["very good","good","satisfactory","sufficient","poor","fail"], korrektur:"Scroll up: green is the right answer, red was your answer.", g5:"Case Labyrinth", g5d:"Declension: identify and build cases", g6:"Time Oracle", g6d:"Conjugation: person and tense", bestimme:"Which form is this?", bilde:"Build:",
+    g3:"Form Forge", g3d:"Singular, plural and endings", g4:"Sentence Riddle", g4d:"Translate sentences", uwTitel:"The Underworld of Pluto", uwText:"Here by the river Styx the ferryman Charon waits, and Cerberus guards the gate. Only those who pass every trial return to the light as heroes.", vorlesen:"Read aloud", allesvorlesen:"Read the whole story aloud", stopp:"Stop", probe:"Practice test", besteNote:"best grade", thema:"Topic", wortangaben:"Vocabulary help", tVerstehen:"Comprehension", tUebersetzen:"Translation", tGrammatik:"Grammar", tVokabeln:"Vocabulary", tKasus:"Identify forms: nouns", tVerben:"Identify forms: verbs", abgeben:"Hand in", offen:"left", note:"Grade", noten:["very good","good","satisfactory","sufficient","poor","fail"], korrektur:"Scroll up: green is the right answer, red was your answer.", g5:"Case Labyrinth", g5d:"Declension: identify and build cases", g6:"Time Oracle", g6d:"Conjugation: person and tense", bestimme:"Which form is this?", bilde:"Build:",
     was:"What does this mean …", wie:"What is the Latin for …", plural:"Plural of", sing:"Singular of", form:"Which form fits?",
     er:"he/she/it", sie:"they", bed:"What does this mean:", uebers:"Translate:", richtig:["Optime!","Recte!","Well done!","Perfect!"],
     falsch:"Not quite. The answer is:", weiter:"Next", frage:"Question", von:"of", fertig:"Done!", nochmal:"Play again",
@@ -285,6 +285,28 @@ function geschichte(nr) {
   const L = lek(nr); if (!L || !L.geschichte) return karte();
   leser(L.geschichte, nr, t("gesch"), () => geh("lektion-" + nr), t("gelesen"), () => { S.gelesen = S.gelesen || []; if (!S.gelesen.includes(nr)) { S.gelesen.push(nr); S.xp += 20; save(); } geh("lektion-" + nr); });
 }
+// ===== Vorlesen: Browser-Sprachausgabe. Latein klingt mit einer italienischen Stimme am natürlichsten;
+// die Schreibung wird an die Schulaussprache angepasst (c und g immer hart, ae/oe wie ä/ö → e).
+const Stimme = {
+  ok: "speechSynthesis" in window,
+  wahl() { const v = speechSynthesis.getVoices(); return v.find(x => /^it/i.test(x.lang)) || v.find(x => /^es/i.test(x.lang)) || v.find(x => /^de/i.test(x.lang)) || null; },
+  latein(txt) {
+    return txt.replace(/[„“‚‘"]/g, "").toLowerCase()
+      .replace(/ae|oe/g, "e").replace(/y/g, "i")
+      .replace(/c(?=[ei])/g, "ch").replace(/g(?=[ei])/g, "gh");
+  },
+  sprich(txt, fertig) {
+    if (!this.ok) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(this.latein(txt)), v = this.wahl();
+    if (v) { u.voice = v; u.lang = v.lang; } else u.lang = "it-IT";
+    u.rate = 0.8; u.onend = () => fertig && fertig(); u.onerror = () => fertig && fertig(false);
+    speechSynthesis.speak(u);
+  },
+  stop() { if (this.ok) speechSynthesis.cancel(); }
+};
+if (Stimme.ok) speechSynthesis.getVoices();
+window.addEventListener("hashchange", () => Stimme.stop());
 // Lesansicht mit antippbaren Wörtern (für Lektionsgeschichten und Schriftrollen)
 function leser(G, nr, art, zurueck, fertigText, fertig) {
   const { W, rein } = woerterbuch(nr), gl = Object.assign({}, KURS.glossar, G.glossar);
@@ -301,15 +323,29 @@ function leser(G, nr, art, zurueck, fertigText, fertig) {
   app.innerHTML = `<div class="quiz"><div class="meta"><button class="exit" id="exit">✕ ${t("beenden")}</button><span>${art}</span></div>
   <article class="q story-text"><h2>${esc(G.titel[S.lang])}</h2><p class="ask">${esc(G.einleitung[S.lang])}</p>
   ${G.saetze.map((z, i) => `<p class="satz">${z.la.split(/\s+/).map(w => `<button class="wort">${esc(w)}</button>`).join(" ")}
-   <button class="tr" data-i="${i}" aria-label="${t("uebersetzung")}">⇄</button><span class="trans" hidden>${esc(z[S.lang])}</span></p>`).join("")}
+   ${Stimme.ok ? `<button class="sp" data-i="${i}" aria-label="${t("vorlesen")}">🔊</button>` : ""}<button class="tr" data-i="${i}" aria-label="${t("uebersetzung")}">⇄</button><span class="trans" hidden>${esc(z[S.lang])}</span></p>`).join("")}
+  ${Stimme.ok ? `<div class="row"><button class="next ghost" id="alle">▶ ${t("allesvorlesen")}</button></div>` : ""}
   <div class="pop-wort" id="pw" aria-live="polite">${t("geschd")}</div>
   <div class="row"><button class="next" id="done">${fertigText}</button></div></article></div>`;
   app.querySelectorAll(".wort").forEach(b => b.onclick = () => {
     app.querySelectorAll(".wort.on").forEach(x => x.classList.remove("on")); b.classList.add("on");
     const v = finde(b.textContent);
+    if (Stimme.ok && S.wortton !== false) Stimme.sprich(b.textContent);
     $("#pw").innerHTML = v ? `<b>${esc(v.la)}</b>${v.pl ? ", Pl. " + esc(v.pl) : ""}: ${esc(v[S.lang])}` : `<b>${esc(rein(b.textContent))}</b> ${t("unbekannt")}`;
   });
   app.querySelectorAll(".tr").forEach(b => b.onclick = () => { const s = b.nextElementSibling; s.hidden = !s.hidden; });
+  if (Stimme.ok) {
+    const saetze = app.querySelectorAll(".satz"), markiere = i => saetze.forEach((p, k) => p.classList.toggle("liest", k === i));
+    let laeuft = false;
+    const ende = () => { laeuft = false; markiere(-1); $("#alle").textContent = "▶ " + t("allesvorlesen"); };
+    app.querySelectorAll(".sp").forEach(b => b.onclick = () => { laeuft = false; $("#alle").textContent = "▶ " + t("allesvorlesen"); const i = +b.dataset.i; markiere(i); Stimme.sprich(G.saetze[i].la, () => markiere(-1)); });
+    $("#alle").onclick = () => {
+      if (laeuft) { Stimme.stop(); return ende(); }
+      laeuft = true; $("#alle").textContent = "■ " + t("stopp");
+      const weiter = i => { if (!laeuft || i >= G.saetze.length) return ende(); markiere(i); saetze[i].scrollIntoView({ block: "center", behavior: "smooth" }); Stimme.sprich(G.saetze[i].la, ok => ok === false ? ende() : setTimeout(() => weiter(i + 1), 350)); };
+      weiter(0);
+    };
+  }
   $("#exit").onclick = zurueck;
   $("#done").onclick = fertig;
   hud(); scrollTo(0, 0);

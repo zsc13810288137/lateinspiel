@@ -248,3 +248,6 @@ body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-inde
 .nauhcnes{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;min-height:32px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:.8rem;font-weight:700;white-space:nowrap}
 .nauhcnes:hover{background:rgba(255,255,255,.25)}
 @media (max-width:1000px){.nauhcnes span{display:none}.nauhcnes{padding:4px 9px}}
+/* Vorlesen */
+.sp{background:var(--line);border:0;border-radius:99px;width:36px;height:36px;font-size:15px;vertical-align:middle;margin-right:4px}
+.satz.liest{background:#fff3c4;border-radius:10px;box-shadow:0 0 0 6px #fff3c4}
