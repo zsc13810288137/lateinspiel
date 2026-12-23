@@ -34,6 +34,11 @@ module.exports = async (req, res) => {
       const text = JSON.stringify(b.stand || {});
       if (text.length > 100000) return res.status(413).json({ fehler: "zu groß" });
       await put(p, text, { access: "private", contentType: "application/json", addRandomSuffix: false, allowOverwrite: true });
+      // Einmal am Tag eine Kopie unter verlauf/, damit sich ein Stand nach einem Fehler wiederherstellen lässt
+      if (b.tagessicherung) {
+        const tag = new Date().toISOString().slice(0, 10);
+        await put(p.replace(/^staende\//, "verlauf/").replace(/\.json$/, "/" + tag + ".json"), text, { access: "private", contentType: "application/json", addRandomSuffix: false, allowOverwrite: true });
+      }
       return res.status(200).json({ ok: true });
     }
     return res.status(400).json({ fehler: "aktion" });
