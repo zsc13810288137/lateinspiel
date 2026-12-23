@@ -251,3 +251,6 @@ body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-inde
 /* Vorlesen */
 .sp{background:var(--line);border:0;border-radius:99px;width:36px;height:36px;font-size:15px;vertical-align:middle;margin-right:4px}
 .satz.liest{background:rgba(233,185,73,.28);border-radius:10px;box-shadow:0 0 0 6px rgba(233,185,73,.28)}
+.konto .gefahr{margin-top:28px;padding:14px 16px;border:2px solid var(--red);border-radius:14px;background:var(--card);color:var(--ink)}
+.konto .gefahr h3{margin:0 0 6px;color:var(--red)}.konto .gefahr p{margin:6px 0}.konto .rot{color:var(--red)}
+.konto button.rot{background:var(--red);color:#fff;border-color:var(--red)}.konto button.rot:disabled{opacity:.4}
