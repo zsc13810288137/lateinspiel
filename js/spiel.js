@@ -75,9 +75,11 @@ function karte() {
     const grab = nr === 8 ? `</div>${dasGrab.banner()}<div class="path">` : "";
     // das Labyrinth des Minotaurus liegt in der Mitte von Klasse 7
     const laby = nr === 23 ? `</div>${dasLabyrinth.banner()}<div class="path">` : "";
+    // der Tempel des Jaguars liegt in der Mitte von Klasse 8
+    const tempel = nr === 38 ? `</div>${derTempel.banner()}<div class="path">` : "";
     jahr = j;
     return kopf + `<button class="stop ${offen ? "" : "locked"} ${done(nr) ? "done" : ""}" ${offen ? `data-l="${nr}"` : "disabled"}>
-      <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>` + bossStop(nr) + grab + laby;
+      <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>` + bossStop(nr) + grab + laby + tempel;
   }).join("")}</div>${unterwelt()}`;
   app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => geh("lektion-" + b.dataset.l));
   app.querySelectorAll("[data-boss]").forEach(b => b.onclick = () => geh("boss-" + b.dataset.boss));
@@ -85,6 +87,7 @@ function karte() {
   $("#meinav").onclick = () => geh("laden");
   $("#grabtor").onclick = () => geh("grab");
   $("#labtor").onclick = () => geh("labyrinth");
+  $("#tempeltor").onclick = () => geh("tempel");
   hud(); scrollTo(0, 0);
 }
 
@@ -688,7 +691,7 @@ function mischen(a, b) {
   m.arbeiten = Object.assign({}, b.arbeiten); for (const k in a.arbeiten || {}) m.arbeiten[k] = Math.max(a.arbeiten[k], m.arbeiten[k] || 0);
   m.vok = Object.assign({}, b.vok); for (const k in a.vok || {}) { const x = a.vok[k], y = m.vok[k] || { r: 0, f: 0 }; m.vok[k] = { r: Math.max(x.r, y.r), f: Math.max(x.f, y.f) }; }
   m.avatar = a.avatar || b.avatar;
-  for (const f of ["grab", "labyrinth"]) if (a[f] || b[f]) { const x = a[f] || {}, y = b[f] || {}, V = k => [...new Set([...(x[k] || []), ...(y[k] || [])])]; m[f] = { ...y, ...x, z: V("z"), k: V("k"), schule: x.schule || y.schule }; }
+  for (const f of ["grab", "labyrinth", "tempel"]) if (a[f] || b[f]) { const x = a[f] || {}, y = b[f] || {}, V = k => [...new Set([...(x[k] || []), ...(y[k] || [])])]; m[f] = { ...y, ...x, z: V("z"), k: V("k"), schule: x.schule || y.schule }; }
   return m;
 }
 let wolkeTimer = 0;
@@ -779,16 +782,16 @@ function konto() {
   hud(); scrollTo(0, 0);
 }
 
-// ===== Geheime Seiten (js/grab.js, js/labyrinth.js): Fragen kommen aus schon geschafften Lektionen =====
+// ===== Geheime Seiten (js/grab.js, js/labyrinth.js, js/tempel.js): Fragen kommen aus schon geschafften Lektionen =====
 function geheimFrage() {
   const nr = mix(S.karten.filter(n => lek(n)))[0] || 1, q = fragen(lek(nr), Math.random() < .5 ? "g1" : "g2")[0];
   q.merke = ok => { S.vok = S.vok || {}; const w = S.vok[q.vk] = S.vok[q.vk] || { r: 0, f: 0 }; ok ? w.r++ : w.f++; };
   return q;
 }
 const umfeld = { stand: () => S, save, geh, hud, app, esc, mix, frage: geheimFrage };
-const dasGrab = window.Grab(umfeld), dasLabyrinth = window.Labyrinth(umfeld);
+const dasGrab = window.Grab(umfeld), dasLabyrinth = window.Labyrinth(umfeld), derTempel = window.Tempel(umfeld);
 // Seite und eigene Musik je geheimem Ort
-const GEHEIM = { grab: [dasGrab, "aegyptus"], labyrinth: [dasLabyrinth, "graecia"] };
+const GEHEIM = { grab: [dasGrab, "aegyptus"], labyrinth: [dasLabyrinth, "graecia"], tempel: [derTempel, "aegyptus"] };
 let geheimOrt = "";
 function geheimSeite(ort, h) {
   const [seite, musik] = GEHEIM[ort];
