@@ -1,8 +1,9 @@
 # Schrift
 
 `hieroglyphen.woff2` ist ein Auszug aus **Noto Sans Egyptian Hieroglyphs** (Google, SIL Open Font License 1.1, siehe `OFL.txt`).
-Neue Zeichen ergänzen: `window.Grab.alleZeichen` in eine Textdatei schreiben und
+Neue Zeichen ergänzen: `window.Grab.alleZeichen` und `window.Barke.alleZeichen` in eine Textdatei schreiben und
 `pyftsubset NotoSansEgyptianHieroglyphs-Regular.ttf --text-file=zeichen.txt --flavor=woff2 --output-file=hieroglyphen.woff2`.
+Danach die Tabelle `MASS` in `js/barke.js` ergänzen (Umriss jedes Zeichens: links, unten, rechts, oben).
 
 `maya.woff2` ist ein Auszug aus der Schrift **Maya** 1.06 von George Douros (Unicode Fonts for Ancient Scripts, 2010),
 bezogen aus dem Ubuntu-Paket `ttf-ancient-fonts` 2.57-1. Lizenz laut Paket: „Fonts are free for any use; they may be opened,

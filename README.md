@@ -8,6 +8,7 @@ Ein Lernspiel für Latein (Lehrwerk prima N, Klasse 6 und 7). Statische Website 
 - `js/grab.js` – „Das versiegelte Grab“: Hieroglyphen freischalten (Grundkurs, 4 Kammern, Goldkammer)
 - `js/labyrinth.js` – „Das Labyrinth des Minotaurus“: griechisches Alphabet freischalten (Grundkurs, 4 Labyrinthe in Ich-Perspektive, Tonscherbe)
 - `js/tempel.js` – „Der Tempel des Jaguars“: Maya-Schrift, Zahlen und Kalender (Grundkurs, 4 Terrassen, Kalenderraum mit Geburtstags-Stele)
+- `js/barke.js` – „Die Barke des Ra“: Hieroglyphen für Fortgeschrittene am Ende von Klasse 9 (6 Tore mit Flussfahrt, Waage der Maat, Königsinschrift, Zeichenbuch)
 - `schrift/maya.woff2` – Auszug aus der Schrift „Maya“ von George Douros (siehe `schrift/LIZENZ.md`)
 - `schrift/hieroglyphen.woff2` – Auszug aus Noto Sans Egyptian Hieroglyphs (nur benutzte Zeichen; neue Zeichen erst dort ergänzen, siehe `schrift/LIZENZ.md`)
 - `js/szenen.js` – gezeichnete Hintergründe (forum, thermen, circus, haus, meer, tempel, pferd, stadt, orakel, held)
