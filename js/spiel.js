@@ -40,10 +40,10 @@ const bg = nr => { const x = stat(nr) || {}; $("#bg").innerHTML = nr ? szene(x.s
 const sterneVon = (nr, g) => S.sterne[nr + "-" + g] || 0;
 const sternText = n => "★".repeat(n) + "☆".repeat(3 - n);
 
-const BILDER = { eule: `<svg viewBox="0 0 200 150" aria-hidden="true"><ellipse cx="100" cy="90" rx="46" ry="52" fill="#b08a5a"/><ellipse cx="100" cy="104" rx="30" ry="36" fill="#e8d3b0"/>
+const BILDER = { eule: `<svg viewBox="0 0 200 150" aria-hidden="true"><g transform="translate(0 -11)"><path d="M60 66 L62 28 L94 44Z M140 66 L138 28 L106 44Z" fill="#8a6a42"/><ellipse cx="100" cy="90" rx="46" ry="52" fill="#b08a5a"/><ellipse cx="100" cy="104" rx="30" ry="36" fill="#e8d3b0"/>
 <circle cx="82" cy="72" r="17" fill="#fff"/><circle cx="118" cy="72" r="17" fill="#fff"/><circle cx="84" cy="74" r="8" fill="#10282b"/><circle cx="116" cy="74" r="8" fill="#10282b"/>
-<path d="M94 86 L100 98 L106 86Z" fill="#e9b949"/><path d="M60 50 L74 60 L66 40Z M140 50 L126 60 L134 40Z" fill="#8a6a42"/>
-<rect x="50" y="138" width="100" height="6" rx="3" fill="#6b4a2b"/></svg>` };
+<path d="M94 86 L100 98 L106 86Z" fill="#e9b949"/>
+<rect x="50" y="138" width="100" height="6" rx="3" fill="#6b4a2b"/></g></svg>` };
 
 const medaille = n => `<svg viewBox="0 0 200 150" aria-hidden="true"><circle cx="100" cy="75" r="58" fill="#e9b949"/><circle cx="100" cy="75" r="46" fill="#f6d58a"/>
 <path d="M58 110 q-20 -40 4 -78 M142 110 q20 -40 -4 -78" stroke="#5f8f5a" stroke-width="8" fill="none" stroke-linecap="round"/>
