@@ -71,8 +71,8 @@ function karte() {
   app.innerHTML = `<section class="scene">${szene("tempel", "tag", t("reise"))}<div class="cap"><h1>${t("reise")}</h1><p>${t("intro")}</p></div><button class="meinav" id="meinav" aria-label="${t("shop")}">${avatarSvg(av(), 1)}</button></section>
   ${STAT.map(({ nr, de, en, jahr: j }) => {
     const offen = !!lek(nr), kopf = j !== jahr ? `${jahr ? "</div>" : ""}<h3 class="jahr">${esc(KURS.jahre[j]?.[S.lang] || j)}</h3><div class="path">` : "";
-    // das versiegelte Grab liegt zwischen Klasse 6 und Klasse 7, kurz vor Kleopatra
-    const grab = nr === 15 ? `</div>${dasGrab.banner()}<div class="path">` : "";
+    // das versiegelte Grab liegt in der Mitte von Klasse 6, nach dem zweiten Boss
+    const grab = nr === 8 ? `</div>${dasGrab.banner()}<div class="path">` : "";
     jahr = j;
     return kopf + `<button class="stop ${offen ? "" : "locked"} ${done(nr) ? "done" : ""}" ${offen ? `data-l="${nr}"` : "disabled"}>
       <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>` + bossStop(nr) + grab;
