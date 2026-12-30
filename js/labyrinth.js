@@ -77,7 +77,7 @@ const SCHULE = [
 ];
 
 // Text nach Klang in griechische Großbuchstaben übertragen
-const KLANG = { sch: "ΣΧ", th: "Θ", ph: "Φ", ch: "Χ", ck: "ΚΚ", ps: "Ψ", qu: "ΚΟΥ", ou: "ΟΥ", a: "Α", "ä": "ΑΙ", b: "Β", c: "Κ", d: "Δ", e: "Ε", f: "Φ", g: "Γ", h: "", i: "Ι", j: "Ι", k: "Κ", l: "Λ", m: "Μ", n: "Ν", o: "Ο", "ö": "ΟΙ", p: "Π", q: "Κ", r: "Ρ", s: "Σ", "ß": "ΣΣ", t: "Τ", u: "ΟΥ", "ü": "Υ", v: "Β", w: "Β", x: "Ξ", y: "Υ", z: "Ζ" };
+const KLANG = { sch: "ΣΧ", th: "Θ", ph: "Φ", ch: "Χ", ck: "ΚΚ", ps: "Ψ", qu: "ΚΟΥ", eu: "ΕΥ", ou: "ΟΥ", a: "Α", "ä": "ΑΙ", b: "Β", c: "Κ", d: "Δ", e: "Ε", f: "Φ", g: "Γ", h: "", i: "Ι", j: "Ι", k: "Κ", l: "Λ", m: "Μ", n: "Ν", o: "Ο", "ö": "ΟΙ", p: "Π", q: "Κ", r: "Ρ", s: "Σ", "ß": "ΣΣ", t: "Τ", u: "ΟΥ", "ü": "Υ", v: "Β", w: "Β", x: "Ξ", y: "Υ", z: "Ζ" };
 const KREG = new RegExp(Object.keys(KLANG).sort((a, b) => b.length - a.length).join("|") + "|\\s+|.", "gu");
 const schreib = s => s.toLowerCase().normalize("NFC").replace(/[éèêë]/g, "e").replace(/[áàâ]/g, "a").replace(/[íìî]/g, "i").replace(/[óòô]/g, "o").replace(/[úùû]/g, "u").replace(/ç/g, "s").replace(KREG, m => KLANG[m] ?? (/^\s/.test(m) ? " " : /[!?.,:]/.test(m) ? m : "")).trim();
 const klein = s => s.toLowerCase().replace(/σ(?=\s|$|[!?.,:])/g, "ς");
