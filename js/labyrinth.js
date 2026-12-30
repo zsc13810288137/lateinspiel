@@ -113,7 +113,7 @@ function bauen(n) {
 }
 
 // ---- gezeichnete Oberflächen ----
-const SCHRIFT = '"GFS Neohellenic","Palatino Linotype",Palatino,Georgia,serif';
+const SCHRIFT = '"Alegreya","Palatino Linotype",Palatino,Georgia,serif';
 const blatt = (b, h, f) => { const c = document.createElement("canvas"); c.width = b; c.height = h; f(c.getContext("2d")); return c; };
 function maeander(x, y, b, f) { // Mäanderband
   x.strokeStyle = f; x.lineWidth = 3; x.beginPath();
@@ -146,7 +146,7 @@ function texturen() {
     const g = x.createLinearGradient(0, 0, 256, 256); g.addColorStop(0, "#2f6a68"); g.addColorStop(.5, "#1d4a50"); g.addColorStop(1, "#143439"); x.fillStyle = "#5a4630"; x.fillRect(0, 0, 256, 256); x.fillStyle = g; x.fillRect(16, 14, 224, 242);
     x.strokeStyle = "#c98f3c"; x.lineWidth = 7; x.strokeRect(20, 18, 216, 236); x.fillStyle = "#e7b45c"; for (let i = 0; i < 7; i++) for (const a of [34, 222]) { x.beginPath(); x.arc(a, 36 + i * 33, 5, 0, 7); x.fill(); }
     x.beginPath(); x.arc(128, 132, 74, 0, 7); x.fillStyle = "#0a2024"; x.fill(); x.lineWidth = 5; x.stroke();
-    x.font = `700 112px ${SCHRIFT}`; x.textAlign = "center"; x.textBaseline = "middle"; x.shadowColor = "#ffb338"; x.shadowBlur = 26; x.fillStyle = "#ffe39a"; for (let i = 0; i < 2; i++) x.fillText(id, 128, 138);
+    x.font = `800 112px ${SCHRIFT}`; x.textAlign = "center"; x.textBaseline = "middle"; x.shadowColor = "#ffb338"; x.shadowBlur = 26; x.fillStyle = "#ffe39a"; for (let i = 0; i < 2; i++) x.fillText(id, 128, 138);
   });
   const tor = blatt(256, 256, x => {
     const g = x.createLinearGradient(0, 0, 256, 0); g.addColorStop(0, "#8a5a14"); g.addColorStop(.48, "#ffd873"); g.addColorStop(.5, "#fffbe0"); g.addColorStop(.52, "#ffd873"); g.addColorStop(1, "#8a5a14"); x.fillStyle = g; x.fillRect(0, 0, 256, 256);
@@ -256,7 +256,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
     rahmen(`<div class="gang"><canvas class="sicht" aria-hidden="true"></canvas><div class="puls" aria-hidden="true"></div>
       <div class="ganginfo"><b>${t("gang")} ${ROEM[n]}</b><span id="tz"></span></div><canvas class="plan" width="${B * 22}" height="${H * 22}" role="img" aria-label="${t("karte")}"></canvas>
       <button class="rat" id="rat">🧶 ${t("faden")}</button>
-      <div class="steuer"><button data-t="l" aria-label="${t("links")}">↰</button><button data-t="v" aria-label="${t("vor")}">↑</button><button data-t="r" aria-label="${t("rechts")}">↱</button><button data-t="u" class="um" aria-label="${t("um")}">↶</button></div>
+      <div class="steuer"><button data-zug="l" aria-label="${t("links")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L4 10 L9 15 M4 10 H14 Q19 10 19 15 V20"/></svg></button><button data-zug="v" aria-label="${t("vor")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20 V4 M5 11 L12 4 L19 11"/></svg></button><button data-zug="r" aria-label="${t("rechts")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L20 10 L15 15 M20 10 H10 Q5 10 5 15 V20"/></svg></button><button data-zug="u" class="um" aria-label="${t("um")}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4 V19 M3 14 L8 19 L13 14 M8 9 Q8 4 13 4 Q18 4 18 9 V19"/></svg></button></div>
       <p class="meld" aria-live="polite"></p></div><div id="unten">${leiste()}</div>`, n);
     leisteAn();
     const box = $(".gang"), c = $(".sicht"), x = c.getContext("2d"), plan = $(".plan").getContext("2d"), puls = $(".puls"), ruhig = matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -320,10 +320,10 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
       if (!best) return; const w = [best[1], best[0]]; while (w[w.length - 1] !== p.i) { const l = w[w.length - 1]; w.push(nb(l).find(v => d[v] === d[l] - 1)); }
       rat = { w: w.reverse(), bis: performance.now() + 9000 };
     };
-    box.querySelectorAll("[data-t]").forEach(b => {
-      b.addEventListener("pointerdown", e => { e.preventDefault(); if (b.dataset.t === "v") taste = "v"; tu(b.dataset.t); });
+    box.querySelectorAll("[data-zug]").forEach(b => {
+      b.addEventListener("pointerdown", e => { e.preventDefault(); if (b.dataset.zug === "v") taste = "v"; tu(b.dataset.zug); });
       for (const e of ["pointerup", "pointercancel", "pointerleave"]) b.addEventListener(e, () => { taste = null; });
-      b.addEventListener("click", e => { if (e.detail === 0) tu(b.dataset.t); }); // Tastatur und Vorlesehilfen
+      b.addEventListener("click", e => { if (e.detail === 0) tu(b.dataset.zug); }); // Tastatur und Vorlesehilfen
       b.addEventListener("contextmenu", e => e.preventDefault());
     });
     let ws = null; c.addEventListener("pointerdown", e => { ws = [e.clientX, e.clientY]; });
@@ -369,7 +369,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
       if (c.width !== Bw || c.height !== Bh) { c.width = Bw; c.height = Bh; bo.width = Bw >> 1; bo.height = Bh >> 2; bild = bx.createImageData(bo.width, bo.height); tief = new Float32Array(Bw); x.imageSmoothingEnabled = true; }
       const fov = cw > ch * 1.5 ? .92 : .72, F = Bw / 2 / fov, dx = Math.cos(w), dy = Math.sin(w), sx = -dy * fov, sy = dx * fov, hor = Bh / 2 + wipp * F;
       const flack = (ruhig ? 1 : 1 + .06 * Math.sin(jetzt / 95) + .05 * Math.sin(jetzt / 41)) * (1 + blitz * 2.5); blitz = Math.max(0, blitz - dt / 900);
-      const licht = d => Math.min(1, flack * 1.25 / (1 + d * d * .34));
+      const licht = d => Math.min(1, flack * 1.15 / (1 + d * d * .52));
       const g = x.createLinearGradient(0, 0, 0, hor); g.addColorStop(0, "#1f150d"); g.addColorStop(1, "#040303"); x.fillStyle = g; x.fillRect(0, 0, Bw, Bh);
       const px = bild.data, bw = bo.width, bh = bo.height;
       for (let r = 0, k = 0; r < bh; r++) {
@@ -387,7 +387,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
         const d = Math.max(.05, seite ? ty - ey : tx - ex); tief[s] = d; let u = seite ? nx + d * rx : ny + d * ry; u -= Math.floor(u); if (seite ? ry < 0 : rx > 0) u = 1 - u; u = 1 - u;
         const istTor = i === W.tor, tex = istTor ? X.tor : zu.has(i) ? X.tuer[zu.get(i)] : X.mauer[(mx * 5 + my * 11 + seite) % 7 === 0 ? 1 : (mx * 3 + my * 7) % 11 === 0 ? 2 : 0];
         const h = F / d, o = hor - h / 2; x.drawImage(tex, Math.min(255, u * 256 | 0), 0, 1, 256, s, o, 1, h);
-        const L = Math.min(1, licht(d) * (seite ? .8 : 1) + (istTor || zu.has(i) ? .16 : 0)); if (L < 1) { x.fillStyle = `rgba(4,3,5,${1 - L})`; x.fillRect(s, o - 1, 1, h + 2); }
+        const L = Math.min(1, licht(d) * (seite ? .8 : 1) + (istTor || zu.has(i) ? .3 : 0)); if (L < 1) { x.fillStyle = `rgba(4,3,5,${1 - L})`; x.fillRect(s, o - 1, 1, h + 2); }
       }
       const wo = (a, b) => { const u = a - nx, v = b - ny, z = u * dx + v * dy; return [z, Bw / 2 + (v * dx - u * dy) / z * F]; };
       // Ariadnes Faden auf dem Boden
@@ -410,7 +410,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
 
       // Kärtchen
       const q = 22; plan.clearRect(0, 0, B * q, H * q);
-      for (const i of gesehen) { const a = i % B * q, b = Math.floor(i / B) * q; plan.fillStyle = i === W.tor ? "#ffd25a" : zu.has(i) ? "#2f8a86" : m[i] ? "#6d4a30" : "#1c1720"; plan.fillRect(a, b, q, q); if (zu.has(i)) { plan.fillStyle = "#ffe39a"; plan.font = `700 20px ${SCHRIFT}`; plan.textAlign = "center"; plan.textBaseline = "middle"; plan.fillText(zu.get(i), a + 11, b + 12); } }
+      for (const i of gesehen) { const a = i % B * q, b = Math.floor(i / B) * q; plan.fillStyle = i === W.tor ? "#ffd25a" : zu.has(i) ? "#2f8a86" : m[i] ? "#6d4a30" : "#1c1720"; plan.fillRect(a, b, q, q); if (zu.has(i)) { plan.fillStyle = "#ffe39a"; plan.font = `800 20px ${SCHRIFT}`; plan.textAlign = "center"; plan.textBaseline = "middle"; plan.fillText(zu.get(i), a + 11, b + 12); } }
       const linie = (weg, f, d) => { plan.strokeStyle = f; plan.lineWidth = d; plan.lineJoin = "round"; plan.beginPath(); weg.forEach((i, k) => { const [a, b] = mitte(i); k ? plan.lineTo(a * q, b * q) : plan.moveTo(a * q, b * q); }); plan.stroke(); };
       linie(akt, "#e0523a", 4); if (rat) linie(rat.w, "#ffd25a", 6);
       if (nah > .45) { plan.fillStyle = "#ff3a1a"; plan.beginPath(); plan.arc(mino.x * q, mino.y * q, 9, 0, 7); plan.fill(); }
@@ -448,8 +448,8 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
 
   // Strand: Botschaft in eine Tonscherbe ritzen
   async function scherbe(c, name, text) {
-    await document.fonts.load(`700 80px "GFS Neohellenic"`, "ΑΩ").catch(() => {});
-    const x = c.getContext("2d"), F = p => `700 ${p}px ${SCHRIFT}`, zeilen = []; let z = ""; c.width = 1200; x.font = F(70);
+    await document.fonts.load(`800 80px "Alegreya"`, "ΑΩ").catch(() => {});
+    const x = c.getContext("2d"), F = p => `800 ${p}px ${SCHRIFT}`, zeilen = []; let z = ""; c.width = 1200; x.font = F(70);
     for (const w of schreib(text).split(" ").filter(Boolean)) {
       const teile = [""]; for (const ch of w) { if (x.measureText(teile[teile.length - 1] + ch).width > 820) teile.push(""); teile[teile.length - 1] += ch; }
       for (const u of teile) { if (z && x.measureText(z + " " + u).width > 820) { zeilen.push(z); z = u; } else z = z ? z + " " + u : u; }
@@ -458,11 +458,11 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
     const N = schreib(name), oben = N ? 330 : 190, h = c.height = Math.max(560, oben + zeilen.length * 92 + 130);
     x.fillStyle = "#0f2733"; x.fillRect(0, 0, 1200, h);
     const e = [[70, 90], [330, 38], [640, 66], [930, 30], [1140, 120], [1110, h * .45], [1155, h * .72], [1010, h - 50], [660, h - 28], [380, h - 62], [120, h - 40], [52, h * .6]];
-    x.beginPath(); e.forEach(([a, b], k) => k ? x.lineTo(a, b) : x.moveTo(a, b)); x.closePath(); x.save(); x.shadowColor = "rgba(0,0,0,.7)"; x.shadowBlur = 30; x.shadowOffsetY = 14;
-    const v = x.createLinearGradient(0, 0, 1200, h); v.addColorStop(0, "#dd8450"); v.addColorStop(.5, "#c9673a"); v.addColorStop(1, "#a34a26"); x.fillStyle = v; x.fill(); x.restore(); x.save(); x.clip();
+    const rand = new Path2D(); e.forEach(([a, b], k) => k ? rand.lineTo(a, b) : rand.moveTo(a, b)); rand.closePath(); x.save(); x.shadowColor = "rgba(0,0,0,.7)"; x.shadowBlur = 30; x.shadowOffsetY = 14;
+    const v = x.createLinearGradient(0, 0, 1200, h); v.addColorStop(0, "#dd8450"); v.addColorStop(.5, "#c9673a"); v.addColorStop(1, "#a34a26"); x.fillStyle = v; x.fill(rand); x.restore(); x.save(); x.clip(rand);
     let s = 99; const zz = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < 1400; i++) { x.fillStyle = `rgba(${zz() < .5 ? "70,20,5" : "255,215,170"},${zz() * .16})`; x.fillRect(zz() * 1200, zz() * h, 1 + zz() * 5, 1 + zz() * 3); }
     x.fillStyle = "#1a0f0b"; x.fillRect(0, 118, 1200, 8); x.fillRect(0, 166, 1200, 8); x.save(); x.translate(0, 134); maeander(x, 3, 1200, "#1a0f0b"); x.restore(); x.restore();
-    x.lineWidth = 5; x.strokeStyle = "#7c3216"; x.stroke();
+    x.lineWidth = 5; x.strokeStyle = "#7c3216"; x.stroke(rand);
     const ritz = (u, y) => { x.fillStyle = "rgba(255,225,190,.6)"; x.fillText(u, 602, y + 3); x.fillStyle = "#2a0f07"; x.fillText(u, 600, y); };
     x.textAlign = "center"; x.textBaseline = "middle"; if (N) { let gr = 116; x.font = F(gr); while (x.measureText(N).width > 860) x.font = F(gr -= 4); ritz(N, 250); }
     x.font = F(70); zeilen.forEach((r, i) => ritz(r, oben + 50 + i * 92));
@@ -483,7 +483,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
 
   return { banner, async seite(h) {
     const n = +h.slice(10) - 1;
-    await Promise.race([document.fonts.load(`700 80px "GFS Neohellenic"`, "ΑΩ").catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
+    await Promise.race([document.fonts.load(`800 80px "Alegreya"`, "ΑΩ").catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
     if (location.hash.slice(1) !== h) return;
     if (h === "labyrinth-schule") return schule();
     if (!offen() || h === "labyrinth") return tuer();
