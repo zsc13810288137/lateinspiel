@@ -177,8 +177,8 @@ window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
       return id ? `<button class="hg ${wach(id) ? "wach" : "schlaf"}" style="${st}" data-z="${id}" data-x="${x}" data-y="${y}" aria-label="${wach(id) ? esc(zvon(id)[lg()]) : "?"}">${zvon(id).g}</button>` : `<span class="hg deko" style="${st}" aria-hidden="true">${r}</span>`;
     }).join("");
     rahmen(`<h2>${t("kammer")} ${["I", "II", "III", "IV"][n]}</h2><p id="hinweis"></p>
-      <div class="wand ${schmal ? "schmal" : ""}"><div class="stein">${zellen}</div><canvas aria-hidden="true"></canvas></div><div id="unten"></div>`, n);
-    const wand = $(".wand"), licht = dunkel(wand, () => Object.keys(ort).filter(i => wach(ort[i])).map(i => mitte(+i)));
+      <div class="grabwand ${schmal ? "schmal" : ""}"><div class="stein">${zellen}</div><canvas aria-hidden="true"></canvas></div><div id="unten"></div>`, n);
+    const wand = $(".grabwand"), licht = dunkel(wand, () => Object.keys(ort).filter(i => wach(ort[i])).map(i => mitte(+i)));
     const stand1 = () => {
       const rest = K.z.filter(id => !wach(id)).length;
       if (rest) { $("#hinweis").innerHTML = `${t("suche")} <b>${t("noch").replace("%", rest)}</b>`; $("#unten").innerHTML = leiste(); leisteAn(); }
