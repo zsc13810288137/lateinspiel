@@ -5,8 +5,8 @@ Ein Lernspiel für Latein (Lehrwerk prima N, Klasse 6 und 7). Statische Website 
 ## Aufbau
 - `index.html`, `style.css` – Seite und Aussehen (für iPad optimiert, als Web-App auf den Home-Bildschirm legbar)
 - `js/spiel.js` – Spiellogik (Karte, Geschichten, 4 Mini-Spiele, Götterkarten, Fortschritt im Browser)
-- `js/grab.js` – „Das versiegelte Grab“: Hieroglyphen freischalten (Grundkurs, 4 Kammern, Goldkammer); öffnet ab 3 Götterkarten (`AB`)
-- `js/labyrinth.js` – „Das Labyrinth des Minotaurus“: griechisches Alphabet freischalten (Grundkurs, 4 Labyrinthe in Ich-Perspektive, Tonscherbe); öffnet ab 6 Götterkarten (`AB`)
+- `js/grab.js` – „Das versiegelte Grab“: Hieroglyphen freischalten (Grundkurs, 4 Kammern, Goldkammer)
+- `js/labyrinth.js` – „Das Labyrinth des Minotaurus“: griechisches Alphabet freischalten (Grundkurs, 4 Labyrinthe in Ich-Perspektive, Tonscherbe)
 - `schrift/hieroglyphen.woff2` – Auszug aus Noto Sans Egyptian Hieroglyphs (nur benutzte Zeichen; neue Zeichen erst dort ergänzen, siehe `schrift/LIZENZ.md`)
 - `js/szenen.js` – gezeichnete Hintergründe (forum, thermen, circus, haus, meer, tempel, pferd, stadt, orakel, held)
 - `lektionen/plan.js` – Kursplan: alle Stationen der Karte
