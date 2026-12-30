@@ -13,6 +13,17 @@ function blende(ziel, ms, fertig) {
   const start = audio.volume, schritte = 20; let i = 0;
   fade = setInterval(() => { i++; audio.volume = Math.max(0, Math.min(1, start + (ziel - start) * i / schritte)); if (i >= schritte) { clearInterval(fade); fertig?.(); } }, ms / schritte);
 }
+function tief(n, spiel) {
+  try {
+    if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); master = ctx.createGain(); master.gain.value = .25; master.connect(ctx.destination); }
+    ctx.resume?.(); spiel(ctx.currentTime, master);
+  } catch (e) {}
+}
+function rauschen(t, aus, dauer, f0, f1, laut) {
+  const b = ctx.createBuffer(1, ctx.sampleRate * dauer, ctx.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const q = ctx.createBufferSource(), l = ctx.createBiquadFilter(), g = ctx.createGain(); q.buffer = b; l.type = "lowpass"; l.frequency.setValueAtTime(f0, t); l.frequency.exponentialRampToValueAtTime(f1, t + dauer);
+  g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(laut, t + .1); g.gain.exponentialRampToValueAtTime(.0001, t + dauer); q.connect(l); l.connect(g); g.connect(aus); q.start(t);
+}
 window.Musik = {
   stile: Object.keys(STILE),
   spielen(name) {
@@ -35,6 +46,10 @@ window.Musik = {
       o.connect(g); g.connect(master); o.start(t); o.stop(t + .1);
     } catch (e) {}
   },
+  // Geräusche im Labyrinth: Herzschlag (0–1 = Nähe), schwere Steintür, Brüllen
+  herz(n) { tief(n, (t, aus) => { for (const [s, f] of [[0, 62], [.2, 50]]) { const o = ctx.createOscillator(), g = ctx.createGain(); o.frequency.setValueAtTime(f * 1.7, t + s); o.frequency.exponentialRampToValueAtTime(f, t + s + .08); g.gain.setValueAtTime(.0001, t + s); g.gain.exponentialRampToValueAtTime(1.2 + n * 2.4, t + s + .02); g.gain.exponentialRampToValueAtTime(.0001, t + s + .2); o.connect(g); g.connect(aus); o.start(t + s); o.stop(t + s + .25); } }); },
+  stein() { tief(1, (t, aus) => rauschen(t, aus, 1.5, 260, 120, 1.6)); },
+  bruell() { tief(1, (t, aus) => { rauschen(t, aus, 1.1, 700, 180, 1.2); const o = ctx.createOscillator(), g = ctx.createGain(); o.type = "sawtooth"; o.frequency.setValueAtTime(120, t); o.frequency.exponentialRampToValueAtTime(48, t + 1); g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.7, t + .08); g.gain.exponentialRampToValueAtTime(.0001, t + 1.1); o.connect(g); g.connect(aus); o.start(t); o.stop(t + 1.2); }); },
   // kurze Klänge für richtig / falsch (Web Audio)
   effekt(ok) {
     try {
