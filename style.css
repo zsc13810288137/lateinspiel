@@ -275,16 +275,16 @@ body.home .magie{display:block;position:fixed;inset:0;pointer-events:none;z-inde
 .papyrus h2{color:#7a2c14;margin-top:6px}.beispiel{font-size:84px;line-height:1.2;margin:10px 0}.beispiel .hg{color:#3b2410}.gespiegelt{display:inline-block;transform:scaleX(-1)}
 .gopts{display:grid;gap:10px;max-width:520px;margin:12px auto 0}.gopts button{min-height:54px;padding:10px 16px;border-radius:12px;border:2px solid #a87a30;background:#fff6dc;color:#3b2410;font-weight:800}
 .gopts .ja{background:#1f7d46;border-color:#1f7d46;color:#fff}.gopts .nein{background:#b3281f;border-color:#b3281f;color:#fff}.gfb{min-height:26px;font-weight:800}.grab>.gfb,#unten .gfb,.gbox>.gfb{color:#ffd76a}
-.wand{position:relative;width:100%;aspect-ratio:2/1;max-height:66vh;margin:12px auto 0;border-radius:12px;overflow:hidden;border:3px solid #4a3214;cursor:none;touch-action:none}.wand.hell{touch-action:auto}
-.wand.schmal{aspect-ratio:2/3}
+.grabwand{position:relative;width:100%;aspect-ratio:2/1;max-height:66vh;margin:12px auto 0;border-radius:12px;overflow:hidden;border:3px solid #4a3214;cursor:none;touch-action:none}.grabwand.hell{touch-action:auto}
+.grabwand.schmal{aspect-ratio:2/3}
 .stein{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 calc(16.66% - 3px),rgba(60,35,10,.45) calc(16.66% - 3px) 16.66%),radial-gradient(circle at 30% 20%,#d8ab66,#b58443 60%,#8f6430)}
-.wand .hg{position:absolute;transform:translate(-50%,-50%);font-size:clamp(34px,4.6vw,58px)}
-.wand .deko{color:#7a5426;text-shadow:1px 1px 0 #e6c084}
-.wand button{background:none;border:0;padding:0;width:max(48px,8%);height:max(48px,14%);display:grid;place-items:center;cursor:none;line-height:1}
-.wand.schmal button{width:16%;height:10.5%}
-.wand .schlaf{--nah:0;color:color-mix(in srgb,#fff0a8 calc(var(--nah)*100%),#7a5426);text-shadow:0 0 calc(var(--nah)*20px) #fff,0 0 calc(var(--nah)*8px) #ffb000}
-.wand .wach{color:#7a1f10;text-shadow:0 0 10px #ffe08a,0 0 26px #ffd25a}
-.wand canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity 2s}.wand.hell canvas{opacity:.25}
+.grabwand .hg{position:absolute;transform:translate(-50%,-50%);font-size:clamp(34px,4.6vw,58px)}
+.grabwand .deko{color:#7a5426;text-shadow:1px 1px 0 #e6c084}
+.grabwand button{background:none;border:0;padding:0;width:max(48px,8%);height:max(48px,14%);display:grid;place-items:center;cursor:none;line-height:1}
+.grabwand.schmal button{width:16%;height:10.5%}
+.grabwand .schlaf{--nah:0;color:color-mix(in srgb,#fff0a8 calc(var(--nah)*100%),#7a5426);text-shadow:0 0 calc(var(--nah)*20px) #fff,0 0 calc(var(--nah)*8px) #ffb000}
+.grabwand .wach{color:#7a1f10;text-shadow:0 0 10px #ffe08a,0 0 26px #ffd25a}
+.grabwand canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity 2s}.grabwand.hell canvas{opacity:.25}
 .gfenster{position:fixed;inset:0;z-index:40;display:grid;place-items:center;padding:16px;background:rgba(5,3,2,.78);overflow:auto}
 .gbox{width:min(100%,520px);padding:20px;border-radius:18px;border:2px solid #b8862a;background:linear-gradient(#33210f,#1a110a)}.gbox .gross{font-size:30px;font-weight:800;color:#ffd76a}
 .riesig{font-size:120px;color:#ffd76a;text-shadow:0 0 26px #ff9d1e}.erwacht .riesig{animation:erwacht 1.1s ease-out}.lautzeile{font-size:20px}.lautzeile b{color:#ffd76a;font-size:28px}
