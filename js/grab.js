@@ -290,5 +290,6 @@ window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
   } };
 };
 window.Grab.schreib = schreib;
+window.Grab.zeichen = Z; // Grundzeichen, auch für js/barke.js
 window.Grab.alleZeichen = [...new Set([...(Z.map(z => z.g).join("") + DEKO.join("") + SCHULE.map(s => s.g || "").join("") + "𓆇𓂀𓋹𓅃𓆣")])].join("");
 }
