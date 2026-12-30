@@ -71,14 +71,17 @@ function karte() {
   app.innerHTML = `<section class="scene">${szene("tempel", "tag", t("reise"))}<div class="cap"><h1>${t("reise")}</h1><p>${t("intro")}</p></div><button class="meinav" id="meinav" aria-label="${t("shop")}">${avatarSvg(av(), 1)}</button></section>
   ${STAT.map(({ nr, de, en, jahr: j }) => {
     const offen = !!lek(nr), kopf = j !== jahr ? `${jahr ? "</div>" : ""}<h3 class="jahr">${esc(KURS.jahre[j]?.[S.lang] || j)}</h3><div class="path">` : "";
+    // das versiegelte Grab liegt zwischen Klasse 6 und Klasse 7, kurz vor Kleopatra
+    const grab = nr === 15 ? `</div>${dasGrab.banner()}<div class="path">` : "";
     jahr = j;
     return kopf + `<button class="stop ${offen ? "" : "locked"} ${done(nr) ? "done" : ""}" ${offen ? `data-l="${nr}"` : "disabled"}>
-      <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>` + bossStop(nr);
+      <span class="num">${nr}</span><span><b>${esc(S.lang === "de" ? de : en)}</b><small>${t("lektion")} ${nr}${offen ? "" : " · " + t("bald")}</small></span></button>` + bossStop(nr) + grab;
   }).join("")}</div>${unterwelt()}`;
   app.querySelectorAll("[data-l]").forEach(b => b.onclick = () => geh("lektion-" + b.dataset.l));
   app.querySelectorAll("[data-boss]").forEach(b => b.onclick = () => geh("boss-" + b.dataset.boss));
   app.querySelectorAll("[data-arbeit]").forEach(b => b.onclick = () => geh("arbeit-" + b.dataset.arbeit));
   $("#meinav").onclick = () => geh("laden");
+  $("#grabtor").onclick = () => geh("grab");
   hud(); scrollTo(0, 0);
 }
 
@@ -682,6 +685,7 @@ function mischen(a, b) {
   m.arbeiten = Object.assign({}, b.arbeiten); for (const k in a.arbeiten || {}) m.arbeiten[k] = Math.max(a.arbeiten[k], m.arbeiten[k] || 0);
   m.vok = Object.assign({}, b.vok); for (const k in a.vok || {}) { const x = a.vok[k], y = m.vok[k] || { r: 0, f: 0 }; m.vok[k] = { r: Math.max(x.r, y.r), f: Math.max(x.f, y.f) }; }
   m.avatar = a.avatar || b.avatar;
+  if (a.grab || b.grab) { const x = a.grab || {}, y = b.grab || {}, V = k => [...new Set([...(x[k] || []), ...(y[k] || [])])]; m.grab = { ...y, ...x, z: V("z"), k: V("k"), schule: x.schule || y.schule }; }
   return m;
 }
 let wolkeTimer = 0;
@@ -772,12 +776,26 @@ function konto() {
   hud(); scrollTo(0, 0);
 }
 
+// ===== Das versiegelte Grab (js/grab.js): Fragen kommen aus schon geschafften Lektionen =====
+function grabFrage() {
+  const nr = mix(S.karten.filter(n => lek(n)))[0] || 1, q = fragen(lek(nr), Math.random() < .5 ? "g1" : "g2")[0];
+  q.merke = ok => { S.vok = S.vok || {}; const w = S.vok[q.vk] = S.vok[q.vk] || { r: 0, f: 0 }; ok ? w.r++ : w.f++; };
+  return q;
+}
+const dasGrab = window.Grab({ stand: () => S, save, geh, hud, app, esc, mix, frage: grabFrage });
+let imGrab = false;
+function grabSeite(h) {
+  bg(0); if (!imGrab && S.musik) Musik.spielen("aegyptus");
+  imGrab = true; dasGrab.seite(h);
+}
 function route() {
   document.querySelectorAll(".lupe").forEach(x => x.remove());
   document.body.classList.remove("home");
   const h = location.hash.slice(1), m = h.match(/^(lektion|spiel|geschichte)-(\d+)(?:-(g\d))?$/);
   const b = h.match(/^boss-(\d+)$/);
-  if (h === "karten") sammlung();
+  if (imGrab && !/^grab/.test(h)) { imGrab = false; if (S.musik) Musik.spielen(S.musik); }
+  if (/^grab(-|$)/.test(h)) grabSeite(h);
+  else if (h === "karten") sammlung();
   else if (h === "laden") laden();
   else if (h === "galerie") galerie();
   else if (h === "konto") konto();
