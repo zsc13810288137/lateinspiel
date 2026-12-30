@@ -89,7 +89,8 @@ function schreib(text) {
 window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
   const t = k => T[stand().lang][k], lg = () => stand().lang;
   const G = () => { const S = stand(); return S.grab = Object.assign({ z: [], k: [] }, S.grab); };
-  const offen = () => stand().karten.length >= AB;
+  // ?grabtest in der Adresse öffnet die Tür zum Ausprobieren ohne Götterkarten
+  const offen = () => stand().karten.length >= AB || /[?&]grabtest\b/.test(location.search);
   const $ = s => app.querySelector(s);
   const ton = ok => { if (stand().toene !== false) Musik.effekt(ok); };
   const kammerFrei = n => n === 0 || G().k.includes(n - 1);
