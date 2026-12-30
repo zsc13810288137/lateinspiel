@@ -1,9 +1,8 @@
 // Das versiegelte Grab: geheime Seite, auf der man die ägyptischen Hieroglyphen freischaltet.
-// Ablauf: Tür (3 Götterkarten) → Schreiberschule (Grundkurs) → 4 dunkle Kammern (Zeichen mit der Fackel suchen,
+// Ablauf: Tür (für alle offen) → Schreiberschule (Grundkurs) → 4 dunkle Kammern (Zeichen mit der Fackel suchen,
 // mit einer Lateinfrage wecken, Königsnamen entziffern) → Goldkammer (eigener Name, Geheimbotschaft als Bild).
 // Spielstand: S.grab = { z: geweckte Zeichen, k: gelöste Kammern, schule: 0/1, name }
 {
-const AB = 3; // so viele Götterkarten öffnen die Tür
 // id, Zeichen, Laut, Bild (de/en), lateinisches Wort für das Bild, Aussprache (de/en)
 const Z = [
   ["p", "𓊪", "p", "Hocker", "stool", "sella", "p wie Papa. Das schlichte Quadrat zeigt eine Sitzfläche von oben", "p as in pet. The plain square shows a seat from above"],
@@ -50,11 +49,11 @@ const KAMMERN = [
 ];
 const DEKO = "𓂀𓆣𓋹𓇳𓊽𓅃𓃠𓆎𓇼𓉐𓊖𓆛𓅬𓃒𓎟𓄤𓁹𓆄𓇯𓌀".match(/./gu);
 const T = {
-  de: { titel: "Das versiegelte Grab", tuer: "Hinter dieser Tür schläft eine Schrift, die über 1400 Jahre lang niemand lesen konnte.", siegel: "Für jede Götterkarte bricht ein Siegel: % von " + AB, oeffnen: "Grab betreten", schule: "Schreiberschule", kammer: "Kammer", gold: "Goldkammer", zurueck: "Zur Karte",
+  de: { titel: "Das versiegelte Grab", tuer: "Hinter dieser Tür schläft eine Schrift, die über 1400 Jahre lang niemand lesen konnte.", oeffnen: "Grab betreten", schule: "Schreiberschule", kammer: "Kammer", gold: "Goldkammer", zurueck: "Zur Karte",
     suche: "Es ist stockdunkel. Bewege deine Fackel über die Wand und finde die golden schimmernden Zeichen.", noch: "Schlafende Zeichen: %", waechter: "Das Zeichen erwacht nur, wenn du auf Latein antwortest.", falsch: "Die Fackel flackert … Richtig ist:", schlaeft: "Das Zeichen schläft weiter. Versuch es gleich noch einmal!", zurwand: "Zurück zur Wand", erwacht: "Ein Zeichen ist erwacht!", laut: "Laut", bild: "Bild", latein: "Latein", weiter: "Weiter",
     entziffern: "Alle Zeichen leuchten – und in der Wand erscheint ein Königsname! Tippe die Laute in der richtigen Reihenfolge an.", hilfe: "Laut vergessen? Tippe unten auf das Zeichen.", geloest: "Du hast einen Königsnamen entziffert!", tiefer: "Tiefer ins Grab", zugold: "Die Goldkammer öffnen", zeichen: "Deine Zeichen",
     goldd: "Du kannst jetzt schreiben wie die Schreiber der Pharaonen. Schreibe einen Namen in die Königskartusche und eine geheime Botschaft auf die Wand.", name: "Name", botschaft: "Geheime Botschaft", speichern: "Als Bild sichern", goldh: "Geschrieben wird nach Klang, wie die Ägypter es mit fremden Namen machten. Wer deine Botschaft lesen will, muss erst selbst durchs Grab!", bereit: "Zum Grab", muenzen: "Münzen", nochmal: "Leider nein. Schau noch einmal genau hin!", schulek: "Kurzer Grundkurs in 5 Schritten", von: "von" },
-  en: { titel: "The Sealed Tomb", tuer: "Behind this door sleeps a script that nobody could read for more than 1,400 years.", siegel: "Each god card breaks one seal: % of " + AB, oeffnen: "Enter the tomb", schule: "Scribe school", kammer: "Chamber", gold: "Golden chamber", zurueck: "To the map",
+  en: { titel: "The Sealed Tomb", tuer: "Behind this door sleeps a script that nobody could read for more than 1,400 years.", oeffnen: "Enter the tomb", schule: "Scribe school", kammer: "Chamber", gold: "Golden chamber", zurueck: "To the map",
     suche: "It is pitch dark. Move your torch across the wall and find the signs that shimmer gold.", noch: "Sleeping signs: %", waechter: "The sign only wakes if you answer in Latin.", falsch: "The torch flickers … The answer is:", schlaeft: "The sign sleeps on. Try again right away!", zurwand: "Back to the wall", erwacht: "A sign has awoken!", laut: "Sound", bild: "Picture", latein: "Latin", weiter: "Next",
     entziffern: "Every sign is glowing – and a royal name appears in the wall! Tap the sounds in the right order.", hilfe: "Forgot a sound? Tap the sign below.", geloest: "You have deciphered a royal name!", tiefer: "Deeper into the tomb", zugold: "Open the golden chamber", zeichen: "Your signs",
     goldd: "You can now write like the pharaohs' scribes. Write a name in the royal cartouche and a secret message on the wall.", name: "Name", botschaft: "Secret message", speichern: "Save as picture", goldh: "It is spelled by sound, the way Egyptians wrote foreign names. Anyone who wants to read your message has to get through the tomb first!", bereit: "To the tomb", muenzen: "coins", nochmal: "Not quite. Take another close look!", schulek: "A short beginner's course in 5 steps", von: "of" }
@@ -89,8 +88,6 @@ function schreib(text) {
 window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
   const t = k => T[stand().lang][k], lg = () => stand().lang;
   const G = () => { const S = stand(); return S.grab = Object.assign({ z: [], k: [] }, S.grab); };
-  // ?grabtest in der Adresse öffnet die Tür zum Ausprobieren ohne Götterkarten
-  const offen = () => stand().karten.length >= AB || /[?&]grabtest\b/.test(location.search);
   const $ = s => app.querySelector(s);
   const ton = ok => { if (stand().toene !== false) Musik.effekt(ok); };
   const kammerFrei = n => n === 0 || G().k.includes(n - 1);
@@ -99,13 +96,13 @@ window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
 
   // Banner auf der Karte
   function banner() {
-    const n = Math.min(AB, stand().karten.length), g = stand().grab || { z: [], k: [] };
-    return `<button class="stop grabtor ${offen() ? "offen" : ""}" id="grabtor"><span class="hg auge" aria-hidden="true">𓂀</span><span><b>${t("titel")}</b><small>${offen() ? `${t("zeichen")}: ${g.z.length}/${Z.length}` : t("siegel").replace("%", n)}</small></span><span class="siegel" aria-hidden="true">${Array.from({ length: AB }, (_, i) => `<i class="${i < n ? "auf" : ""}"></i>`).join("")}</span></button>`;
+    const g = stand().grab || { z: [], k: [] };
+    return `<button class="stop grabtor" id="grabtor"><span class="hg auge" aria-hidden="true">𓂀</span><span><b>${t("titel")}</b><small>${t("zeichen")}: ${g.z.length}/${Z.length}</small></span></button>`;
   }
 
   function rahmen(inhalt, aktiv) {
     const g = G(), punkt = (h, name, frei, an, ok) => `<button class="gnav ${an ? "an" : ""} ${ok ? "ok" : ""}" ${frei ? `data-geh="${h}"` : "disabled"}>${frei ? "" : "🔒 "}${name}</button>`;
-    app.innerHTML = `<section class="grab"><nav class="grabnav"><button class="gnav" data-geh="">← ${t("zurueck")}</button>${punkt("grab-schule", t("schule"), true, aktiv === "schule", g.schule)}${offen() ? KAMMERN.map((_, i) => punkt("grab-" + (i + 1), ["I", "II", "III", "IV"][i], kammerFrei(i), aktiv === i, g.k.includes(i))).join("") + punkt("grab-gold", t("gold"), g.k.length === 4, aktiv === "gold") : ""}</nav>${inhalt}</section>`;
+    app.innerHTML = `<section class="grab"><nav class="grabnav"><button class="gnav" data-geh="">← ${t("zurueck")}</button>${punkt("grab-schule", t("schule"), true, aktiv === "schule", g.schule)}${KAMMERN.map((_, i) => punkt("grab-" + (i + 1), ["I", "II", "III", "IV"][i], kammerFrei(i), aktiv === i, g.k.includes(i))).join("") + punkt("grab-gold", t("gold"), g.k.length === 4, aktiv === "gold")}</nav>${inhalt}</section>`;
     app.querySelectorAll("[data-geh]").forEach(b => b.onclick = () => geh(b.dataset.geh));
     const an = $(".gnav.an"), nav = $(".grabnav"); if (an) nav.scrollLeft = an.offsetLeft - (nav.clientWidth - an.offsetWidth) / 2;
     hud(); scrollTo(0, 0);
@@ -113,12 +110,10 @@ window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
 
   // Steintür, die beim Betreten aufgleitet
   function tuer() {
-    const n = Math.min(AB, stand().karten.length);
-    rahmen(`<div class="torraum"><div class="licht"></div><div class="fluegel l"><span class="hg">𓋹<br>𓅃<br>𓆣</span></div><div class="fluegel r"><span class="hg">𓋹<br>𓅃<br>𓆣</span></div><div class="siegel gross">${Array.from({ length: AB }, (_, i) => `<i class="${i < n ? "auf" : ""}"></i>`).join("")}</div></div>
-      <h2>${t("titel")}</h2><p>${t("tuer")}</p>${offen() ? "" : `<p><b>${t("siegel").replace("%", n)}</b></p>`}
-      <div class="row">${offen() ? `<button class="gold" id="rein">${t("oeffnen")}</button>` : `<button class="gold" id="sch">${t("schule")}</button>`}</div><p class="leise">${t("schulek")}</p>`, "tuer");
-    if ($("#sch")) $("#sch").onclick = () => geh("grab-schule");
-    if ($("#rein")) $("#rein").onclick = e => {
+    rahmen(`<div class="torraum"><div class="licht"></div><div class="fluegel l"><span class="hg">𓋹<br>𓅃<br>𓆣</span></div><div class="fluegel r"><span class="hg">𓋹<br>𓅃<br>𓆣</span></div></div>
+      <h2>${t("titel")}</h2><p>${t("tuer")}</p>
+      <div class="row"><button class="gold" id="rein">${t("oeffnen")}</button></div><p class="leise">${t("schulek")}</p>`, "tuer");
+    $("#rein").onclick = e => {
       e.target.disabled = true; $(".torraum").classList.add("auf"); ton(true);
       const raum = $(".torraum"), g = G();
       setTimeout(() => { if (raum.isConnected) geh(!g.schule ? "grab-schule" : g.k.length === 4 ? "grab-gold" : "grab-" + (KAMMERN.findIndex((_, i) => !g.k.includes(i)) + 1)); }, 1900);
@@ -136,7 +131,7 @@ window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
       app.querySelectorAll("[data-ok]").forEach(y => y.disabled = true); b.classList.add("ja"); $(".gfb").textContent = "";
       const w = document.createElement("button"), letzte = i === SCHULE.length - 1; w.className = "gold"; w.textContent = letzte ? t("bereit") : t("weiter");
       if (letzte) { G().schule = 1; save(); }
-      w.onclick = () => letzte ? geh(offen() ? "grab-1" : "grab") : schule(i + 1);
+      w.onclick = () => letzte ? geh("grab-1") : schule(i + 1);
       $(".gfb").append(w); w.focus({ preventScroll: true }); w.scrollIntoView({ block: "nearest", behavior: "smooth" });
     });
   }
@@ -288,7 +283,7 @@ window.Grab = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
   return { banner, seite(h) {
     const n = +h.slice(5) - 1;
     if (h === "grab-schule") return schule();
-    if (!offen() || h === "grab") return tuer();
+    if (h === "grab") return tuer();
     if (h === "grab-gold") return G().k.length === 4 ? gold() : tuer();
     if (KAMMERN[n] && kammerFrei(n)) return kammer(n);
     tuer();

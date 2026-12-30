@@ -1,9 +1,8 @@
 // Das Labyrinth des Minotaurus: geheime Seite, auf der man das griechische Alphabet freischaltet.
-// Ablauf: Tor (6 Götterkarten) → Ariadnes Grundkurs → 4 dunkle Labyrinthe in Ich-Perspektive (Buchstabentüren öffnen sich
+// Ablauf: Tor (für alle offen) → Ariadnes Grundkurs → 4 dunkle Labyrinthe in Ich-Perspektive (Buchstabentüren öffnen sich
 // mit einer Lateinfrage, der Minotaurus streift umher, am Ausgang griechische Namen lesen) → Strand (Botschaft auf einer Tonscherbe als Bild).
 // Spielstand: S.labyrinth = { z: gelernte Buchstaben, k: geschaffte Labyrinthe, schule: 0/1, name }
 {
-const AB = 6; // so viele Götterkarten öffnen das Tor
 // Groß, klein, Name, Laut, Aussprache (de/en), griechisches Wort, daraus lateinisch, Bedeutung (de/en)
 const Z = [
   ["Α", "α", "Alpha", "a", "a wie Athen. In Mathe heißen Winkel α", "a as in Athens. In maths, angles are called α", "ΑΥΡΑ", "aura", "Lufthauch", "breeze"],
@@ -49,13 +48,13 @@ const GAENGE = [
 ].map(g => ({ ...g, z: [...g.z] }));
 const ROEM = ["I", "II", "III", "IV"];
 const T = {
-  de: { titel: "Das Labyrinth des Minotaurus", tuer: "Tief unter dem Palast von Knossos liegt ein Irrgarten. An seinen Türen leuchten griechische Buchstaben, und irgendwo im Dunkeln schnaubt etwas …", siegel: "Jede Götterkarte entzündet eine Flamme: % von " + AB, oeffnen: "Labyrinth betreten", schule: "Ariadnes Grundkurs", gang: "Labyrinth", ende: "Der Strand", zurueck: "Zur Karte", schulek: "Griechisch lesen in 5 kurzen Schritten",
+  de: { titel: "Das Labyrinth des Minotaurus", tuer: "Tief unter dem Palast von Knossos liegt ein Irrgarten. An seinen Türen leuchten griechische Buchstaben, und irgendwo im Dunkeln schnaubt etwas …", oeffnen: "Labyrinth betreten", schule: "Ariadnes Grundkurs", gang: "Labyrinth", ende: "Der Strand", zurueck: "Zur Karte", schulek: "Griechisch lesen in 5 kurzen Schritten",
     auftrag: "Finde alle Türen mit leuchtenden Buchstaben und dann das goldene Tor.", tueren: "Türen", start: "Los!", steuer: "Tippe auf die Pfeile, wische über das Bild oder nimm die Pfeiltasten. Die kleine Karte zeigt deinen Weg.", warn: "Schlägt dein Herz schneller, ist er nah. Lauf weg!",
     links: "Nach links drehen", rechts: "Nach rechts drehen", vor: "Vorwärts gehen", um: "Umdrehen", faden: "Ariadne fragen", tuerfrage: "Diese Tür öffnet sich nur, wenn du die Lateinfrage löst.", falsch: "Die Tür bleibt zu. Richtig ist:", nochmal: "Leider nein. Schau noch einmal genau hin!", weiterg: "Zurück in den Gang", auf: "Die Tür öffnet sich!", weiter: "Weiter", latein: "Latein",
     er: "Der Minotaurus!", erd: "Halte ihm den richtigen Laut entgegen, dann weicht er zurück!", weg: "Er flieht ins Dunkel!", gefangen: "Er brüllt! Du rennst, bis du wieder am Eingang stehst. Deine Buchstaben behältst du. Richtig war:", klang: "Wie klingt dieser Buchstabe?", zu: "Das Tor ist noch versiegelt. Es fehlen Buchstaben:",
     tor: "Das goldene Tor", tord: "Lies den Namen: Tippe die Laute in der richtigen Reihenfolge an.", hilfe: "Laut vergessen? Tippe unten auf den Buchstaben.", geschafft: "Das Tor öffnet sich!", tiefer: "Tiefer ins Labyrinth", raus: "Hinaus ans Licht", wieder: "Nochmal hindurch", deine: "Deine Buchstaben", bereit: "Zum Labyrinth", von: "von", lateinisch: "auf Latein",
     ended: "Du bist entkommen! Jetzt kannst du Griechisch schreiben. Die Griechen ritzten kurze Nachrichten in Tonscherben, weil Papyrus teuer war. Ritz deine eigene!", name: "Name", botschaft: "Geheime Botschaft", speichern: "Als Bild sichern", endeh: "Für das h hatten die Griechen keinen eigenen Buchstaben, darum fehlt es hier. Wer deine Scherbe lesen will, muss selbst durchs Labyrinth!", karte: "Karte des Labyrinths" },
-  en: { titel: "The Labyrinth of the Minotaur", tuer: "Deep beneath the palace of Knossos lies a maze. Greek letters glow on its doors, and somewhere in the dark something is snorting …", siegel: "Each god card lights a flame: % of " + AB, oeffnen: "Enter the labyrinth", schule: "Ariadne's crash course", gang: "Labyrinth", ende: "The beach", zurueck: "To the map", schulek: "Read Greek in 5 short steps",
+  en: { titel: "The Labyrinth of the Minotaur", tuer: "Deep beneath the palace of Knossos lies a maze. Greek letters glow on its doors, and somewhere in the dark something is snorting …", oeffnen: "Enter the labyrinth", schule: "Ariadne's crash course", gang: "Labyrinth", ende: "The beach", zurueck: "To the map", schulek: "Read Greek in 5 short steps",
     auftrag: "Find all the doors with glowing letters, then the golden gate.", tueren: "Doors", start: "Go!", steuer: "Tap the arrows, swipe across the picture or use the arrow keys. The little map at the top shows your path.", warn: "If your heart beats faster, he is close. Run!",
     links: "Turn left", rechts: "Turn right", vor: "Walk forward", um: "Turn around", faden: "Ask Ariadne", tuerfrage: "This door only opens if you solve the Latin question.", falsch: "The door stays shut. The answer is:", nochmal: "Not quite. Take another close look!", weiterg: "Back to the corridor", auf: "The door opens!", weiter: "Next", latein: "Latin",
     er: "The Minotaur!", erd: "Hold up the right sound and he will back away!", weg: "He flees into the dark!", gefangen: "He roars! You run until you are back at the entrance. You keep your letters. The answer was:", klang: "What sound does this letter make?", zu: "The gate is still sealed. Missing letters:",
@@ -175,35 +174,30 @@ function texturen() {
 window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
   const lg = () => stand().lang, t = k => T[lg()][k];
   const G = () => { const S = stand(); return S.labyrinth = Object.assign({ z: [], k: [] }, S.labyrinth); };
-  // ?labyrinthtest in der Adresse öffnet das Tor zum Ausprobieren ohne Götterkarten
-  const offen = () => stand().karten.length >= AB || /[?&]labyrinthtest\b/.test(location.search);
   const $ = s => app.querySelector(s), klang = () => stand().toene !== false;
   const ton = ok => { if (klang()) Musik.effekt(ok); };
   const frei = n => n === 0 || G().k.includes(n - 1), kann = id => G().z.includes(id);
-  const flammen = () => Array.from({ length: AB }, (_, i) => `<i class="${i < stand().karten.length || offen() ? "auf" : ""}"></i>`).join("");
-  const siegelText = () => t("siegel").replace("%", Math.min(AB, stand().karten.length));
   const RING = `<svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"><path d="M50 96 A46 46 0 1 1 62 94.400"/><path d="M39 84 A36 36 0 1 1 50 86 V96"/><path d="M62 94 V73 A26 26 0 1 0 36 72"/><path d="M36 72 V60 A17 17 0 1 1 50 67"/></g><circle cx="50" cy="50" r="6" fill="#ff5a2a"/></svg>`;
 
   function banner() {
     const g = stand().labyrinth || { z: [] };
-    return `<button class="stop grabtor labtor ${offen() ? "offen" : ""}" id="labtor">${RING}<span><b>${t("titel")}</b><small>${offen() ? `${t("deine")}: ${g.z.length}/${Z.length}` : siegelText()}</small></span><span class="siegel" aria-hidden="true">${flammen()}</span></button>`;
+    return `<button class="stop grabtor labtor" id="labtor">${RING}<span><b>${t("titel")}</b><small>${t("deine")}: ${g.z.length}/${Z.length}</small></span></button>`;
   }
 
   function rahmen(inhalt, aktiv) {
     const g = G(), punkt = (h, name, ok1, an, ok) => `<button class="gnav ${an ? "an" : ""} ${ok ? "ok" : ""}" ${ok1 ? `data-geh="${h}"` : "disabled"}>${ok1 ? "" : "🔒 "}${name}</button>`;
-    app.innerHTML = `<section class="grab laby"><nav class="grabnav"><button class="gnav" data-geh="">← ${t("zurueck")}</button>${punkt("labyrinth-schule", t("schule"), true, aktiv === "schule", g.schule)}${offen() ? GAENGE.map((_, i) => punkt("labyrinth-" + (i + 1), ROEM[i], frei(i), aktiv === i, g.k.includes(i))).join("") + punkt("labyrinth-ende", t("ende"), g.k.length === 4, aktiv === "ende") : ""}</nav>${inhalt}</section>`;
+    app.innerHTML = `<section class="grab laby"><nav class="grabnav"><button class="gnav" data-geh="">← ${t("zurueck")}</button>${punkt("labyrinth-schule", t("schule"), true, aktiv === "schule", g.schule)}${GAENGE.map((_, i) => punkt("labyrinth-" + (i + 1), ROEM[i], frei(i), aktiv === i, g.k.includes(i))).join("") + punkt("labyrinth-ende", t("ende"), g.k.length === 4, aktiv === "ende")}</nav>${inhalt}</section>`;
     app.querySelectorAll("[data-geh]").forEach(b => b.onclick = () => geh(b.dataset.geh));
     const an = $(".gnav.an"), nav = $(".grabnav"); if (an) nav.scrollLeft = an.offsetLeft - (nav.clientWidth - an.offsetWidth) / 2;
     hud(); scrollTo(0, 0);
   }
 
   function tuer() {
-    rahmen(`<div class="torraum labraum"><div class="licht"></div><canvas id="wache" width="320" height="400" aria-hidden="true"></canvas><div class="fluegel l"><span class="gr">Λ<br>Α<br>Β</span></div><div class="fluegel r"><span class="gr">Υ<br>Ρ<br>Ι</span></div><div class="siegel gross">${flammen()}</div></div>
-      <h2>${t("titel")}</h2><p>${t("tuer")}</p>${offen() ? "" : `<p><b>${siegelText()}</b></p>`}
-      <div class="row"><button class="gold" id="rein">${t(offen() ? "oeffnen" : "schule")}</button></div><p class="leise">${t("schulek")}</p>`, "tuer");
+    rahmen(`<div class="torraum labraum"><div class="licht"></div><canvas id="wache" width="320" height="400" aria-hidden="true"></canvas><div class="fluegel l"><span class="gr">Λ<br>Α<br>Β</span></div><div class="fluegel r"><span class="gr">Υ<br>Ρ<br>Ι</span></div></div>
+      <h2>${t("titel")}</h2><p>${t("tuer")}</p>
+      <div class="row"><button class="gold" id="rein">${t("oeffnen")}</button></div><p class="leise">${t("schulek")}</p>`, "tuer");
     const x = $("#wache").getContext("2d"), X = texturen(); x.drawImage(X.wesen, 0, 0); x.drawImage(X.augen, 0, 0);
     $("#rein").onclick = e => {
-      if (!offen()) return geh("labyrinth-schule");
       e.target.disabled = true; const raum = $(".torraum"), g = G(); raum.classList.add("auf"); if (klang()) Musik.stein();
       setTimeout(() => { if (raum.isConnected) geh(!g.schule ? "labyrinth-schule" : g.k.length === 4 ? "labyrinth-ende" : "labyrinth-" + (GAENGE.findIndex((_, i) => !g.k.includes(i)) + 1)); }, 2300);
     };
@@ -219,7 +213,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
       app.querySelectorAll("[data-ok]").forEach(y => y.disabled = true); b.classList.add("ja"); $(".gfb").textContent = "";
       const w = document.createElement("button"), letzte = i === SCHULE.length - 1; w.className = "gold"; w.textContent = t(letzte ? "bereit" : "weiter");
       if (letzte) { G().schule = 1; save(); }
-      w.onclick = () => letzte ? geh(offen() ? "labyrinth-1" : "labyrinth") : schule(i + 1);
+      w.onclick = () => letzte ? geh("labyrinth-1") : schule(i + 1);
       $(".gfb").append(w); w.focus({ preventScroll: true }); w.scrollIntoView({ block: "nearest", behavior: "smooth" });
     });
   }
@@ -486,7 +480,7 @@ window.Labyrinth = ({ stand, save, geh, hud, app, esc, mix, frage }) => {
     await Promise.race([document.fonts.load(`800 80px "Alegreya"`, "ΑΩ").catch(() => {}), new Promise(r => setTimeout(r, 1500))]);
     if (location.hash.slice(1) !== h) return;
     if (h === "labyrinth-schule") return schule();
-    if (!offen() || h === "labyrinth") return tuer();
+    if (h === "labyrinth") return tuer();
     if (h === "labyrinth-ende") return G().k.length === 4 ? strand() : tuer();
     if (GAENGE[n] && frei(n)) return G().k.includes(n) ? geloest(n, false) : gang(n);
     tuer();
